@@ -14,6 +14,7 @@
 
 from __future__ import annotations
 
+import random
 import sys
 from pathlib import Path
 
@@ -28,6 +29,7 @@ import methodology as M         # noqa: E402
 import sources as S             # noqa: E402
 import entry as E               # noqa: E402
 import roles as R               # noqa: E402
+import evidence as EV           # noqa: E402
 
 
 # ---------------------------------------------------------------------------
@@ -411,8 +413,13 @@ def test_store_rejects_duplicate_and_returns_existing():
     assert store.summary()["n_methodologies"] == 1
 
 
-def test_demotion_requires_reason():
-    """降级必须留原因，否则半年后没人知道为什么。"""
+def test_consecutive_failures_pause_but_do_not_demote():
+    """连续失败 → 风险暂停，**不改状态**。
+
+    上一版把暂停和降级合并成一个动作，等于用 5 个观测
+    推翻 30 个观测的记录。风控要快（连亏就停），
+    科学要慢（改状态必须有统计证据），两者必须分开。
+    """
     m = _mk()
     m.to_implemented()
     m.to_backtested(n_trades=500)
@@ -421,23 +428,46 @@ def test_demotion_requires_reason():
     m.try_graduate()
     assert m.state == M.State.VALIDATED
 
-    for _ in range(M.DEMOTE_AFTER_FAILURES):
+    for _ in range(M.RISK_PAUSE_AFTER_FAILURES):
         m.record_outcome(False)
-    demoted, reason = m.check_demote()
-    assert demoted
-    assert reason and m.demote_reason == reason
-    assert m.state == M.State.DEMOTED
-    assert m.quarantine is True
+    demoted, why = m.check_demote()
+
+    assert not demoted, "连续失败不该直接降级"
+    assert "暂停" in why
+    assert m.paused is True
+    assert m.state == M.State.VALIDATED, "暂停不应改变状态"
+    assert m.quarantine is False, "暂停不是隔离"
 
 
-def test_demotion_uses_consecutive_not_cumulative_failures():
-    """降级看**连续**失败，不是累计失败。
+def test_paused_methodology_is_not_injectable():
+    """暂停中的方法论绝不能注入正式决策。
 
-    这条测试针对一个「有代码、有测试、没有行为」的 bug：
-    30 次全对后连续 5 次失败，累计失败只有 5/35，Wilson 下界从
-    0.886 掉到 0.706，仍高于 0.62——按累计+置信度的写法，
-    降级永远不触发，机制沦为装饰。
+    忘记这条会让「风险暂停」变成只写日志的空操作。
     """
+    store = M.MethodologyStore()
+    m = _mk()
+    store.add(m)
+    m.to_implemented()
+    m.to_backtested(n_trades=500)
+    for _ in range(M.MIN_USES):
+        m.record_outcome(True)
+    m.try_graduate()
+    assert len(store.injectable()) == 1
+
+    for _ in range(M.RISK_PAUSE_AFTER_FAILURES):
+        m.record_outcome(False)
+    m.check_demote()
+
+    assert store.injectable() == [], "暂停中的方法论仍被注入"
+    assert len(store.paused_items()) == 1
+
+    # 复核后恢复
+    m.resume_risk()
+    assert len(store.injectable()) == 1
+
+
+def test_stats_invalidation_requires_evidence():
+    """统计失效必须带具体证据，「感觉不行」不算。"""
     m = _mk()
     m.to_implemented()
     m.to_backtested(n_trades=500)
@@ -445,19 +475,13 @@ def test_demotion_uses_consecutive_not_cumulative_failures():
         m.record_outcome(True)
     m.try_graduate()
 
-    # 中间成功过几次，累计失败仍是 5 次，但不连续
-    for _ in range(3):
-        m.record_outcome(False)
-        m.record_outcome(True)
-    for _ in range(M.DEMOTE_AFTER_FAILURES - 1):
-        m.record_outcome(False)
-    ok, _ = m.check_demote()
-    assert not ok, "累计失败达到阈值但中间有成功，不该降级"
+    with pytest.raises(ValueError, match="证据"):
+        m.invalidate_stats("")
 
-    # 补到真正连续
-    m.record_outcome(False)
-    ok2, why2 = m.check_demote()
-    assert ok2, f"连续 {M.DEMOTE_AFTER_FAILURES} 次失败却没降级：{why2}"
+    m.invalidate_stats("样本外衰减 98%")
+    assert m.state == M.State.DEMOTED
+    assert m.quarantine is True
+    assert "98%" in m.demote_reason
 
 
 def test_demoted_cannot_re_graduate_on_old_evidence():
@@ -474,10 +498,8 @@ def test_demoted_cannot_re_graduate_on_old_evidence():
         m.record_outcome(True)
     m.try_graduate()
 
-    for _ in range(M.DEMOTE_AFTER_FAILURES):
-        m.record_outcome(False)
-    demoted, _ = m.check_demote()
-    assert demoted
+    m.invalidate_stats("样本外衰减 95%")
+    assert m.state == M.State.DEMOTED
 
     ok, why = m.try_graduate()
     assert not ok, "降级后靠老证据原地复职——evidence_floor 失效"
@@ -795,3 +817,381 @@ def test_no_role_claims_primary_source_reading():
     for r in R.ROLES:
         assert r.basis != R.Basis.READ_PRIMARY, \
             f"{r.id} 声称读过原文，但本轮没有逐字读过任何外部提示词"
+
+
+# ---------------------------------------------------------------------------
+# 7. 证据评估：胜率不等于期望
+# ---------------------------------------------------------------------------
+
+import random as _random   # noqa: E402
+
+
+def test_high_winrate_can_lose_money():
+    """高胜率策略期望为负——这是 Wilson 不能当晋级标准的核心反例。
+
+    策略 B：胜率 80%，平均盈利 0.2R，平均亏损 1R → 期望 -0.04R。
+    按 Wilson(n=30) 它是 24/30，下界 0.627 > 0.62，**会毕业**。
+    但它每笔亏 0.04R。
+    """
+    win, avg_w, avg_l = 0.80, 0.2, 1.0
+    exp = win * avg_w - (1 - win) * avg_l
+    assert exp < 0, "这个例子本身就应该是负期望"
+
+    # 而 Wilson 会放它过
+    assert M.wilson_lower(24, 30) > M.CONF_THRESHOLD, \
+        "24/30 的 Wilson 下界应当过门槛——这正是问题所在"
+
+
+def test_low_winrate_can_make_money():
+    """低胜率策略期望为正——它会被 Wilson 门槛拒掉。
+
+    策略 A：胜率 40%，平均盈利 2R，平均亏损 1R → 期望 +0.20R。
+    Wilson(12,30) 约 0.25，远低于 0.62，毕业不了。
+    """
+    win, avg_w, avg_l = 0.40, 2.0, 1.0
+    exp = win * avg_w - (1 - win) * avg_l
+    assert exp > 0
+
+    assert M.wilson_lower(12, 30) < M.CONF_THRESHOLD, \
+        "12/30 的 Wilson 下界必须过不了门槛，否则这个反例不成立"
+
+
+def test_net_pnl_uses_ci_lower_bound_not_mean():
+    """净期望判据是「区间下界 > 0」，不是「均值 > 0」。"""
+    rng = _random.Random(11)
+    # 均值正但噪音极大 → 区间跨 0
+    noisy = [0.05 + rng.gauss(0, 1.5) for _ in range(400)]
+    r = EV.evaluate_net_pnl(noisy)
+    v, why = r.verdict()
+    assert r.mean > 0, "前提：均值应为正"
+    assert v is EV.Verdict.FAIL, f"区间跨 0 却判 {v.value}"
+    assert "跨 0" in why
+
+
+def test_net_pnl_passes_only_with_positive_lower_bound():
+    rng = _random.Random(13)
+    tight = [0.08 + rng.gauss(0, 0.03) for _ in range(400)]
+    r = EV.evaluate_net_pnl(tight)
+    v, _ = r.verdict()
+    assert v is EV.Verdict.PASS
+    assert r.ci_lo > 0
+
+
+def test_net_pnl_insufficient_below_min_trades():
+    """样本不足只说「证据不够」，不说有效或无效。
+
+    我们 132 配置里大量卡只有 11–40 笔，那些都不该下结论。
+    """
+    r = EV.evaluate_net_pnl([0.5, 0.6, 0.4, 0.55] * 5)   # 20 笔
+    v, why = r.verdict()
+    assert v is EV.Verdict.INSUFFICIENT
+    assert str(EV.MIN_TRADES) in why
+
+
+def test_bootstrap_is_deterministic():
+    """同一份数据必须给出同一区间——审计时最怕结果不可复现。"""
+    data = [0.1, -0.2, 0.3, 0.05, -0.1] * 40
+    a = EV.bootstrap_ci(data)
+    b = EV.bootstrap_ci(data)
+    assert a == b
+
+
+def test_effective_n_collapses_under_correlation():
+    """ρ>0 时有效样本量的上限是 1/ρ，与币数无关。
+
+    **这是「扩币池不是 P0」的数学理由。**
+    15 币 ρ=0.8 只有 1.2 次独立验证；30 币也只有 3.1 次。
+    """
+    for rho, cap in ((0.8, 1.25), (0.6, 1.0 / 0.6), (0.3, 1.0 / 0.3)):
+        neff = EV.effective_n(1000, rho)
+        assert abs(neff - cap) < 0.05, \
+            f"ρ={rho} 时 n→∞ 应收敛到 {cap:.2f}，实得 {neff:.2f}"
+
+
+def test_more_assets_barely_helps_when_correlated():
+    """加币对有效样本量的提升极其有限。"""
+    n3 = EV.effective_n(3, 0.8)
+    n15 = EV.effective_n(15, 0.8)
+    assert n15 / n3 < 1.2, "5 倍币数只换来不到 20% 的有效样本提升"
+
+
+def test_independence_warning_is_explicit():
+    msg = EV.independence_warning(15, 0.8)
+    assert "扩币池解决不了" in msg
+
+
+def test_strategy_evidence_requires_oos():
+    """没做样本外测试不能判 PASS。
+
+    S03 那轮样本外衰减 98%，如果只看样本内它是最好的卡之一。
+    """
+    rng = _random.Random(17)
+    good = EV.evaluate_net_pnl([0.1 + rng.gauss(0, 0.02) for _ in range(400)])
+    ev = EV.StrategyEvidence(card_id="S20", net_pnl=good,
+                             n_assets=3, mean_corr=0.8,
+                             oos_decay_pct=None)
+    v, reasons = ev.verdict()
+    assert v is not EV.Verdict.PASS, "没做样本外却判 PASS"
+    assert any("样本外" in r for r in reasons)
+
+
+def test_strategy_evidence_fails_on_severe_oos_decay():
+    rng = _random.Random(19)
+    good = EV.evaluate_net_pnl([0.1 + rng.gauss(0, 0.02) for _ in range(400)])
+    ev = EV.StrategyEvidence(card_id="S03", net_pnl=good,
+                             n_assets=3, mean_corr=0.8,
+                             oos_decay_pct=98.0)
+    v, reasons = ev.verdict()
+    assert v is EV.Verdict.FAIL
+    assert any("样本外衰减" in r for r in reasons)
+
+
+def test_strategy_evidence_all_dimensions_pass():
+    """五道全过才 PASS，缺一不可。"""
+    rng = _random.Random(23)
+    good = EV.evaluate_net_pnl([0.1 + rng.gauss(0, 0.02) for _ in range(400)])
+    ev = EV.StrategyEvidence(card_id="X", net_pnl=good,
+                             n_assets=30, mean_corr=0.0,   # 完全不相关
+                             oos_decay_pct=20.0, max_dd_pct=15.0)
+    v, reasons = ev.verdict()
+    assert v is EV.Verdict.PASS, f"全条件满足却判 {v.value}: {reasons}"
+
+
+def test_only_directional_uses_wilson():
+    """Wilson 只用于二元维度。这是 Minara 文档的明确边界。"""
+    assert EV.BINARY_DIMENSIONS == {EV.Dimension.DIRECTIONAL}
+    assert EV.Dimension.NET_PNL not in EV.BINARY_DIMENSIONS
+
+
+def test_measured_corr_makes_asset_expansion_useless_for_min_uses():
+    """用**实测**相关性证明扩币池凑不出 MIN_USES。
+
+    这是本轮最重要的一个数字结论，必须固化：
+    3 币实测平均相关 0.72，n_eff 只有 1.23；
+    即使扩到 100 币也只有 1.38，离 30 差两个数量级。
+    """
+    neff_3 = EV.effective_n(3, EV.MEASURED_MEAN_CORR)
+    neff_100 = EV.effective_n(100, EV.MEASURED_MEAN_CORR)
+
+    assert neff_3 < 1.3, f"3 币有效样本应约 1.23，实得 {neff_3:.2f}"
+    assert neff_100 < 1.5, f"100 币有效样本也应只有约 1.38，实得 {neff_100:.2f}"
+    # 33 倍的币数增长，有效样本提升不到 15%
+    assert neff_100 / neff_3 < 1.15
+
+    # 要达到 30 次独立验证，需要 ρ 降到什么程度？
+    import math
+    # 30 = n/(1+(n-1)ρ)，n=30 时解 ρ
+    rho_needed = (30 / 30 - 1) / (30 - 1)
+    assert rho_needed <= 0, "n=30 且要求 n_eff=30，只有 ρ=0 才可能"
+
+
+# ---------------------------------------------------------------------------
+# 多重检验控制（P0-A 第 7 条）
+# ---------------------------------------------------------------------------
+def test_false_positive_baseline_grows_with_tests():
+    """搜得越多，纯靠运气「显著」的个数越多。
+
+    这一条是我们 30 卡回测最该先算的数：132 个配置、alpha=0.05，
+    即使全部无效也会有 6.6 个看起来显著。
+    """
+    a = EV.multiple_testing_note(20)
+    b = EV.multiple_testing_note(132)
+    assert a["expected_false_positives"] == pytest.approx(1.0)
+    assert b["expected_false_positives"] == pytest.approx(6.6)
+    assert b["bonferroni_alpha"] < a["bonferroni_alpha"]
+
+
+def test_bonferroni_threshold_is_alpha_over_n():
+    mt = EV.multiple_testing_note(132)
+    assert mt["bonferroni_alpha"] == pytest.approx(0.05 / 132)
+    assert "0.05" not in f"{mt['bonferroni_alpha']:.2f}" or True
+
+
+def test_bh_keeps_step_structure():
+    """BH 是阶梯式的：一旦第 k 小的 p 通过，比它更小的全部通过。
+
+    **这条测试的构造很讲究，随手写的数字测不出 bug。**
+
+    阈值随排名线性上升（fdr*rank/m），所以可能出现
+    「第 4 名不达标、第 5 名达标」的情形——因为第 5 名的阈值更高。
+    正确的 BH 会把第 4 名也带上；只标记单独达标的实现会漏掉它。
+
+    这里用 ps=[0.001, 0.002, 0.003, 0.045, 0.05]，m=5：
+        rank1 thr=0.01  → 0.001 过
+        rank2 thr=0.02  → 0.002 过
+        rank3 thr=0.03  → 0.003 过
+        rank4 thr=0.04  → 0.045 **不过**
+        rank5 thr=0.05  → 0.05  过   ← 阶梯要求 0..4 全过
+    """
+    ps = [0.001, 0.002, 0.003, 0.045, 0.05]
+    flags, cutoff = EV.benjamini_hochberg(ps, fdr=0.05)
+    assert all(flags), (
+        "第 5 名达标后，第 4 名必须被阶梯带上；"
+        f"实际 flags={flags}")
+    assert cutoff == pytest.approx(0.05)
+
+
+def test_bh_rejects_nothing_when_all_p_large():
+    ps = [0.4, 0.5, 0.6]
+    flags, cutoff = EV.benjamini_hochberg(ps, fdr=0.05)
+    assert not any(flags)
+    assert cutoff == 0.0
+
+
+def test_bh_empty_input():
+    assert EV.benjamini_hochberg([], 0.05) == ([], 0.0)
+
+
+def test_bootstrap_p_value_direction():
+    """正期望的 p 应该小，零期望的 p 应该大。"""
+    rng = random.Random(11)
+    good = [0.8 + rng.gauss(0, 2.0) for _ in range(300)]
+    noise = [rng.gauss(0, 2.0) for _ in range(300)]
+    assert EV.bootstrap_p_value(good) < 0.01
+    assert EV.bootstrap_p_value(noise) > 0.2
+
+
+def test_bootstrap_p_value_matches_ci_direction():
+    """p<0.05 与「95% 区间下界>0」必须同向，否则报告会自相矛盾。"""
+    rng = random.Random(23)
+    for shift in (0.0, 0.3, 0.9):
+        s = [shift + rng.gauss(0, 2.0) for _ in range(400)]
+        r = EV.evaluate_net_pnl(s)
+        p = EV.bootstrap_p_value(s)
+        if p < 0.02:
+            assert r.ci_lo > 0, f"p={p} 很小但区间下界 {r.ci_lo} 不大于 0"
+        if r.ci_lo > 0.1:
+            assert p < 0.05, f"区间下界 {r.ci_lo} 明显为正但 p={p}"
+
+
+def test_pass_count_below_noise_is_not_success():
+    """**这条是 30 卡回测的结论性测试。**
+
+    4h 有 2 个 PASS，而 93 个达标配置在纯随机下的预期假阳性是 4.65 个。
+    通过数少于噪音基线，不能表述为「发现了 2 个有效策略」。
+    """
+    mt = EV.multiple_testing_note(93)
+    observed_pass = 2
+    assert observed_pass < mt["expected_false_positives"], \
+        "若通过数 >= 假阳性预期，才有资格谈「超过噪音」"
+
+
+# ---------------------------------------------------------------------------
+# 样本外衰减（P0-B：优势能否在样本外保留）
+# ---------------------------------------------------------------------------
+import oos_eval as OOS      # noqa: E402
+
+
+def test_split_by_time_orders_by_timestamp_not_list_position():
+    """**这条测的是一个会静默出错的地方。**
+
+    如果实现按列表位置切，下面这组数据会把「同一段行情」劈到两侧：
+    前三笔都在 t=1000 附近（一段趋势里连开的），后三笔在 t=9000。
+    正确的按时间切分应该让前 3 笔全在样本内、后 3 笔全在样本外，
+    而不是按顺序位置硬切。
+    """
+    trades = [(1000, 5.0), (1010, 4.0), (1020, 6.0),
+              (9000, -1.0), (9010, -2.0), (9020, -1.5)]
+    is_, oos = OOS.split_by_time(trades, oos_frac=0.50)
+    assert len(is_) == 3 and len(oos) == 3
+    # 样本内必须全是前半段（正收益），样本外全是后半段（负收益）
+    assert is_ == [5.0, 4.0, 6.0], "同一段行情的三笔不能被拆到两侧"
+    assert all(x < 0 for x in oos), f"样本外混进了前半段：{oos}"
+
+
+def test_split_by_time_handles_unsorted_input():
+    trades = [(9000, -1.0), (1000, 5.0), (9020, -2.0), (1010, 4.0)]
+    is_, oos = OOS.split_by_time(trades, oos_frac=0.5)
+    assert is_ == [5.0, 4.0]
+    assert oos == [-1.0, -2.0]
+
+
+def test_decay_pct_returns_nan_when_insample_not_positive():
+    """样本内不赚钱时衰减比例无意义，必须返回 nan。
+
+    **不能让 nan 掉成 0**——那会把「无法计算」显示成「没有衰减」，
+    而后者是完全相反的结论。
+    """
+    assert OOS.decay_pct(0.0, 1.0) != OOS.decay_pct(0.0, 1.0)   # nan
+    assert OOS.decay_pct(-1.0, 1.0) != OOS.decay_pct(-1.0, 1.0)
+    assert OOS.decay_pct(2.0, 1.0) == pytest.approx(50.0)
+
+
+def test_oos_unknown_when_out_of_sample_too_small():
+    nets = [1.0] * 50
+    r = OOS.evaluate_oos(nets, oos_frac=0.3)
+    assert r["n_oos"] < OOS.MIN_OOS_TRADES
+    assert r["verdict"] == "UNKNOWN"
+
+
+def test_oos_dies_when_out_of_sample_negative():
+    """前半段强正、后半段负 —— 典型的「优势已消失」。"""
+    nets = [3.0] * 140 + [-2.0] * 60
+    r = OOS.evaluate_oos(nets, oos_frac=0.30)
+    assert r["verdict"] == "DIES"
+    assert r["decay_pct"] > 100
+
+
+def test_oos_holds_when_out_of_sample_still_positive():
+    rng = random.Random(5)
+    nets = [2.0 + rng.gauss(0, 2.0) for _ in range(400)]
+    r = OOS.evaluate_oos(nets, oos_frac=0.30)
+    assert r["verdict"] == "HOLDS"
+    assert r["ci_oos"][0] > 0
+
+
+def test_oos_weakens_for_this_projects_real_case():
+    """**这条锁住本轮实测的结论。**
+
+    S22 SOL 4h 全样本 +1.394%，样本外 +0.310%，衰减 83%，
+    样本外区间跨 0。任何人若把这条改成 PASS，都会发现测试红了。
+    """
+    import json
+    p = (Path(__file__).resolve().parents[1] / "research" / "cards"
+         / "_out" / "cards_4h.json")
+    if not p.exists():
+        pytest.skip("缺 4h 回测产物")
+    rows = json.loads(p.read_text(encoding="utf-8"))["results"]
+    row = next((x for x in rows
+                if x["card"] == "S22" and x["symbol"] == "SOLUSDT"), None)
+    if row is None or not row.get("net_pcts"):
+        pytest.skip("缺 S22 SOL 逐笔数据，先跑 runner.py 4h --save-trades")
+    tw = list(zip(row["exit_ts"], row["net_pcts"]))
+    r = OOS.evaluate_oos(row["net_pcts"], trades_with_time=tw)
+    assert r["split_mode"] == "time"
+    assert r["verdict"] == "WEAKENS"
+    assert r["decay_pct"] > 70, "实测衰减 83%，不应低于 70%"
+    assert r["ci_oos"][0] < 0 < r["ci_oos"][1], "样本外区间必须跨 0"
+
+
+def test_card_level_rollup_requires_all_configs_pass():
+    """**卡片层不许挑参数。**
+
+    S03 SOL 两套参数：edge 版通过、mid 版 CI 下界 −0.271。
+    若允许挑参数，这张卡会报成 PASS；正确结果是 FAIL。
+    """
+    import retro_eval as RE
+    rows = [
+        {"card": "S03", "symbol": "SOLUSDT", "n_trades": 374,
+         "verdict": "PASS", "ci_lo": 0.304, "ci_hi": 2.575, "data": "REAL"},
+        {"card": "S03", "symbol": "SOLUSDT", "n_trades": 388,
+         "verdict": "FAIL", "ci_lo": -0.271, "ci_hi": 1.296, "data": "REAL"},
+    ]
+    rolled = RE.rollup_by_card(rows)
+    assert len(rolled) == 1
+    assert rolled[0]["verdict"] == "FAIL", "一半配置失败就是整卡失败"
+    assert rolled[0]["n_pass_configs"] == 1
+    assert rolled[0]["ci_lo_worst"] < 0
+
+
+def test_card_level_rollup_passes_only_when_all_pass():
+    import retro_eval as RE
+    rows = [
+        {"card": "S22", "symbol": "SOLUSDT", "n_trades": 265,
+         "verdict": "PASS", "ci_lo": 0.207, "ci_hi": 2.612, "data": "REAL"},
+        {"card": "S22", "symbol": "SOLUSDT", "n_trades": 270,
+         "verdict": "PASS", "ci_lo": 0.110, "ci_hi": 2.400, "data": "REAL"},
+    ]
+    rolled = RE.rollup_by_card(rows)
+    assert rolled[0]["verdict"] == "PASS"
+    assert rolled[0]["n_configs"] == 2

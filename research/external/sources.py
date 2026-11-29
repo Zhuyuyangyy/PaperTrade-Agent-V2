@@ -243,27 +243,42 @@ SOURCES: list[Source] = [
         name="microsoft/RD-Agent",
         url="https://github.com/microsoft/RD-Agent",
         kind="repo",
-        license="UNKNOWN",
-        verified=PARTIAL,
+        license="MIT",
+        verified=VERIFIED,
         what_it_actually_is=(
-            "真实存在，微软开源，定位是「AI 驱动数据驱动的 AI 研发」，"
-            "即自动化提出假设→写代码→跑实验→分析→下一轮的闭环。"
-            "**注意：它是通用 R&D 自动化框架，不是专用量化框架。**"
-            "技术报告在 aka.ms/RD-Agent-Tech-Report。"
+            "真实存在，**MIT**（`LICENSE` 原文：`MIT License Copyright (c) "
+            "Microsoft Corporation`，已直接读取 LICENSE 文件核实）。"
+            "**上一版这里写的是 UNKNOWN，是错的**——当时只看了仓库页的"
+            "许可证徽章，没打开 LICENSE 文件就下了结论。"
+            "更重要的遗漏：它有一个专门的 **RD-Agent(Q)**，"
+            "自称「the first data-centric, multi-agent framework designed "
+            "to automate the full-stack research and development of "
+            "quantitative strategies via coordinated factor-model "
+            "co-optimization」。论文 arXiv:2505.15155（q-fin.CP），"
+            "被 NeurIPS 2025 接收。"
+            "命令行有 `fin_quant` / `fin_factor` / `fin_model` / "
+            "`fin_factor_report` 四条量化入口，基于 Qlib 自循环演化。"
         ),
         reusable_for=[
-            "假设→实现→回测→诊断→下一轮的闭环编排（我们 Phase 5 的参考）",
-            "失败诊断如何回灌到下一轮假设（这是最容易做成空壳的一环）",
+            "**RD-Agent(Q)：因子发现 + 模型联合优化的自动化闭环**。"
+            "这与 Minara 是互补的——Minara 管「已发现的方法论怎么管理」，"
+            "RD-Agent 管「怎么发现新方法论」。",
+            "「R（提出想法）+ D（实现想法）」的双组件结构，"
+            "以及失败反馈如何回灌到下一轮假设",
+            "从金融报告/论文中抽取因子并实现（`fin_factor_report`）",
+            "交替的因子–模型优化（alternating factor–model optimization）",
         ],
         not_reusable_for=[
-            "许可证我未在页面上确认，按 UNKNOWN 处理，只能读不能复制",
-            "不能假设它自带金融数据接入——通用框架通常需要自己接",
+            "**它不做交易执行，也不提供行情源**——因子发现是研究侧的",
+            "原仓库 quick start 明确「仅支持 Linux」，我们的环境是 Windows",
+            "自述的 ARR 2×、因子数 −70% 是论文实验结论，"
+            "**我们未复现，不得当作我们的结果**",
         ],
         caveats=[
-            "用户摘要说它「能够自主提出假设、构建因子、实现代码、回测」，"
-            "这个描述方向没错，但它是把量化当作 R&D 的一个应用场景，"
-            "不是为量化专门设计的。差异在于金融特有的东西（成本口径、"
-            "幸存者偏差、前视）它不会替你做。",
+            "上一版把许可证写成 UNKNOWN、并把它归类为「通用 R&D 框架」，"
+            "这两点都低估了它。已修正。",
+            "依赖 Qlib 数据集（中国 A 股为主），与我们的加密 OHLCV 不通用，"
+            "移植时因子表达式层可用、数据层要重写。",
         ],
     ),
 
@@ -404,6 +419,76 @@ CORRECTIONS = [
             "不能存密钥 / 失败回合永不成为 learning）。"
         ),
         "note": "这是整轮调研里唯一「比预期更详细」的部分。",
+    },
+    {
+        "claim": "（我们自己的结论）Wilson 下界 0.62 对应 n=30 时约 70% 成功率",
+        "verdict": "MISLEADING",
+        "detail": (
+            "**这是我们自己写错的，不是别人摘要的问题。** "
+            "实算 95% Wilson 下界：21/30=70% → 0.521（远低于 0.62）；"
+            "24/30=80% → 0.627（才是门槛对应值）。"
+            "0.62 要求 80% 成功率，不是 70%。"
+            "已修正 `methodology.py` 的注释，并写进本轮教训。"
+        ),
+        "note": (
+            "更根本的问题不是这个数算错，而是**用胜率做晋级标准本身错了**。"
+            "胜率 80%、盈亏比 0.25 的策略期望为负（-0.04R），却会毕业；"
+            "胜率 40%、盈亏比 2 的策略期望为正（+0.20R），却被拒。"
+            "已新增 `evidence.py`，改为按净期望 bootstrap 区间评估。"
+        ),
+    },
+    {
+        "claim": "（我们自己的结论）扩币种池到 10–15 是 P0",
+        "verdict": "MISLEADING",
+        "detail": (
+            "**这也是我们自己写错的。** 相关性调整后的有效样本量 "
+            "n_eff = n/(1+(n-1)ρ)，当 ρ>0 时 n→∞ 的极限是 1/ρ："
+            "ρ=0.8 → 1.25，ρ=0.6 → 1.67，ρ=0.3 → 3.33。"
+            "15 币 ρ=0.8 只得 1.2 次独立验证；**30 币也只有 3.1 次**。"
+            "所以「为了凑满 MIN_USES=30 而扩币池」在数学上就走不通，"
+            "不是效率低。"
+        ),
+        "note": (
+            "正确做法：① 降低 ρ（不重叠时间窗口 + 市场状态分层）；"
+            "② 或改用不需要 30 次独立伯努利的判据（净期望 CI）。"
+            "扩币池仍有价值——验证跨资产泛化——但不是为了凑次数。"
+            "P0 顺序已调整：先完成 30 卡真实回测与 LLM 决策卡实验。"
+        ),
+    },
+    {
+        "claim": "Microsoft RD-Agent 是通用 R&D 框架，许可证 UNKNOWN（我们上一版的记录）",
+        "verdict": "PARTIALLY_WRONG",
+        "detail": (
+            "**两处都错了。** LICENSE 文件原文是 `MIT License Copyright (c) "
+            "Microsoft Corporation`，上一版只看仓库页徽章就标 UNKNOWN。"
+            "而且它有专门的 **RD-Agent(Q)**：数据中心的多智能体量化框架，"
+            "做因子–模型联合优化，论文 arXiv:2505.15155 被 NeurIPS 2025 接收，"
+            "命令行有 `fin_quant`/`fin_factor`/`fin_model` 四条量化入口。"
+        ),
+        "note": (
+            "这条修正来自用户反馈。它把 RD-Agent 从「通用框架参考」提升为"
+            "「与 Minara 互补的重点研究对象」——Minara 管已发现的方法论，"
+            "RD-Agent(Q) 管怎么发现新方法论。"
+        ),
+    },
+    {
+        "claim": "（我们自己的结论）Minara 的 Wilson 双门槛已完整借鉴",
+        "verdict": "MISLEADING",
+        "detail": (
+            "**只借鉴了一半。** `features/trading-memory` 原文明确："
+            "「A versioned benchmark profile selects an evaluator and "
+            "configuration for an asset, horizon, and dimension... "
+            "Built-in profiles cover directional return, directional excess "
+            "return, beta-adjusted or hedged return, and realized net PnL... "
+            "Wilson confidence is calculated only for metrics that "
+            "explicitly emit a binary outcome.」"
+        ),
+        "note": (
+            "我们之前把 Wilson 当成所有策略的唯一晋级标准，"
+            "恰恰是对方明确否定的用法。已补 `evidence.py` 的"
+            "版本化维度（DIRECTIONAL/NET_PNL/EXCESS/EXECUTION_QUALITY/"
+            "STABILITY），Wilson 只走 DIRECTIONAL 一条。"
+        ),
     },
 ]
 

@@ -74,11 +74,40 @@ MIN_USES = 30
 
 # CONF_THRESHOLD = 0.62：比 Minara 文档的 0.55 严。
 #   0.55 是他们单资产 Institution Mode 的口径；我们是 6 年跨三币通用策略，
-#   先验上应该要求更多证据。0.62 对应「n=30 时约 70% 成功率」的下界。
+#   先验上应该要求更多证据。
+#
+# **这里原本写错了一句，必须记下来。**
+# 上一版注释写「0.62 对应 n=30 时约 70% 成功率」，这是错的。
+# 实算（z=1.96 双侧 95%）：
+#     21/30 = 70%  → 下界 0.521  ← 远低于 0.62，根本过不了
+#     23/30 = 77%  → 下界 0.591
+#     24/30 = 80%  → 下界 0.627  ← 这才是门槛对应的最低成功率
+#     27/30 = 90%  → 下界 0.744
+#     30/30 = 100% → 下界 0.886
+#
+# 也就是说 0.62 要求 **80% 成功率**，不是 70%。差 3 次成功看起来不多，
+# 但把门槛从「7 成对」变成「8 成对」，对一个真实策略是很硬的要求——
+# 这也正是下一段要说的问题：**这么硬的要求方向本身就是错的。**
 CONF_THRESHOLD = 0.62
 
 # 降级触发：连续失败多少次退回隔离
 DEMOTE_AFTER_FAILURES = 5
+
+# **风险暂停**阈值：连续失败这么多次就暂停使用，但**不改状态**。
+#
+# 上一版把「暂停」和「降级」合并成一个动作，那是错的：
+# 连续亏 5 次就把一条有 30 次成功记录的方法论打成 DEMOTED，
+# 等于用 5 个观测推翻 30 个观测。
+#
+# 风控要快（连亏就停，不需要统计显著性），
+# 科学要慢（改状态必须有证据）。
+# 所以拆成两个动作、两个阈值。
+RISK_PAUSE_AFTER_FAILURES = 5
+
+# 统计失效的阈值：连续失败同时置信度也跌破门槛，才算真的不行了。
+# 这里保留 DEMOTE_AFTER_FAILURES 是给「自动统计降级」用的，
+# 而 `invalidate_stats()` 走的是显式证据路径（样本外衰减等）。
+DEMOTE_REQUIRES_CONF_BELOW_THRESHOLD = True
 
 
 def wilson_lower(successes: int, n: int, z: float = 1.96) -> float:
@@ -90,6 +119,15 @@ def wilson_lower(successes: int, n: int, z: float = 1.96) -> float:
 
     z=1.96 是 95% 双侧。n=0 时返回 0（无证据即无置信度，
     不是 0.5——那会人为给一个新方法论「一半的可信度」）。
+
+    **适用范围有硬边界：只用于明确产生二元结果的核心指标**
+    （例如「这个形态在此市场状态下是否有效」）。
+    **不能用于判断策略是否赚钱**——胜率与期望没有单调关系。
+    净损益必须走 `evidence.evaluate_net_pnl()`。
+
+    这不是我们的判断，是 Minara 文档的原话：
+        「Wilson confidence is calculated only for metrics that
+          explicitly emit a binary outcome.」
     """
     if n <= 0:
         return 0.0
@@ -144,6 +182,13 @@ class Methodology:
     # confidence 也还在 0.62 之上，于是下一次 try_graduate() 立刻
     # 重新毕业，降级等于没做。降级必须**重新挣证据**。
     evidence_floor: int = 0
+
+    # 风险暂停：暂停使用，但**状态仍是 VALIDATED**。
+    # 与 DEMOTED 的区别是「暂时不用」vs「已被证据否定」。
+    paused: bool = False
+
+    # 统计失效的具体证据。空表示没有证据推翻它。
+    stats_invalidated_reason: str = ""
 
     demote_reason: str = ""
     lifecycle: list[tuple[str, str, str]] = field(default_factory=list)
@@ -238,32 +283,71 @@ class Methodology:
     def check_demote(self) -> tuple[bool, str]:
         """毕业后连续失败过多则降级。
 
-        Minara 的 `graduation_fp_rate` 维度就是在量这件事：
-        「毕业后 30 天内是否反转」。我们简化为**连续**失败计数。
+        **这里把两件事分开了，上一版是混在一起的。**
 
-        **为什么必须是「连续」而不是「累计」**：累计失败在长历史上
-        几乎永不触发（30 次全对后连续 5 次失败，累计才 5/35，
-        下界仍有 0.706 > 0.62）。那样写出来的降级机制是装饰品。
-        连续失败才对应「这个方法最近不灵了」这个真实信号。
+        1. **风险暂停（risk pause）**：连续失败 N 次 → 停止使用，
+           但**不改状态**。这是风控动作，是对「近期表现变差」的即时反应，
+           不需要统计显著性。连亏 5 次就该停下来看看，这是常识不是推论。
+        2. **方法论失效（demoted）**：需要统计证据说明「这个方法不再有效」，
+           才改状态。这是科学判断，必须有证据支撑。
 
-        另外：**降级不再看 confidence**。降级是「近期行为」的判断，
-        置信度是「长期历史」的累积，用后者去 gate 前者等于让历史
-        一致性掩盖近期失效——而这正是我们要抓的东西。
+        混在一起的后果是：连续亏 5 次就把一条有 30 次成功记录的方法论
+        打成 DEMOTED，等于用 5 个观测推翻 30 个观测。反过来，
+        如果要求统计显著才能暂停，风控就永远慢半拍。
+
+        **风控要快，科学要慢，所以必须分成两个动作。**
+
+        Minara 的 `graduation_fp_rate` 维度量的是「毕业后 30 天内是否反转」，
+        那也是统计判断；真正的风控暂停在它的 L3 风险闸门里，不在学习层。
+        我们之前合并处理是理解错了层次。
         """
         if self.state != State.VALIDATED:
             return False, ""
-        if self.consec_failures < DEMOTE_AFTER_FAILURES:
-            return False, ""
-        self.demote_reason = (f"连续失败 {self.consec_failures} 次"
-                              f"（阈值 {DEMOTE_AFTER_FAILURES}），"
-                              f"长期置信度仍有 {self.confidence:.3f}——"
-                              f"正是历史掩盖失效的典型情形")
-        self._log(self.state, State.DEMOTED, self.demote_reason)
-        self.state = State.DEMOTED
-        self.quarantine = True
-        self.consec_failures = 0
-        self.evidence_floor = self.times_used     # 重新挣证据，不能吃老本
-        return True, self.demote_reason
+
+        # ① 风险暂停：达到连续失败阈值，暂停但保持 VALIDATED
+        if self.consec_failures >= RISK_PAUSE_AFTER_FAILURES and not self.paused:
+            self.paused = True
+            pause_reason = (f"连续失败 {self.consec_failures} 次，"
+                            f"暂停使用（不改状态，待复核）")
+            self._log(self.state, self.state, f"RISK_PAUSE: {pause_reason}")
+            return False, pause_reason
+
+        # ② 统计失效：样本外衰减或长期证据推翻
+        if self.stats_invalidated_reason:
+            self.demote_reason = self.stats_invalidated_reason
+            self._log(self.state, State.DEMOTED, self.demote_reason)
+            self.state = State.DEMOTED
+            self.quarantine = True
+            self.paused = False
+            self.consec_failures = 0
+            self.evidence_floor = self.times_used
+            return True, self.demote_reason
+
+        return False, ""
+
+    def pause_risk(self, reason: str) -> None:
+        """外部风控触发的暂停（例如回撤超限）。不改方法论状态。"""
+        if self.state not in (State.VALIDATED, State.PAPER):
+            return
+        self.paused = True
+        self._log(self.state, self.state, f"RISK_PAUSE: {reason}")
+
+    def resume_risk(self) -> None:
+        """复核后恢复使用。"""
+        if self.paused:
+            self.paused = False
+            self.consec_failures = 0
+            self._log(self.state, self.state, "RESUME: 复核通过")
+
+    def invalidate_stats(self, reason: str) -> None:
+        """统计证据推翻（样本外衰减、复现失败等）。这才是真的降级。
+
+        **必须带具体证据。** 「感觉不太行」不是统计失效。
+        """
+        if not reason.strip():
+            raise ValueError(f"{self.id}: 统计失效必须写明证据")
+        self.stats_invalidated_reason = reason
+        self.check_demote()
 
     def mark_rejected(self, reason: str) -> None:
         self._log(self.state, State.REJECTED, reason)
@@ -289,6 +373,8 @@ class Methodology:
             "times_correct": self.times_correct,
             "consec_failures": self.consec_failures,
             "evidence_floor": self.evidence_floor,
+            "paused": self.paused,
+            "stats_invalidated_reason": self.stats_invalidated_reason,
             "confidence": round(self.confidence, 4),
             "quarantine": self.quarantine,
             "demote_reason": self.demote_reason,
@@ -329,9 +415,20 @@ class MethodologyStore:
         return self._items.get(mid)
 
     def injectable(self) -> list[Methodology]:
-        """可注入下游的方法论。**这是唯一的对外出口。**"""
+        """可注入下游的方法论。**这是唯一的对外出口。**
+
+        **暂停中的必须排除。** `paused=True` 表示「风控上暂时不用」——
+        它的状态还是 VALIDATED，但绝不能进正式决策。
+        忘记排除会让「风险暂停」变成一个只写日志的空操作。
+        """
         return [m for m in self._items.values()
-                if m.state == State.VALIDATED and not m.quarantine]
+                if m.state == State.VALIDATED and not m.quarantine
+                and not m.paused]
+
+    def paused_items(self) -> list[Methodology]:
+        """被风控暂停的方法论。仍算毕业，但不注入。"""
+        return [m for m in self._items.values()
+                if m.paused and m.state == State.VALIDATED]
 
     def by_state(self) -> dict[str, list[str]]:
         out: dict[str, list[str]] = {}

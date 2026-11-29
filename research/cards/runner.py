@@ -203,7 +203,8 @@ def resolve_grid(card: str, tf: str) -> list[dict]:
 
 def run_one(card: str, candles: list[dict], symbol: str, tf: str,
             params: dict, max_hold: int,
-            cache: "Cache | None" = None) -> dict:
+            cache: "Cache | None" = None,
+            save_trades: bool = False) -> dict:
     """跑一个配置。
 
     `cache` 可传入复用的实例：`Cache` 只装**与参数无关**的结构索引
@@ -216,6 +217,16 @@ def run_one(card: str, candles: list[dict], symbol: str, tf: str,
          赋值，这一点由 `tests/test_cards.py` 间接守住）。
       2. 每个配置仍必须重建**信号函数**——它有 `live`/`seen`/`armed`
          状态，跨轮复用会让第二轮信号流完全变样。
+
+    **`save_trades=True` 保存逐笔净收益序列。**
+
+    这一条是补一个真实的疏漏：上一版只存汇总（n_trades / win_rate /
+    avg_win / avg_loss），**逐笔序列被丢掉了**。后果是后来想算净期望的
+    置信区间时拿不到样本，只能用 (p, avg_win, avg_loss) 重建两点分布
+    做近似——而两点分布抹掉了真实收益的厚尾，区间系统性偏窄。
+
+    **没有逐笔序列，就永远只能给近似区间。** 汇总数据足够算均值，
+    不足够算「这个均值有多可信」，而后者才是判断策略的关键。
     """
     factory, _, _ = CARDS[card]
     if factory is None:
@@ -254,6 +265,17 @@ def run_one(card: str, candles: list[dict], symbol: str, tf: str,
     d["status"] = "OK" if res.n_trades > 0 else "NO_TRADES"
     d["elapsed_s"] = round(time.time() - t0, 1)
     d["n_bars"] = len(candles)
+    if save_trades:
+        # 只存净收益（百分点）。存完整 Trade 对象会让结果文件膨胀十倍，
+        # 而算置信区间只需要这一列。需要别的字段时再加参数。
+        d["net_pcts"] = [round(t.net_pct, 6) for t in res.trades]
+        # **同时存出场时间戳。**
+        # 只存净收益序列能算区间，但**不能做时间切分的样本外检验**——
+        # 没有时间戳就只能按「第几笔」切，而趋势策略的交易是成簇的：
+        # 一段趋势里连开 20 笔，下一段震荡一笔都没有。按序号切会把
+        # 同一段行情劈到样本内外两侧，衰减算不出来，且**系统性偏乐观**。
+        # 存一个整数毫秒列，压缩后几乎不增加体积（4h 周期 265 笔 → 约 3KB）。
+        d["exit_ts"] = [int(t.exit_t) for t in res.trades]
     return d
 
 
@@ -262,6 +284,8 @@ def main(argv=None):
     ap.add_argument("timeframe", nargs="?", default="4h")
     ap.add_argument("--cards", nargs="*", default=None)
     ap.add_argument("--symbols", nargs="*", default=None)
+    ap.add_argument("--save-trades", action="store_true",
+                    help="保存逐笔净收益序列（算置信区间必需，文件会变大）")
     args = ap.parse_args(argv)
 
     tf = args.timeframe
@@ -297,7 +321,8 @@ def main(argv=None):
                       f"{0:>8.2f}{0:>7.2f}{0:>7.1f}{0:>6.2f}{r['status']:>10}")
                 continue
             for prm in resolve_grid(card, tf):
-                r = run_one(card, candles, sym, tf, prm, mh, cache=cache)
+                r = run_one(card, candles, sym, tf, prm, mh, cache=cache,
+                            save_trades=args.save_trades)
                 results.append(r)
                 ps = ",".join(f"{k}={v}" for k, v in prm.items())[:25]
                 if r["status"] in ("OK", "NO_TRADES"):

@@ -1,0 +1,320 @@
+{
+ "by_timeframe": [
+  {
+   "tf": "4h",
+   "n": 120,
+   "n_real": 120,
+   "n_approx": 0,
+   "verdicts": {
+    "FAIL": 91,
+    "INSUFFICIENT": 27,
+    "PASS": 2
+   },
+   "mean_positive": 39,
+   "ci_lower_positive": 3,
+   "passed": 2,
+   "ci_pos_but_thin": [
+    {
+     "card": "S13",
+     "symbol": "ETHUSDT",
+     "n": 23,
+     "ci_lo": 0.859,
+     "verdict": "INSUFFICIENT"
+    }
+   ],
+   "shrinkage": "均值正 39 → 区间下界正 3（其中 1 个样本量不足，不计通过） → PASS 2",
+   "mt": {
+    "n_tests": 120,
+    "alpha": 0.05,
+    "bonferroni_alpha": 0.0004166666666666667,
+    "expected_false_positives": 6.0,
+    "note": "120 个配置在纯随机期望下约 6.0 个会「显著」；Bonferroni 阈值 4.17e-04"
+   },
+   "bh_survivors": [],
+   "bh": {
+    "tested": 93,
+    "fdr": 0.05,
+    "cutoff": 0.0,
+    "survivors": [],
+    "mt": {
+     "n_tests": 93,
+     "alpha": 0.05,
+     "bonferroni_alpha": 0.0005376344086021505,
+     "expected_false_positives": 4.65,
+     "note": "93 个配置在纯随机期望下约 4.7 个会「显著」；Bonferroni 阈值 5.38e-04"
+    }
+   }
+  },
+  {
+   "tf": "1h",
+   "n": 123,
+   "n_real": 123,
+   "n_approx": 0,
+   "verdicts": {
+    "FAIL": 119,
+    "INSUFFICIENT": 4
+   },
+   "mean_positive": 13,
+   "ci_lower_positive": 0,
+   "passed": 0,
+   "ci_pos_but_thin": [],
+   "shrinkage": "均值正 13 → 区间下界正 0（其中 0 个样本量不足，不计通过） → PASS 0",
+   "mt": {
+    "n_tests": 123,
+    "alpha": 0.05,
+    "bonferroni_alpha": 0.0004065040650406504,
+    "expected_false_positives": 6.15,
+    "note": "123 个配置在纯随机期望下约 6.2 个会「显著」；Bonferroni 阈值 4.07e-04"
+   },
+   "bh_survivors": [],
+   "bh": {
+    "tested": 119,
+    "fdr": 0.05,
+    "cutoff": 0.0,
+    "survivors": [],
+    "mt": {
+     "n_tests": 119,
+     "alpha": 0.05,
+     "bonferroni_alpha": 0.0004201680672268908,
+     "expected_false_positives": 5.95,
+     "note": "119 个配置在纯随机期望下约 6.0 个会「显著」；Bonferroni 阈值 4.20e-04"
+    }
+   }
+  },
+  {
+   "tf": "15m",
+   "n": 123,
+   "n_real": 123,
+   "n_approx": 0,
+   "verdicts": {
+    "FAIL": 123
+   },
+   "mean_positive": 5,
+   "ci_lower_positive": 0,
+   "passed": 0,
+   "ci_pos_but_thin": [],
+   "shrinkage": "均值正 5 → 区间下界正 0（其中 0 个样本量不足，不计通过） → PASS 0",
+   "mt": {
+    "n_tests": 123,
+    "alpha": 0.05,
+    "bonferroni_alpha": 0.0004065040650406504,
+    "expected_false_positives": 6.15,
+    "note": "123 个配置在纯随机期望下约 6.2 个会「显著」；Bonferroni 阈值 4.07e-04"
+   },
+   "bh_survivors": [],
+   "bh": {
+    "tested": 123,
+    "fdr": 0.05,
+    "cutoff": 0.0,
+    "survivors": [],
+    "mt": {
+     "n_tests": 123,
+     "alpha": 0.05,
+     "bonferroni_alpha": 0.0004065040650406504,
+     "expected_false_positives": 6.15,
+     "note": "123 个配置在纯随机期望下约 6.2 个会「显著」；Bonferroni 阈值 4.07e-04"
+    }
+   }
+  }
+ ],
+ "card_level": {
+  "4h": {
+   "n_cards": 78,
+   "card_pass": 1,
+   "config_pass": 2,
+   "cherry_pick_gain": 1,
+   "partial_cards": [
+    {
+     "card": "S03",
+     "symbol": "SOLUSDT",
+     "n_configs": 2,
+     "n_pass_configs": 1,
+     "n_trades_total": 762,
+     "ci_lo_worst": -0.2707,
+     "ci_lo_best": 0.3037,
+     "spread": 0.5744,
+     "verdict": "FAIL",
+     "data": "REAL"
+    }
+   ],
+   "passing": [
+    {
+     "card": "S22",
+     "symbol": "SOLUSDT",
+     "n_configs": 1,
+     "n_pass_configs": 1,
+     "n_trades_total": 265,
+     "ci_lo_worst": 0.2069,
+     "ci_lo_best": 0.2069,
+     "spread": 0.0,
+     "verdict": "PASS",
+     "data": "REAL"
+    }
+   ],
+   "insufficient": [
+    {
+     "card": "S10",
+     "symbol": "BTCUSDT",
+     "n_configs": 2,
+     "n_pass_configs": 0,
+     "n_trades_total": 145,
+     "ci_lo_worst": -0.9567,
+     "ci_lo_best": -0.6463,
+     "spread": 0.3104,
+     "verdict": "INSUFFICIENT",
+     "data": "REAL"
+    },
+    {
+     "card": "S10",
+     "symbol": "ETHUSDT",
+     "n_configs": 2,
+     "n_pass_configs": 0,
+     "n_trades_total": 95,
+     "ci_lo_worst": -2.4906,
+     "ci_lo_best": -1.8245,
+     "spread": 0.6661,
+     "verdict": "INSUFFICIENT",
+     "data": "REAL"
+    },
+    {
+     "card": "S10",
+     "symbol": "SOLUSDT",
+     "n_configs": 2,
+     "n_pass_configs": 0,
+     "n_trades_total": 81,
+     "ci_lo_worst": -4.6543,
+     "ci_lo_best": -3.4668,
+     "spread": 1.1875,
+     "verdict": "INSUFFICIENT",
+     "data": "REAL"
+    },
+    {
+     "card": "S11",
+     "symbol": "BTCUSDT",
+     "n_configs": 2,
+     "n_pass_configs": 0,
+     "n_trades_total": 141,
+     "ci_lo_worst": -0.9283,
+     "ci_lo_best": -0.789,
+     "spread": 0.1393,
+     "verdict": "INSUFFICIENT",
+     "data": "REAL"
+    },
+    {
+     "card": "S11",
+     "symbol": "ETHUSDT",
+     "n_configs": 2,
+     "n_pass_configs": 0,
+     "n_trades_total": 120,
+     "ci_lo_worst": -1.5152,
+     "ci_lo_best": -0.872,
+     "spread": 0.6432,
+     "verdict": "INSUFFICIENT",
+     "data": "REAL"
+    },
+    {
+     "card": "S11",
+     "symbol": "SOLUSDT",
+     "n_configs": 2,
+     "n_pass_configs": 0,
+     "n_trades_total": 75,
+     "ci_lo_worst": -2.5303,
+     "ci_lo_best": -1.2735,
+     "spread": 1.2568,
+     "verdict": "INSUFFICIENT",
+     "data": "REAL"
+    },
+    {
+     "card": "S12",
+     "symbol": "BTCUSDT",
+     "n_configs": 2,
+     "n_pass_configs": 0,
+     "n_trades_total": 59,
+     "ci_lo_worst": -2.8018,
+     "ci_lo_best": -2.2073,
+     "spread": 0.5945,
+     "verdict": "INSUFFICIENT",
+     "data": "REAL"
+    },
+    {
+     "card": "S12",
+     "symbol": "ETHUSDT",
+     "n_configs": 2,
+     "n_pass_configs": 0,
+     "n_trades_total": 72,
+     "ci_lo_worst": -1.9604,
+     "ci_lo_best": -1.9196,
+     "spread": 0.0408,
+     "verdict": "INSUFFICIENT",
+     "data": "REAL"
+    },
+    {
+     "card": "S12",
+     "symbol": "SOLUSDT",
+     "n_configs": 2,
+     "n_pass_configs": 0,
+     "n_trades_total": 44,
+     "ci_lo_worst": -5.6822,
+     "ci_lo_best": -5.0478,
+     "spread": 0.6344,
+     "verdict": "INSUFFICIENT",
+     "data": "REAL"
+    },
+    {
+     "card": "S13",
+     "symbol": "BTCUSDT",
+     "n_configs": 2,
+     "n_pass_configs": 0,
+     "n_trades_total": 55,
+     "ci_lo_worst": -3.5474,
+     "ci_lo_best": -2.8767,
+     "spread": 0.6707,
+     "verdict": "INSUFFICIENT",
+     "data": "REAL"
+    },
+    {
+     "card": "S13",
+     "symbol": "ETHUSDT",
+     "n_configs": 2,
+     "n_pass_configs": 0,
+     "n_trades_total": 50,
+     "ci_lo_worst": -0.6248,
+     "ci_lo_best": 0.859,
+     "spread": 1.4838,
+     "verdict": "INSUFFICIENT",
+     "data": "REAL"
+    },
+    {
+     "card": "S13",
+     "symbol": "SOLUSDT",
+     "n_configs": 2,
+     "n_pass_configs": 0,
+     "n_trades_total": 52,
+     "ci_lo_worst": -4.5675,
+     "ci_lo_best": -1.8648,
+     "spread": 2.7027,
+     "verdict": "INSUFFICIENT",
+     "data": "REAL"
+    }
+   ]
+  },
+  "1h": {
+   "n_cards": 81,
+   "card_pass": 0,
+   "config_pass": 0,
+   "cherry_pick_gain": 0,
+   "partial_cards": [],
+   "passing": [],
+   "insufficient": []
+  },
+  "15m": {
+   "n_cards": 81,
+   "card_pass": 0,
+   "config_pass": 0,
+   "cherry_pick_gain": 0,
+   "partial_cards": [],
+   "passing": [],
+   "insufficient": []
+  }
+ }
+}

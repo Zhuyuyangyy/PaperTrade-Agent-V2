@@ -1,0 +1,66 @@
+[
+ {
+  "card": "S03",
+  "symbol": "SOLUSDT",
+  "params": {
+   "entry_at": "edge",
+   "retest_max_bars": 40
+  },
+  "split_mode": "time",
+  "oos_frac": 0.3,
+  "n_full": 374,
+  "mean_full": 1.4194,
+  "ci_full": [
+   0.3037,
+   2.5749
+  ],
+  "n_is": 261,
+  "mean_is": 1.7483,
+  "ci_is": [
+   0.2701,
+   3.2472
+  ],
+  "n_oos": 113,
+  "mean_oos": 0.6596,
+  "ci_oos": [
+   -0.7287,
+   2.1409
+  ],
+  "decay_pct": 62.3,
+  "decay_threshold_pct": 80.0,
+  "verdict": "WEAKENS",
+  "why": "样本外净期望 +0.660% 仍为正，但区间 [-0.729,+2.141] 跨 0"
+ },
+ {
+  "card": "S22",
+  "symbol": "SOLUSDT",
+  "params": {
+   "ma_fast": 20,
+   "ma_slow": 50
+  },
+  "split_mode": "time",
+  "oos_frac": 0.3,
+  "n_full": 265,
+  "mean_full": 1.3942,
+  "ci_full": [
+   0.2069,
+   2.6121
+  ],
+  "n_is": 185,
+  "mean_is": 1.8629,
+  "ci_is": [
+   0.3314,
+   3.5049
+  ],
+  "n_oos": 80,
+  "mean_oos": 0.3104,
+  "ci_oos": [
+   -1.0324,
+   1.6482
+  ],
+  "decay_pct": 83.3,
+  "decay_threshold_pct": 80.0,
+  "verdict": "WEAKENS",
+  "why": "样本外净期望 +0.310% 仍为正，但区间 [-1.032,+1.648] 跨 0"
+ }
+]
