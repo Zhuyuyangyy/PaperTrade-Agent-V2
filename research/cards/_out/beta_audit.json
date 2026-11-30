@@ -1,0 +1,7713 @@
+{
+ "rows": [
+  {
+   "avg_hold_bars": 17.28,
+   "bh_equiv_pct": 0.3348,
+   "card": "S01",
+   "excess_ci": [
+    -1.0138,
+    -0.2509
+   ],
+   "excess_mean_pct": -0.6391,
+   "excess_p": 0.999,
+   "n": 376,
+   "net_ci": [
+    -0.679,
+    0.0839
+   ],
+   "net_mean_pct": -0.3043,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 17.83,
+   "bh_equiv_pct": 0.3454,
+   "card": "S01",
+   "excess_ci": [
+    -1.2492,
+    -0.4342
+   ],
+   "excess_mean_pct": -0.8438,
+   "excess_p": 1.0,
+   "n": 343,
+   "net_ci": [
+    -0.9037,
+    -0.0887
+   ],
+   "net_mean_pct": -0.4984,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 20.78,
+   "bh_equiv_pct": 0.4025,
+   "card": "S02",
+   "excess_ci": [
+    -1.0055,
+    0.0669
+   ],
+   "excess_mean_pct": -0.4711,
+   "excess_p": 0.9562,
+   "n": 266,
+   "net_ci": [
+    -0.603,
+    0.4694
+   ],
+   "net_mean_pct": -0.0686,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 24.58,
+   "bh_equiv_pct": 0.4761,
+   "card": "S03",
+   "excess_ci": [
+    -0.9109,
+    0.1673
+   ],
+   "excess_mean_pct": -0.3819,
+   "excess_p": 0.921,
+   "n": 426,
+   "net_ci": [
+    -0.4348,
+    0.6435
+   ],
+   "net_mean_pct": 0.0942,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 17.97,
+   "bh_equiv_pct": 0.3481,
+   "card": "S03",
+   "excess_ci": [
+    -1.1041,
+    -0.3139
+   ],
+   "excess_mean_pct": -0.7114,
+   "excess_p": 0.9996,
+   "n": 373,
+   "net_ci": [
+    -0.756,
+    0.0343
+   ],
+   "net_mean_pct": -0.3633,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 19.75,
+   "bh_equiv_pct": 0.3827,
+   "card": "S04",
+   "excess_ci": [
+    -1.1216,
+    -0.3043
+   ],
+   "excess_mean_pct": -0.7217,
+   "excess_p": 0.9994,
+   "n": 467,
+   "net_ci": [
+    -0.7389,
+    0.0783
+   ],
+   "net_mean_pct": -0.339,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 19.74,
+   "bh_equiv_pct": 0.3825,
+   "card": "S05",
+   "excess_ci": [
+    -0.8132,
+    -0.0564
+   ],
+   "excess_mean_pct": -0.4379,
+   "excess_p": 0.9874,
+   "n": 598,
+   "net_ci": [
+    -0.4307,
+    0.3261
+   ],
+   "net_mean_pct": -0.0555,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 12.25,
+   "bh_equiv_pct": 0.2374,
+   "card": "S06",
+   "excess_ci": [
+    -0.5968,
+    -0.1314
+   ],
+   "excess_mean_pct": -0.3601,
+   "excess_p": 0.9994,
+   "n": 912,
+   "net_ci": [
+    -0.3594,
+    0.106
+   ],
+   "net_mean_pct": -0.1227,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 41.1,
+   "bh_equiv_pct": 0.7962,
+   "card": "S07",
+   "excess_ci": [
+    -4.5033,
+    -0.6311
+   ],
+   "excess_mean_pct": -2.6356,
+   "excess_p": 0.994,
+   "n": 21,
+   "net_ci": [
+    -3.7071,
+    0.1651
+   ],
+   "net_mean_pct": -1.8393,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "INSUFFICIENT",
+   "verdict_net": "INSUFFICIENT"
+  },
+  {
+   "avg_hold_bars": 14.99,
+   "bh_equiv_pct": 0.2905,
+   "card": "S07",
+   "excess_ci": [
+    -1.0759,
+    -0.1178
+   ],
+   "excess_mean_pct": -0.6081,
+   "excess_p": 0.9938,
+   "n": 174,
+   "net_ci": [
+    -0.7854,
+    0.1726
+   ],
+   "net_mean_pct": -0.3176,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 18.9,
+   "bh_equiv_pct": 0.3661,
+   "card": "S08",
+   "excess_ci": [
+    -0.6208,
+    0.4269
+   ],
+   "excess_mean_pct": -0.1138,
+   "excess_p": 0.661,
+   "n": 260,
+   "net_ci": [
+    -0.2546,
+    0.793
+   ],
+   "net_mean_pct": 0.2523,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 21.32,
+   "bh_equiv_pct": 0.413,
+   "card": "S10",
+   "excess_ci": [
+    -1.0593,
+    1.0958
+   ],
+   "excess_mean_pct": -0.0392,
+   "excess_p": 0.5302,
+   "n": 63,
+   "net_ci": [
+    -0.6463,
+    1.5088
+   ],
+   "net_mean_pct": 0.3738,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "INSUFFICIENT",
+   "verdict_net": "INSUFFICIENT"
+  },
+  {
+   "avg_hold_bars": 19.99,
+   "bh_equiv_pct": 0.3872,
+   "card": "S10",
+   "excess_ci": [
+    -1.3439,
+    0.3445
+   ],
+   "excess_mean_pct": -0.5416,
+   "excess_p": 0.8938,
+   "n": 82,
+   "net_ci": [
+    -0.9567,
+    0.7316
+   ],
+   "net_mean_pct": -0.1544,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "INSUFFICIENT",
+   "verdict_net": "INSUFFICIENT"
+  },
+  {
+   "avg_hold_bars": 24.11,
+   "bh_equiv_pct": 0.4671,
+   "card": "S11",
+   "excess_ci": [
+    -1.3953,
+    0.6407
+   ],
+   "excess_mean_pct": -0.4081,
+   "excess_p": 0.7882,
+   "n": 55,
+   "net_ci": [
+    -0.9283,
+    1.1078
+   ],
+   "net_mean_pct": 0.059,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "INSUFFICIENT",
+   "verdict_net": "INSUFFICIENT"
+  },
+  {
+   "avg_hold_bars": 17.91,
+   "bh_equiv_pct": 0.347,
+   "card": "S11",
+   "excess_ci": [
+    -1.136,
+    0.1262
+   ],
+   "excess_mean_pct": -0.5138,
+   "excess_p": 0.9386,
+   "n": 86,
+   "net_ci": [
+    -0.789,
+    0.4732
+   ],
+   "net_mean_pct": -0.1668,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "INSUFFICIENT",
+   "verdict_net": "INSUFFICIENT"
+  },
+  {
+   "avg_hold_bars": 39.73,
+   "bh_equiv_pct": 0.7697,
+   "card": "S12",
+   "excess_ci": [
+    -2.977,
+    0.7495
+   ],
+   "excess_mean_pct": -1.1315,
+   "excess_p": 0.8832,
+   "n": 31,
+   "net_ci": [
+    -2.2073,
+    1.5192
+   ],
+   "net_mean_pct": -0.3617,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "INSUFFICIENT",
+   "verdict_net": "INSUFFICIENT"
+  },
+  {
+   "avg_hold_bars": 37.61,
+   "bh_equiv_pct": 0.7286,
+   "card": "S12",
+   "excess_ci": [
+    -3.5304,
+    0.092
+   ],
+   "excess_mean_pct": -1.7692,
+   "excess_p": 0.9668,
+   "n": 28,
+   "net_ci": [
+    -2.8018,
+    0.8206
+   ],
+   "net_mean_pct": -1.0406,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "INSUFFICIENT",
+   "verdict_net": "INSUFFICIENT"
+  },
+  {
+   "avg_hold_bars": 41.82,
+   "bh_equiv_pct": 0.8101,
+   "card": "S13",
+   "excess_ci": [
+    -3.6868,
+    1.0405
+   ],
+   "excess_mean_pct": -1.4534,
+   "excess_p": 0.8844,
+   "n": 29,
+   "net_ci": [
+    -2.8767,
+    1.8505
+   ],
+   "net_mean_pct": -0.6433,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "INSUFFICIENT",
+   "verdict_net": "INSUFFICIENT"
+  },
+  {
+   "avg_hold_bars": 39.3,
+   "bh_equiv_pct": 0.7614,
+   "card": "S13",
+   "excess_ci": [
+    -4.3088,
+    0.4478
+   ],
+   "excess_mean_pct": -2.1384,
+   "excess_p": 0.9528,
+   "n": 26,
+   "net_ci": [
+    -3.5474,
+    1.2092
+   ],
+   "net_mean_pct": -1.3771,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "INSUFFICIENT",
+   "verdict_net": "INSUFFICIENT"
+  },
+  {
+   "avg_hold_bars": 16.35,
+   "bh_equiv_pct": 0.3167,
+   "card": "S14",
+   "excess_ci": [
+    -1.0439,
+    -0.1754
+   ],
+   "excess_mean_pct": -0.6171,
+   "excess_p": 0.9956,
+   "n": 364,
+   "net_ci": [
+    -0.7272,
+    0.1413
+   ],
+   "net_mean_pct": -0.3004,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 18.49,
+   "bh_equiv_pct": 0.3582,
+   "card": "S15",
+   "excess_ci": [
+    -0.9325,
+    0.041
+   ],
+   "excess_mean_pct": -0.4592,
+   "excess_p": 0.968,
+   "n": 280,
+   "net_ci": [
+    -0.5743,
+    0.3992
+   ],
+   "net_mean_pct": -0.101,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 11.58,
+   "bh_equiv_pct": 0.2244,
+   "card": "S16",
+   "excess_ci": [
+    -0.763,
+    -0.3467
+   ],
+   "excess_mean_pct": -0.5549,
+   "excess_p": 1.0,
+   "n": 744,
+   "net_ci": [
+    -0.5387,
+    -0.1224
+   ],
+   "net_mean_pct": -0.3305,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 12.03,
+   "bh_equiv_pct": 0.2331,
+   "card": "S17",
+   "excess_ci": [
+    -0.8186,
+    -0.4084
+   ],
+   "excess_mean_pct": -0.6168,
+   "excess_p": 1.0,
+   "n": 933,
+   "net_ci": [
+    -0.5855,
+    -0.1752
+   ],
+   "net_mean_pct": -0.3836,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 11.94,
+   "bh_equiv_pct": 0.2314,
+   "card": "S17",
+   "excess_ci": [
+    -0.913,
+    -0.497
+   ],
+   "excess_mean_pct": -0.7012,
+   "excess_p": 1.0,
+   "n": 843,
+   "net_ci": [
+    -0.6817,
+    -0.2657
+   ],
+   "net_mean_pct": -0.4699,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 15.33,
+   "bh_equiv_pct": 0.2971,
+   "card": "S18",
+   "excess_ci": [
+    -0.7667,
+    -0.1448
+   ],
+   "excess_mean_pct": -0.4623,
+   "excess_p": 0.9972,
+   "n": 534,
+   "net_ci": [
+    -0.4696,
+    0.1523
+   ],
+   "net_mean_pct": -0.1653,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 15.88,
+   "bh_equiv_pct": 0.3077,
+   "card": "S18",
+   "excess_ci": [
+    -0.7631,
+    -0.0561
+   ],
+   "excess_mean_pct": -0.4153,
+   "excess_p": 0.9878,
+   "n": 451,
+   "net_ci": [
+    -0.4555,
+    0.2515
+   ],
+   "net_mean_pct": -0.1077,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 28.14,
+   "bh_equiv_pct": 0.5451,
+   "card": "S19",
+   "excess_ci": [
+    -0.9569,
+    0.0981
+   ],
+   "excess_mean_pct": -0.4355,
+   "excess_p": 0.9434,
+   "n": 420,
+   "net_ci": [
+    -0.4118,
+    0.6433
+   ],
+   "net_mean_pct": 0.1096,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 22.6,
+   "bh_equiv_pct": 0.4379,
+   "card": "S20",
+   "excess_ci": [
+    -0.7422,
+    0.2397
+   ],
+   "excess_mean_pct": -0.2476,
+   "excess_p": 0.8372,
+   "n": 474,
+   "net_ci": [
+    -0.3043,
+    0.6776
+   ],
+   "net_mean_pct": 0.1903,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 23.59,
+   "bh_equiv_pct": 0.457,
+   "card": "S20",
+   "excess_ci": [
+    -0.5377,
+    0.6838
+   ],
+   "excess_mean_pct": 0.0756,
+   "excess_p": 0.4094,
+   "n": 311,
+   "net_ci": [
+    -0.0807,
+    1.1408
+   ],
+   "net_mean_pct": 0.5326,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 11.74,
+   "bh_equiv_pct": 0.2273,
+   "card": "S21",
+   "excess_ci": [
+    -1.1091,
+    -0.2518
+   ],
+   "excess_mean_pct": -0.687,
+   "excess_p": 0.9994,
+   "n": 172,
+   "net_ci": [
+    -0.8817,
+    -0.0244
+   ],
+   "net_mean_pct": -0.4596,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 11.91,
+   "bh_equiv_pct": 0.2308,
+   "card": "S21",
+   "excess_ci": [
+    -1.1351,
+    -0.4133
+   ],
+   "excess_mean_pct": -0.7737,
+   "excess_p": 1.0,
+   "n": 236,
+   "net_ci": [
+    -0.9044,
+    -0.1825
+   ],
+   "net_mean_pct": -0.5429,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 21.4,
+   "bh_equiv_pct": 0.4146,
+   "card": "S22",
+   "excess_ci": [
+    -1.0594,
+    -0.0102
+   ],
+   "excess_mean_pct": -0.548,
+   "excess_p": 0.977,
+   "n": 305,
+   "net_ci": [
+    -0.6448,
+    0.4045
+   ],
+   "net_mean_pct": -0.1334,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 7.99,
+   "bh_equiv_pct": 0.1548,
+   "card": "S23",
+   "excess_ci": [
+    -0.3454,
+    -0.0078
+   ],
+   "excess_mean_pct": -0.1748,
+   "excess_p": 0.9784,
+   "n": 1080,
+   "net_ci": [
+    -0.1905,
+    0.1471
+   ],
+   "net_mean_pct": -0.02,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 9.3,
+   "bh_equiv_pct": 0.1801,
+   "card": "S23",
+   "excess_ci": [
+    -0.5627,
+    -0.0438
+   ],
+   "excess_mean_pct": -0.3063,
+   "excess_p": 0.9906,
+   "n": 512,
+   "net_ci": [
+    -0.3826,
+    0.1363
+   ],
+   "net_mean_pct": -0.1262,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 10.17,
+   "bh_equiv_pct": 0.197,
+   "card": "S24",
+   "excess_ci": [
+    -0.861,
+    -0.3114
+   ],
+   "excess_mean_pct": -0.5881,
+   "excess_p": 0.9998,
+   "n": 344,
+   "net_ci": [
+    -0.664,
+    -0.1144
+   ],
+   "net_mean_pct": -0.3911,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 17.93,
+   "bh_equiv_pct": 0.3474,
+   "card": "S27",
+   "excess_ci": [
+    -1.7036,
+    -0.5647
+   ],
+   "excess_mean_pct": -1.1415,
+   "excess_p": 1.0,
+   "n": 204,
+   "net_ci": [
+    -1.3562,
+    -0.2174
+   ],
+   "net_mean_pct": -0.7941,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 19.17,
+   "bh_equiv_pct": 0.3714,
+   "card": "S27",
+   "excess_ci": [
+    -2.4282,
+    -0.9477
+   ],
+   "excess_mean_pct": -1.7136,
+   "excess_p": 1.0,
+   "n": 124,
+   "net_ci": [
+    -2.0568,
+    -0.5762
+   ],
+   "net_mean_pct": -1.3422,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 7.04,
+   "bh_equiv_pct": 0.1364,
+   "card": "S28",
+   "excess_ci": [
+    -0.6371,
+    -0.3878
+   ],
+   "excess_mean_pct": -0.5126,
+   "excess_p": 1.0,
+   "n": 1858,
+   "net_ci": [
+    -0.5006,
+    -0.2514
+   ],
+   "net_mean_pct": -0.3762,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 6.86,
+   "bh_equiv_pct": 0.1329,
+   "card": "S28",
+   "excess_ci": [
+    -0.6458,
+    -0.3846
+   ],
+   "excess_mean_pct": -0.5164,
+   "excess_p": 1.0,
+   "n": 1617,
+   "net_ci": [
+    -0.5129,
+    -0.2517
+   ],
+   "net_mean_pct": -0.3834,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 12.53,
+   "bh_equiv_pct": 0.2427,
+   "card": "S29",
+   "excess_ci": [
+    -0.8158,
+    -0.3441
+   ],
+   "excess_mean_pct": -0.5865,
+   "excess_p": 1.0,
+   "n": 859,
+   "net_ci": [
+    -0.5731,
+    -0.1013
+   ],
+   "net_mean_pct": -0.3437,
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 16.86,
+   "bh_equiv_pct": 0.3798,
+   "card": "S01",
+   "excess_ci": [
+    -1.3714,
+    -0.3691
+   ],
+   "excess_mean_pct": -0.8867,
+   "excess_p": 0.9996,
+   "n": 399,
+   "net_ci": [
+    -0.9916,
+    0.0107
+   ],
+   "net_mean_pct": -0.5069,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 16.82,
+   "bh_equiv_pct": 0.3788,
+   "card": "S01",
+   "excess_ci": [
+    -1.397,
+    -0.3511
+   ],
+   "excess_mean_pct": -0.8945,
+   "excess_p": 0.999,
+   "n": 359,
+   "net_ci": [
+    -1.0182,
+    0.0276
+   ],
+   "net_mean_pct": -0.5157,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 20.06,
+   "bh_equiv_pct": 0.4518,
+   "card": "S02",
+   "excess_ci": [
+    -1.3201,
+    0.0845
+   ],
+   "excess_mean_pct": -0.6278,
+   "excess_p": 0.9578,
+   "n": 290,
+   "net_ci": [
+    -0.8683,
+    0.5363
+   ],
+   "net_mean_pct": -0.176,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 25.65,
+   "bh_equiv_pct": 0.5779,
+   "card": "S03",
+   "excess_ci": [
+    -1.0549,
+    0.3258
+   ],
+   "excess_mean_pct": -0.3714,
+   "excess_p": 0.8562,
+   "n": 417,
+   "net_ci": [
+    -0.477,
+    0.9036
+   ],
+   "net_mean_pct": 0.2065,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 16.5,
+   "bh_equiv_pct": 0.3716,
+   "card": "S03",
+   "excess_ci": [
+    -1.1277,
+    -0.2226
+   ],
+   "excess_mean_pct": -0.6773,
+   "excess_p": 0.9986,
+   "n": 401,
+   "net_ci": [
+    -0.7561,
+    0.149
+   ],
+   "net_mean_pct": -0.3057,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 20.2,
+   "bh_equiv_pct": 0.4551,
+   "card": "S04",
+   "excess_ci": [
+    -1.2293,
+    -0.1697
+   ],
+   "excess_mean_pct": -0.6958,
+   "excess_p": 0.9954,
+   "n": 463,
+   "net_ci": [
+    -0.7742,
+    0.2854
+   ],
+   "net_mean_pct": -0.2407,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 17.48,
+   "bh_equiv_pct": 0.3938,
+   "card": "S05",
+   "excess_ci": [
+    -1.2743,
+    -0.385
+   ],
+   "excess_mean_pct": -0.8311,
+   "excess_p": 0.9998,
+   "n": 675,
+   "net_ci": [
+    -0.8804,
+    0.0088
+   ],
+   "net_mean_pct": -0.4372,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 12.0,
+   "bh_equiv_pct": 0.2703,
+   "card": "S06",
+   "excess_ci": [
+    -0.665,
+    -0.0764
+   ],
+   "excess_mean_pct": -0.3733,
+   "excess_p": 0.9938,
+   "n": 899,
+   "net_ci": [
+    -0.3947,
+    0.1939
+   ],
+   "net_mean_pct": -0.1031,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 33.67,
+   "bh_equiv_pct": 0.7584,
+   "card": "S07",
+   "excess_ci": [
+    -6.0316,
+    2.1009
+   ],
+   "excess_mean_pct": -2.2161,
+   "excess_p": 0.854,
+   "n": 12,
+   "net_ci": [
+    -5.2732,
+    2.8593
+   ],
+   "net_mean_pct": -1.4578,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "INSUFFICIENT",
+   "verdict_net": "INSUFFICIENT"
+  },
+  {
+   "avg_hold_bars": 13.81,
+   "bh_equiv_pct": 0.3112,
+   "card": "S07",
+   "excess_ci": [
+    -0.9,
+    0.3569
+   ],
+   "excess_mean_pct": -0.2871,
+   "excess_p": 0.8218,
+   "n": 153,
+   "net_ci": [
+    -0.5888,
+    0.6681
+   ],
+   "net_mean_pct": 0.0241,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 18.95,
+   "bh_equiv_pct": 0.4268,
+   "card": "S08",
+   "excess_ci": [
+    -0.8417,
+    0.6337
+   ],
+   "excess_mean_pct": -0.1121,
+   "excess_p": 0.6124,
+   "n": 220,
+   "net_ci": [
+    -0.4149,
+    1.0605
+   ],
+   "net_mean_pct": 0.3147,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 18.29,
+   "bh_equiv_pct": 0.412,
+   "card": "S10",
+   "excess_ci": [
+    -2.9026,
+    0.4376
+   ],
+   "excess_mean_pct": -1.2597,
+   "excess_p": 0.924,
+   "n": 39,
+   "net_ci": [
+    -2.4906,
+    0.8495
+   ],
+   "net_mean_pct": -0.8478,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "INSUFFICIENT",
+   "verdict_net": "INSUFFICIENT"
+  },
+  {
+   "avg_hold_bars": 18.08,
+   "bh_equiv_pct": 0.4074,
+   "card": "S10",
+   "excess_ci": [
+    -2.2319,
+    0.3482
+   ],
+   "excess_mean_pct": -0.9832,
+   "excess_p": 0.9288,
+   "n": 56,
+   "net_ci": [
+    -1.8245,
+    0.7556
+   ],
+   "net_mean_pct": -0.5759,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "INSUFFICIENT",
+   "verdict_net": "INSUFFICIENT"
+  },
+  {
+   "avg_hold_bars": 22.27,
+   "bh_equiv_pct": 0.5016,
+   "card": "S11",
+   "excess_ci": [
+    -2.0169,
+    1.1149
+   ],
+   "excess_mean_pct": -0.5069,
+   "excess_p": 0.7368,
+   "n": 52,
+   "net_ci": [
+    -1.5152,
+    1.6166
+   ],
+   "net_mean_pct": -0.0053,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "INSUFFICIENT",
+   "verdict_net": "INSUFFICIENT"
+  },
+  {
+   "avg_hold_bars": 19.4,
+   "bh_equiv_pct": 0.4371,
+   "card": "S11",
+   "excess_ci": [
+    -1.3091,
+    1.6195
+   ],
+   "excess_mean_pct": 0.1077,
+   "excess_p": 0.4662,
+   "n": 68,
+   "net_ci": [
+    -0.872,
+    2.0566
+   ],
+   "net_mean_pct": 0.5448,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "INSUFFICIENT",
+   "verdict_net": "INSUFFICIENT"
+  },
+  {
+   "avg_hold_bars": 35.88,
+   "bh_equiv_pct": 0.8083,
+   "card": "S12",
+   "excess_ci": [
+    -2.7686,
+    1.8915
+   ],
+   "excess_mean_pct": -0.4907,
+   "excess_p": 0.6644,
+   "n": 39,
+   "net_ci": [
+    -1.9604,
+    2.6997
+   ],
+   "net_mean_pct": 0.3175,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "INSUFFICIENT",
+   "verdict_net": "INSUFFICIENT"
+  },
+  {
+   "avg_hold_bars": 35.46,
+   "bh_equiv_pct": 0.7988,
+   "card": "S12",
+   "excess_ci": [
+    -2.7185,
+    2.4819
+   ],
+   "excess_mean_pct": -0.1994,
+   "excess_p": 0.5696,
+   "n": 33,
+   "net_ci": [
+    -1.9196,
+    3.2808
+   ],
+   "net_mean_pct": 0.5995,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "INSUFFICIENT",
+   "verdict_net": "INSUFFICIENT"
+  },
+  {
+   "avg_hold_bars": 40.77,
+   "bh_equiv_pct": 0.9184,
+   "card": "S13",
+   "excess_ci": [
+    -1.5432,
+    7.2943
+   ],
+   "excess_mean_pct": 2.5588,
+   "excess_p": 0.125,
+   "n": 27,
+   "net_ci": [
+    -0.6248,
+    8.2127
+   ],
+   "net_mean_pct": 3.4772,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "INSUFFICIENT",
+   "verdict_net": "INSUFFICIENT"
+  },
+  {
+   "avg_hold_bars": 43.85,
+   "bh_equiv_pct": 0.9878,
+   "card": "S13",
+   "excess_ci": [
+    -0.1287,
+    9.5601
+   ],
+   "excess_mean_pct": 4.3281,
+   "excess_p": 0.0288,
+   "n": 23,
+   "net_ci": [
+    0.859,
+    10.5479
+   ],
+   "net_mean_pct": 5.3159,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "INSUFFICIENT",
+   "verdict_net": "INSUFFICIENT"
+  },
+  {
+   "avg_hold_bars": 15.99,
+   "bh_equiv_pct": 0.3602,
+   "card": "S14",
+   "excess_ci": [
+    -1.7478,
+    -0.6503
+   ],
+   "excess_mean_pct": -1.2028,
+   "excess_p": 1.0,
+   "n": 382,
+   "net_ci": [
+    -1.3876,
+    -0.2901
+   ],
+   "net_mean_pct": -0.8425,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 18.96,
+   "bh_equiv_pct": 0.4271,
+   "card": "S15",
+   "excess_ci": [
+    -0.8898,
+    0.5631
+   ],
+   "excess_mean_pct": -0.1749,
+   "excess_p": 0.6908,
+   "n": 278,
+   "net_ci": [
+    -0.4628,
+    0.9901
+   ],
+   "net_mean_pct": 0.2521,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 11.09,
+   "bh_equiv_pct": 0.2498,
+   "card": "S16",
+   "excess_ci": [
+    -0.6176,
+    -0.0332
+   ],
+   "excess_mean_pct": -0.3273,
+   "excess_p": 0.9852,
+   "n": 753,
+   "net_ci": [
+    -0.3678,
+    0.2166
+   ],
+   "net_mean_pct": -0.0775,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 11.39,
+   "bh_equiv_pct": 0.2566,
+   "card": "S17",
+   "excess_ci": [
+    -0.8635,
+    -0.3047
+   ],
+   "excess_mean_pct": -0.591,
+   "excess_p": 1.0,
+   "n": 960,
+   "net_ci": [
+    -0.6069,
+    -0.0481
+   ],
+   "net_mean_pct": -0.3343,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 11.44,
+   "bh_equiv_pct": 0.2578,
+   "card": "S17",
+   "excess_ci": [
+    -0.7939,
+    -0.2012
+   ],
+   "excess_mean_pct": -0.4958,
+   "excess_p": 0.9994,
+   "n": 837,
+   "net_ci": [
+    -0.5361,
+    0.0565
+   ],
+   "net_mean_pct": -0.238,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 14.54,
+   "bh_equiv_pct": 0.3275,
+   "card": "S18",
+   "excess_ci": [
+    -0.7463,
+    0.0654
+   ],
+   "excess_mean_pct": -0.3553,
+   "excess_p": 0.9534,
+   "n": 547,
+   "net_ci": [
+    -0.4188,
+    0.3929
+   ],
+   "net_mean_pct": -0.0278,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 15.0,
+   "bh_equiv_pct": 0.338,
+   "card": "S18",
+   "excess_ci": [
+    -0.8628,
+    0.0489
+   ],
+   "excess_mean_pct": -0.4044,
+   "excess_p": 0.9604,
+   "n": 452,
+   "net_ci": [
+    -0.5248,
+    0.3869
+   ],
+   "net_mean_pct": -0.0665,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 27.03,
+   "bh_equiv_pct": 0.609,
+   "card": "S19",
+   "excess_ci": [
+    -1.406,
+    -0.1583
+   ],
+   "excess_mean_pct": -0.796,
+   "excess_p": 0.9928,
+   "n": 441,
+   "net_ci": [
+    -0.797,
+    0.4507
+   ],
+   "net_mean_pct": -0.187,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 23.33,
+   "bh_equiv_pct": 0.5255,
+   "card": "S20",
+   "excess_ci": [
+    -1.3993,
+    -0.1715
+   ],
+   "excess_mean_pct": -0.8055,
+   "excess_p": 0.9928,
+   "n": 484,
+   "net_ci": [
+    -0.8738,
+    0.3541
+   ],
+   "net_mean_pct": -0.28,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 24.13,
+   "bh_equiv_pct": 0.5435,
+   "card": "S20",
+   "excess_ci": [
+    -1.1753,
+    0.468
+   ],
+   "excess_mean_pct": -0.3935,
+   "excess_p": 0.8194,
+   "n": 308,
+   "net_ci": [
+    -0.6317,
+    1.0116
+   ],
+   "net_mean_pct": 0.15,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 12.88,
+   "bh_equiv_pct": 0.2902,
+   "card": "S21",
+   "excess_ci": [
+    -1.1531,
+    0.0054
+   ],
+   "excess_mean_pct": -0.5861,
+   "excess_p": 0.9746,
+   "n": 180,
+   "net_ci": [
+    -0.8629,
+    0.2956
+   ],
+   "net_mean_pct": -0.2959,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 12.53,
+   "bh_equiv_pct": 0.2822,
+   "card": "S21",
+   "excess_ci": [
+    -1.2596,
+    -0.2464
+   ],
+   "excess_mean_pct": -0.7522,
+   "excess_p": 0.9974,
+   "n": 239,
+   "net_ci": [
+    -0.9774,
+    0.0358
+   ],
+   "net_mean_pct": -0.47,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 19.97,
+   "bh_equiv_pct": 0.4499,
+   "card": "S22",
+   "excess_ci": [
+    -1.6481,
+    -0.3031
+   ],
+   "excess_mean_pct": -0.9881,
+   "excess_p": 0.9984,
+   "n": 315,
+   "net_ci": [
+    -1.1982,
+    0.1468
+   ],
+   "net_mean_pct": -0.5382,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 8.29,
+   "bh_equiv_pct": 0.1868,
+   "card": "S23",
+   "excess_ci": [
+    -0.5337,
+    -0.0782
+   ],
+   "excess_mean_pct": -0.3068,
+   "excess_p": 0.9946,
+   "n": 1057,
+   "net_ci": [
+    -0.3469,
+    0.1086
+   ],
+   "net_mean_pct": -0.12,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 9.68,
+   "bh_equiv_pct": 0.2181,
+   "card": "S23",
+   "excess_ci": [
+    -0.5209,
+    0.2413
+   ],
+   "excess_mean_pct": -0.1389,
+   "excess_p": 0.7582,
+   "n": 457,
+   "net_ci": [
+    -0.3028,
+    0.4593
+   ],
+   "net_mean_pct": 0.0792,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 10.71,
+   "bh_equiv_pct": 0.2413,
+   "card": "S24",
+   "excess_ci": [
+    -0.5712,
+    0.2609
+   ],
+   "excess_mean_pct": -0.1672,
+   "excess_p": 0.7942,
+   "n": 349,
+   "net_ci": [
+    -0.33,
+    0.5021
+   ],
+   "net_mean_pct": 0.0741,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 17.13,
+   "bh_equiv_pct": 0.3858,
+   "card": "S27",
+   "excess_ci": [
+    -2.121,
+    -0.4797
+   ],
+   "excess_mean_pct": -1.3141,
+   "excess_p": 0.9992,
+   "n": 190,
+   "net_ci": [
+    -1.7352,
+    -0.0939
+   ],
+   "net_mean_pct": -0.9283,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 18.61,
+   "bh_equiv_pct": 0.4192,
+   "card": "S27",
+   "excess_ci": [
+    -2.6956,
+    -0.1756
+   ],
+   "excess_mean_pct": -1.4145,
+   "excess_p": 0.9874,
+   "n": 109,
+   "net_ci": [
+    -2.2764,
+    0.2436
+   ],
+   "net_mean_pct": -0.9953,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 6.72,
+   "bh_equiv_pct": 0.1514,
+   "card": "S28",
+   "excess_ci": [
+    -0.71,
+    -0.4016
+   ],
+   "excess_mean_pct": -0.5578,
+   "excess_p": 1.0,
+   "n": 1939,
+   "net_ci": [
+    -0.5586,
+    -0.2501
+   ],
+   "net_mean_pct": -0.4063,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 6.7,
+   "bh_equiv_pct": 0.1509,
+   "card": "S28",
+   "excess_ci": [
+    -0.7373,
+    -0.3948
+   ],
+   "excess_mean_pct": -0.5683,
+   "excess_p": 1.0,
+   "n": 1637,
+   "net_ci": [
+    -0.5863,
+    -0.2438
+   ],
+   "net_mean_pct": -0.4174,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 11.9,
+   "bh_equiv_pct": 0.268,
+   "card": "S29",
+   "excess_ci": [
+    -0.7245,
+    -0.0602
+   ],
+   "excess_mean_pct": -0.3933,
+   "excess_p": 0.988,
+   "n": 850,
+   "net_ci": [
+    -0.4565,
+    0.2078
+   ],
+   "net_mean_pct": -0.1252,
+   "symbol": "ETHUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 17.81,
+   "bh_equiv_pct": 0.8851,
+   "card": "S01",
+   "excess_ci": [
+    -1.4235,
+    0.2203
+   ],
+   "excess_mean_pct": -0.6229,
+   "excess_p": 0.9302,
+   "n": 406,
+   "net_ci": [
+    -0.5384,
+    1.1054
+   ],
+   "net_mean_pct": 0.2622,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 18.14,
+   "bh_equiv_pct": 0.9018,
+   "card": "S01",
+   "excess_ci": [
+    -1.1651,
+    0.6149
+   ],
+   "excess_mean_pct": -0.2813,
+   "excess_p": 0.7324,
+   "n": 366,
+   "net_ci": [
+    -0.2633,
+    1.5168
+   ],
+   "net_mean_pct": 0.6205,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 19.96,
+   "bh_equiv_pct": 0.9922,
+   "card": "S02",
+   "excess_ci": [
+    -1.4699,
+    0.6264
+   ],
+   "excess_mean_pct": -0.4319,
+   "excess_p": 0.786,
+   "n": 275,
+   "net_ci": [
+    -0.4777,
+    1.6186
+   ],
+   "net_mean_pct": 0.5603,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 26.74,
+   "bh_equiv_pct": 1.3289,
+   "card": "S03",
+   "excess_ci": [
+    -1.0253,
+    1.2459
+   ],
+   "excess_mean_pct": 0.0904,
+   "excess_p": 0.4382,
+   "n": 374,
+   "net_ci": [
+    0.3037,
+    2.5749
+   ],
+   "net_mean_pct": 1.4194,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "PASS"
+  },
+  {
+   "avg_hold_bars": 16.31,
+   "bh_equiv_pct": 0.8108,
+   "card": "S03",
+   "excess_ci": [
+    -1.0815,
+    0.485
+   ],
+   "excess_mean_pct": -0.3065,
+   "excess_p": 0.785,
+   "n": 388,
+   "net_ci": [
+    -0.2707,
+    1.2958
+   ],
+   "net_mean_pct": 0.5043,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 19.83,
+   "bh_equiv_pct": 0.9858,
+   "card": "S04",
+   "excess_ci": [
+    -1.9315,
+    -0.3364
+   ],
+   "excess_mean_pct": -1.1536,
+   "excess_p": 0.9982,
+   "n": 461,
+   "net_ci": [
+    -0.9458,
+    0.6493
+   ],
+   "net_mean_pct": -0.1678,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 18.97,
+   "bh_equiv_pct": 0.9428,
+   "card": "S05",
+   "excess_ci": [
+    -1.6928,
+    -0.2228
+   ],
+   "excess_mean_pct": -0.965,
+   "excess_p": 0.9914,
+   "n": 637,
+   "net_ci": [
+    -0.7501,
+    0.7199
+   ],
+   "net_mean_pct": -0.0222,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 12.02,
+   "bh_equiv_pct": 0.5974,
+   "card": "S06",
+   "excess_ci": [
+    -0.9089,
+    0.0297
+   ],
+   "excess_mean_pct": -0.4483,
+   "excess_p": 0.9676,
+   "n": 930,
+   "net_ci": [
+    -0.3115,
+    0.6272
+   ],
+   "net_mean_pct": 0.1491,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 45.03,
+   "bh_equiv_pct": 2.238,
+   "card": "S07",
+   "excess_ci": [
+    -7.863,
+    4.0517
+   ],
+   "excess_mean_pct": -1.9527,
+   "excess_p": 0.7392,
+   "n": 12,
+   "net_ci": [
+    -5.625,
+    6.2897
+   ],
+   "net_mean_pct": 0.2853,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "INSUFFICIENT",
+   "verdict_net": "INSUFFICIENT"
+  },
+  {
+   "avg_hold_bars": 12.61,
+   "bh_equiv_pct": 0.6268,
+   "card": "S07",
+   "excess_ci": [
+    -1.688,
+    0.0536
+   ],
+   "excess_mean_pct": -0.8428,
+   "excess_p": 0.9676,
+   "n": 148,
+   "net_ci": [
+    -1.0612,
+    0.6803
+   ],
+   "net_mean_pct": -0.216,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 18.06,
+   "bh_equiv_pct": 0.8977,
+   "card": "S08",
+   "excess_ci": [
+    -1.3502,
+    1.1049
+   ],
+   "excess_mean_pct": -0.1297,
+   "excess_p": 0.5962,
+   "n": 206,
+   "net_ci": [
+    -0.4526,
+    2.0026
+   ],
+   "net_mean_pct": 0.768,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 23.35,
+   "bh_equiv_pct": 1.1606,
+   "card": "S10",
+   "excess_ci": [
+    -4.6274,
+    4.4221
+   ],
+   "excess_mean_pct": -0.2318,
+   "excess_p": 0.5434,
+   "n": 35,
+   "net_ci": [
+    -3.4668,
+    5.5827
+   ],
+   "net_mean_pct": 0.9288,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "INSUFFICIENT",
+   "verdict_net": "INSUFFICIENT"
+  },
+  {
+   "avg_hold_bars": 22.72,
+   "bh_equiv_pct": 1.1292,
+   "card": "S10",
+   "excess_ci": [
+    -5.7836,
+    1.119
+   ],
+   "excess_mean_pct": -2.3844,
+   "excess_p": 0.9088,
+   "n": 46,
+   "net_ci": [
+    -4.6543,
+    2.2482
+   ],
+   "net_mean_pct": -1.2552,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "INSUFFICIENT",
+   "verdict_net": "INSUFFICIENT"
+  },
+  {
+   "avg_hold_bars": 29.25,
+   "bh_equiv_pct": 1.4539,
+   "card": "S11",
+   "excess_ci": [
+    -2.7273,
+    3.7149
+   ],
+   "excess_mean_pct": 0.3859,
+   "excess_p": 0.4096,
+   "n": 33,
+   "net_ci": [
+    -1.2735,
+    5.1687
+   ],
+   "net_mean_pct": 1.8398,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "INSUFFICIENT",
+   "verdict_net": "INSUFFICIENT"
+  },
+  {
+   "avg_hold_bars": 18.86,
+   "bh_equiv_pct": 0.9374,
+   "card": "S11",
+   "excess_ci": [
+    -3.4677,
+    4.448
+   ],
+   "excess_mean_pct": 0.2942,
+   "excess_p": 0.451,
+   "n": 42,
+   "net_ci": [
+    -2.5303,
+    5.3854
+   ],
+   "net_mean_pct": 1.2317,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "INSUFFICIENT",
+   "verdict_net": "INSUFFICIENT"
+  },
+  {
+   "avg_hold_bars": 39.04,
+   "bh_equiv_pct": 1.9404,
+   "card": "S12",
+   "excess_ci": [
+    -6.9882,
+    4.7353
+   ],
+   "excess_mean_pct": -0.9418,
+   "excess_p": 0.6234,
+   "n": 23,
+   "net_ci": [
+    -5.0478,
+    6.6757
+   ],
+   "net_mean_pct": 0.9986,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "INSUFFICIENT",
+   "verdict_net": "INSUFFICIENT"
+  },
+  {
+   "avg_hold_bars": 41.4,
+   "bh_equiv_pct": 2.0577,
+   "card": "S12",
+   "excess_ci": [
+    -7.7399,
+    4.6008
+   ],
+   "excess_mean_pct": -1.5057,
+   "excess_p": 0.697,
+   "n": 21,
+   "net_ci": [
+    -5.6822,
+    6.6586
+   ],
+   "net_mean_pct": 0.552,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "INSUFFICIENT",
+   "verdict_net": "INSUFFICIENT"
+  },
+  {
+   "avg_hold_bars": 42.5,
+   "bh_equiv_pct": 2.1125,
+   "card": "S13",
+   "excess_ci": [
+    -3.9772,
+    4.8496
+   ],
+   "excess_mean_pct": 0.3931,
+   "excess_p": 0.4254,
+   "n": 29,
+   "net_ci": [
+    -1.8648,
+    6.9621
+   ],
+   "net_mean_pct": 2.5056,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "INSUFFICIENT",
+   "verdict_net": "INSUFFICIENT"
+  },
+  {
+   "avg_hold_bars": 42.87,
+   "bh_equiv_pct": 2.1308,
+   "card": "S13",
+   "excess_ci": [
+    -6.6983,
+    3.4987
+   ],
+   "excess_mean_pct": -1.5429,
+   "excess_p": 0.7198,
+   "n": 23,
+   "net_ci": [
+    -4.5675,
+    5.6296
+   ],
+   "net_mean_pct": 0.5879,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "INSUFFICIENT",
+   "verdict_net": "INSUFFICIENT"
+  },
+  {
+   "avg_hold_bars": 17.03,
+   "bh_equiv_pct": 0.8466,
+   "card": "S14",
+   "excess_ci": [
+    -1.1801,
+    0.5387
+   ],
+   "excess_mean_pct": -0.328,
+   "excess_p": 0.7764,
+   "n": 401,
+   "net_ci": [
+    -0.3335,
+    1.3853
+   ],
+   "net_mean_pct": 0.5186,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 16.93,
+   "bh_equiv_pct": 0.8417,
+   "card": "S15",
+   "excess_ci": [
+    -1.9675,
+    -0.1642
+   ],
+   "excess_mean_pct": -1.091,
+   "excess_p": 0.9896,
+   "n": 346,
+   "net_ci": [
+    -1.1258,
+    0.6775
+   ],
+   "net_mean_pct": -0.2493,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 10.59,
+   "bh_equiv_pct": 0.5264,
+   "card": "S16",
+   "excess_ci": [
+    -0.9193,
+    -0.1595
+   ],
+   "excess_mean_pct": -0.5385,
+   "excess_p": 0.9976,
+   "n": 772,
+   "net_ci": [
+    -0.3928,
+    0.367
+   ],
+   "net_mean_pct": -0.012,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 11.35,
+   "bh_equiv_pct": 0.564,
+   "card": "S17",
+   "excess_ci": [
+    -1.5031,
+    -0.6816
+   ],
+   "excess_mean_pct": -1.0934,
+   "excess_p": 1.0,
+   "n": 947,
+   "net_ci": [
+    -0.939,
+    -0.1175
+   ],
+   "net_mean_pct": -0.5293,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 11.45,
+   "bh_equiv_pct": 0.5692,
+   "card": "S17",
+   "excess_ci": [
+    -1.6277,
+    -0.7491
+   ],
+   "excess_mean_pct": -1.1913,
+   "excess_p": 1.0,
+   "n": 815,
+   "net_ci": [
+    -1.0585,
+    -0.1799
+   ],
+   "net_mean_pct": -0.6221,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 14.35,
+   "bh_equiv_pct": 0.7132,
+   "card": "S18",
+   "excess_ci": [
+    -1.6163,
+    -0.2999
+   ],
+   "excess_mean_pct": -0.9707,
+   "excess_p": 0.9982,
+   "n": 555,
+   "net_ci": [
+    -0.9031,
+    0.4132
+   ],
+   "net_mean_pct": -0.2576,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 14.73,
+   "bh_equiv_pct": 0.7319,
+   "card": "S18",
+   "excess_ci": [
+    -1.9708,
+    -0.5924
+   ],
+   "excess_mean_pct": -1.2846,
+   "excess_p": 0.9996,
+   "n": 481,
+   "net_ci": [
+    -1.2389,
+    0.1395
+   ],
+   "net_mean_pct": -0.5527,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 28.45,
+   "bh_equiv_pct": 1.4141,
+   "card": "S19",
+   "excess_ci": [
+    -1.514,
+    0.624
+   ],
+   "excess_mean_pct": -0.4612,
+   "excess_p": 0.8036,
+   "n": 425,
+   "net_ci": [
+    -0.0999,
+    2.0381
+   ],
+   "net_mean_pct": 0.9529,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 25.62,
+   "bh_equiv_pct": 1.2736,
+   "card": "S20",
+   "excess_ci": [
+    -1.5275,
+    0.4879
+   ],
+   "excess_mean_pct": -0.5198,
+   "excess_p": 0.8408,
+   "n": 450,
+   "net_ci": [
+    -0.2539,
+    1.7615
+   ],
+   "net_mean_pct": 0.7537,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 24.34,
+   "bh_equiv_pct": 1.2096,
+   "card": "S20",
+   "excess_ci": [
+    -1.5309,
+    1.0687
+   ],
+   "excess_mean_pct": -0.2366,
+   "excess_p": 0.6424,
+   "n": 325,
+   "net_ci": [
+    -0.3212,
+    2.2783
+   ],
+   "net_mean_pct": 0.9731,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 12.81,
+   "bh_equiv_pct": 0.6366,
+   "card": "S21",
+   "excess_ci": [
+    -1.935,
+    -0.3428
+   ],
+   "excess_mean_pct": -1.1408,
+   "excess_p": 0.998,
+   "n": 191,
+   "net_ci": [
+    -1.2983,
+    0.2939
+   ],
+   "net_mean_pct": -0.5042,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 13.13,
+   "bh_equiv_pct": 0.6528,
+   "card": "S21",
+   "excess_ci": [
+    -1.707,
+    -0.2878
+   ],
+   "excess_mean_pct": -1.0213,
+   "excess_p": 0.9974,
+   "n": 262,
+   "net_ci": [
+    -1.0542,
+    0.365
+   ],
+   "net_mean_pct": -0.3686,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 23.68,
+   "bh_equiv_pct": 1.1768,
+   "card": "S22",
+   "excess_ci": [
+    -0.97,
+    1.4353
+   ],
+   "excess_mean_pct": 0.2174,
+   "excess_p": 0.358,
+   "n": 265,
+   "net_ci": [
+    0.2069,
+    2.6121
+   ],
+   "net_mean_pct": 1.3942,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "PASS"
+  },
+  {
+   "avg_hold_bars": 8.47,
+   "bh_equiv_pct": 0.421,
+   "card": "S23",
+   "excess_ci": [
+    -0.8358,
+    -0.1274
+   ],
+   "excess_mean_pct": -0.4852,
+   "excess_p": 0.9944,
+   "n": 995,
+   "net_ci": [
+    -0.4148,
+    0.2936
+   ],
+   "net_mean_pct": -0.0642,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 9.69,
+   "bh_equiv_pct": 0.4814,
+   "card": "S23",
+   "excess_ci": [
+    -1.0741,
+    0.0737
+   ],
+   "excess_mean_pct": -0.5036,
+   "excess_p": 0.9546,
+   "n": 405,
+   "net_ci": [
+    -0.5927,
+    0.5551
+   ],
+   "net_mean_pct": -0.0222,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 10.34,
+   "bh_equiv_pct": 0.5138,
+   "card": "S24",
+   "excess_ci": [
+    -1.8903,
+    -0.4519
+   ],
+   "excess_mean_pct": -1.1872,
+   "excess_p": 0.9988,
+   "n": 357,
+   "net_ci": [
+    -1.3765,
+    0.062
+   ],
+   "net_mean_pct": -0.6733,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 16.34,
+   "bh_equiv_pct": 0.812,
+   "card": "S27",
+   "excess_ci": [
+    -2.7585,
+    -0.1585
+   ],
+   "excess_mean_pct": -1.4447,
+   "excess_p": 0.9874,
+   "n": 207,
+   "net_ci": [
+    -1.9465,
+    0.6535
+   ],
+   "net_mean_pct": -0.6327,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 17.44,
+   "bh_equiv_pct": 0.8666,
+   "card": "S27",
+   "excess_ci": [
+    -3.8238,
+    -0.2639
+   ],
+   "excess_mean_pct": -2.0279,
+   "excess_p": 0.9854,
+   "n": 137,
+   "net_ci": [
+    -2.9572,
+    0.6027
+   ],
+   "net_mean_pct": -1.1613,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 6.42,
+   "bh_equiv_pct": 0.3192,
+   "card": "S28",
+   "excess_ci": [
+    -1.0793,
+    -0.609
+   ],
+   "excess_mean_pct": -0.8465,
+   "excess_p": 1.0,
+   "n": 1994,
+   "net_ci": [
+    -0.7601,
+    -0.2898
+   ],
+   "net_mean_pct": -0.5272,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 6.38,
+   "bh_equiv_pct": 0.3171,
+   "card": "S28",
+   "excess_ci": [
+    -1.1114,
+    -0.6152
+   ],
+   "excess_mean_pct": -0.8661,
+   "excess_p": 1.0,
+   "n": 1670,
+   "net_ci": [
+    -0.7942,
+    -0.2981
+   ],
+   "net_mean_pct": -0.5489,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 11.03,
+   "bh_equiv_pct": 0.5482,
+   "card": "S29",
+   "excess_ci": [
+    -1.5241,
+    -0.6362
+   ],
+   "excess_mean_pct": -1.0837,
+   "excess_p": 0.9998,
+   "n": 879,
+   "net_ci": [
+    -0.9759,
+    -0.088
+   ],
+   "net_mean_pct": -0.5355,
+   "symbol": "SOLUSDT",
+   "tf": "4h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 28.34,
+   "bh_equiv_pct": 0.1388,
+   "card": "S01",
+   "excess_ci": [
+    -0.4208,
+    -0.2292
+   ],
+   "excess_mean_pct": -0.3265,
+   "excess_p": 1.0,
+   "n": 1498,
+   "net_ci": [
+    -0.282,
+    -0.0903
+   ],
+   "net_mean_pct": -0.1876,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 29.44,
+   "bh_equiv_pct": 0.1442,
+   "card": "S01",
+   "excess_ci": [
+    -0.4754,
+    -0.2677
+   ],
+   "excess_mean_pct": -0.3678,
+   "excess_p": 1.0,
+   "n": 1368,
+   "net_ci": [
+    -0.3312,
+    -0.1235
+   ],
+   "net_mean_pct": -0.2236,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 33.4,
+   "bh_equiv_pct": 0.1636,
+   "card": "S02",
+   "excess_ci": [
+    -0.553,
+    -0.2789
+   ],
+   "excess_mean_pct": -0.4171,
+   "excess_p": 1.0,
+   "n": 1070,
+   "net_ci": [
+    -0.3894,
+    -0.1153
+   ],
+   "net_mean_pct": -0.2536,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 34.44,
+   "bh_equiv_pct": 0.1687,
+   "card": "S03",
+   "excess_ci": [
+    -0.3878,
+    -0.0998
+   ],
+   "excess_mean_pct": -0.2434,
+   "excess_p": 0.9994,
+   "n": 1409,
+   "net_ci": [
+    -0.2191,
+    0.0689
+   ],
+   "net_mean_pct": -0.0747,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 27.85,
+   "bh_equiv_pct": 0.1364,
+   "card": "S03",
+   "excess_ci": [
+    -0.4086,
+    -0.2202
+   ],
+   "excess_mean_pct": -0.3159,
+   "excess_p": 1.0,
+   "n": 1379,
+   "net_ci": [
+    -0.2722,
+    -0.0838
+   ],
+   "net_mean_pct": -0.1795,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 25.38,
+   "bh_equiv_pct": 0.1243,
+   "card": "S04",
+   "excess_ci": [
+    -0.2752,
+    -0.0646
+   ],
+   "excess_mean_pct": -0.1703,
+   "excess_p": 0.999,
+   "n": 1762,
+   "net_ci": [
+    -0.1509,
+    0.0598
+   ],
+   "net_mean_pct": -0.0459,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 20.14,
+   "bh_equiv_pct": 0.0987,
+   "card": "S05",
+   "excess_ci": [
+    -0.3166,
+    -0.1445
+   ],
+   "excess_mean_pct": -0.2321,
+   "excess_p": 1.0,
+   "n": 2669,
+   "net_ci": [
+    -0.2179,
+    -0.0459
+   ],
+   "net_mean_pct": -0.1334,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 14.88,
+   "bh_equiv_pct": 0.0729,
+   "card": "S06",
+   "excess_ci": [
+    -0.2815,
+    -0.1627
+   ],
+   "excess_mean_pct": -0.2226,
+   "excess_p": 1.0,
+   "n": 3471,
+   "net_ci": [
+    -0.2086,
+    -0.0899
+   ],
+   "net_mean_pct": -0.1497,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 58.53,
+   "bh_equiv_pct": 0.2867,
+   "card": "S07",
+   "excess_ci": [
+    -1.2417,
+    0.305
+   ],
+   "excess_mean_pct": -0.4758,
+   "excess_p": 0.8874,
+   "n": 59,
+   "net_ci": [
+    -0.955,
+    0.5917
+   ],
+   "net_mean_pct": -0.1891,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "INSUFFICIENT",
+   "verdict_net": "INSUFFICIENT"
+  },
+  {
+   "avg_hold_bars": 29.74,
+   "bh_equiv_pct": 0.1457,
+   "card": "S07",
+   "excess_ci": [
+    -0.4176,
+    -0.1654
+   ],
+   "excess_mean_pct": -0.2934,
+   "excess_p": 1.0,
+   "n": 692,
+   "net_ci": [
+    -0.272,
+    -0.0197
+   ],
+   "net_mean_pct": -0.1478,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 32.17,
+   "bh_equiv_pct": 0.1576,
+   "card": "S08",
+   "excess_ci": [
+    -0.3779,
+    -0.0848
+   ],
+   "excess_mean_pct": -0.2302,
+   "excess_p": 0.9988,
+   "n": 976,
+   "net_ci": [
+    -0.2203,
+    0.0728
+   ],
+   "net_mean_pct": -0.0726,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 32.99,
+   "bh_equiv_pct": 0.1616,
+   "card": "S09",
+   "excess_ci": [
+    -0.3962,
+    -0.1446
+   ],
+   "excess_mean_pct": -0.2743,
+   "excess_p": 1.0,
+   "n": 1214,
+   "net_ci": [
+    -0.2346,
+    0.017
+   ],
+   "net_mean_pct": -0.1127,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 34.99,
+   "bh_equiv_pct": 0.1714,
+   "card": "S10",
+   "excess_ci": [
+    -0.5251,
+    -0.0285
+   ],
+   "excess_mean_pct": -0.2818,
+   "excess_p": 0.9868,
+   "n": 264,
+   "net_ci": [
+    -0.3537,
+    0.1429
+   ],
+   "net_mean_pct": -0.1104,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 29.58,
+   "bh_equiv_pct": 0.1449,
+   "card": "S10",
+   "excess_ci": [
+    -0.3706,
+    0.0606
+   ],
+   "excess_mean_pct": -0.1593,
+   "excess_p": 0.922,
+   "n": 351,
+   "net_ci": [
+    -0.2257,
+    0.2055
+   ],
+   "net_mean_pct": -0.0144,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 39.25,
+   "bh_equiv_pct": 0.1922,
+   "card": "S11",
+   "excess_ci": [
+    -0.5596,
+    -0.0684
+   ],
+   "excess_mean_pct": -0.3225,
+   "excess_p": 0.9958,
+   "n": 231,
+   "net_ci": [
+    -0.3674,
+    0.1238
+   ],
+   "net_mean_pct": -0.1302,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 32.48,
+   "bh_equiv_pct": 0.1591,
+   "card": "S11",
+   "excess_ci": [
+    -0.3943,
+    0.0449
+   ],
+   "excess_mean_pct": -0.1742,
+   "excess_p": 0.9416,
+   "n": 317,
+   "net_ci": [
+    -0.2352,
+    0.204
+   ],
+   "net_mean_pct": -0.0151,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 51.61,
+   "bh_equiv_pct": 0.2528,
+   "card": "S12",
+   "excess_ci": [
+    -0.7501,
+    0.1432
+   ],
+   "excess_mean_pct": -0.3105,
+   "excess_p": 0.9052,
+   "n": 144,
+   "net_ci": [
+    -0.4974,
+    0.396
+   ],
+   "net_mean_pct": -0.0577,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 50.32,
+   "bh_equiv_pct": 0.2465,
+   "card": "S12",
+   "excess_ci": [
+    -0.8114,
+    0.1674
+   ],
+   "excess_mean_pct": -0.3379,
+   "excess_p": 0.9114,
+   "n": 127,
+   "net_ci": [
+    -0.5649,
+    0.4139
+   ],
+   "net_mean_pct": -0.0914,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 53.38,
+   "bh_equiv_pct": 0.2615,
+   "card": "S13",
+   "excess_ci": [
+    -1.0236,
+    -0.0407
+   ],
+   "excess_mean_pct": -0.5329,
+   "excess_p": 0.9812,
+   "n": 160,
+   "net_ci": [
+    -0.7622,
+    0.2207
+   ],
+   "net_mean_pct": -0.2714,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 53.9,
+   "bh_equiv_pct": 0.264,
+   "card": "S13",
+   "excess_ci": [
+    -1.0075,
+    0.0624
+   ],
+   "excess_mean_pct": -0.4773,
+   "excess_p": 0.9616,
+   "n": 148,
+   "net_ci": [
+    -0.7434,
+    0.3264
+   ],
+   "net_mean_pct": -0.2133,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 27.99,
+   "bh_equiv_pct": 0.1371,
+   "card": "S14",
+   "excess_ci": [
+    -0.4578,
+    -0.2338
+   ],
+   "excess_mean_pct": -0.3458,
+   "excess_p": 1.0,
+   "n": 1372,
+   "net_ci": [
+    -0.3207,
+    -0.0967
+   ],
+   "net_mean_pct": -0.2087,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 33.15,
+   "bh_equiv_pct": 0.1624,
+   "card": "S15",
+   "excess_ci": [
+    -0.3882,
+    -0.1187
+   ],
+   "excess_mean_pct": -0.2534,
+   "excess_p": 0.9996,
+   "n": 1041,
+   "net_ci": [
+    -0.2259,
+    0.0436
+   ],
+   "net_mean_pct": -0.091,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 16.19,
+   "bh_equiv_pct": 0.0793,
+   "card": "S16",
+   "excess_ci": [
+    -0.2819,
+    -0.1823
+   ],
+   "excess_mean_pct": -0.2324,
+   "excess_p": 1.0,
+   "n": 3017,
+   "net_ci": [
+    -0.2026,
+    -0.103
+   ],
+   "net_mean_pct": -0.1531,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 15.18,
+   "bh_equiv_pct": 0.0744,
+   "card": "S17",
+   "excess_ci": [
+    -0.3558,
+    -0.2444
+   ],
+   "excess_mean_pct": -0.2992,
+   "excess_p": 1.0,
+   "n": 3550,
+   "net_ci": [
+    -0.2815,
+    -0.17
+   ],
+   "net_mean_pct": -0.2248,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 16.65,
+   "bh_equiv_pct": 0.0816,
+   "card": "S17",
+   "excess_ci": [
+    -0.3645,
+    -0.2549
+   ],
+   "excess_mean_pct": -0.3098,
+   "excess_p": 1.0,
+   "n": 3152,
+   "net_ci": [
+    -0.283,
+    -0.1734
+   ],
+   "net_mean_pct": -0.2282,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 22.45,
+   "bh_equiv_pct": 0.11,
+   "card": "S18",
+   "excess_ci": [
+    -0.3523,
+    -0.2013
+   ],
+   "excess_mean_pct": -0.2761,
+   "excess_p": 1.0,
+   "n": 2153,
+   "net_ci": [
+    -0.2424,
+    -0.0913
+   ],
+   "net_mean_pct": -0.1661,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 24.92,
+   "bh_equiv_pct": 0.1221,
+   "card": "S18",
+   "excess_ci": [
+    -0.3939,
+    -0.2205
+   ],
+   "excess_mean_pct": -0.3077,
+   "excess_p": 1.0,
+   "n": 1802,
+   "net_ci": [
+    -0.2718,
+    -0.0984
+   ],
+   "net_mean_pct": -0.1857,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 31.09,
+   "bh_equiv_pct": 0.1523,
+   "card": "S19",
+   "excess_ci": [
+    -0.4622,
+    -0.2091
+   ],
+   "excess_mean_pct": -0.338,
+   "excess_p": 1.0,
+   "n": 1727,
+   "net_ci": [
+    -0.3099,
+    -0.0568
+   ],
+   "net_mean_pct": -0.1857,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 28.75,
+   "bh_equiv_pct": 0.1408,
+   "card": "S20",
+   "excess_ci": [
+    -0.3807,
+    -0.1237
+   ],
+   "excess_mean_pct": -0.2539,
+   "excess_p": 1.0,
+   "n": 1783,
+   "net_ci": [
+    -0.2398,
+    0.0171
+   ],
+   "net_mean_pct": -0.1131,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 34.33,
+   "bh_equiv_pct": 0.1682,
+   "card": "S20",
+   "excess_ci": [
+    -0.5145,
+    -0.1968
+   ],
+   "excess_mean_pct": -0.3549,
+   "excess_p": 1.0,
+   "n": 1159,
+   "net_ci": [
+    -0.3463,
+    -0.0286
+   ],
+   "net_mean_pct": -0.1867,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 25.87,
+   "bh_equiv_pct": 0.1267,
+   "card": "S21",
+   "excess_ci": [
+    -0.3872,
+    -0.1325
+   ],
+   "excess_mean_pct": -0.2609,
+   "excess_p": 1.0,
+   "n": 569,
+   "net_ci": [
+    -0.2604,
+    -0.0058
+   ],
+   "net_mean_pct": -0.1341,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 24.38,
+   "bh_equiv_pct": 0.1194,
+   "card": "S21",
+   "excess_ci": [
+    -0.363,
+    -0.1393
+   ],
+   "excess_mean_pct": -0.2545,
+   "excess_p": 1.0,
+   "n": 814,
+   "net_ci": [
+    -0.2436,
+    -0.0199
+   ],
+   "net_mean_pct": -0.1351,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 29.79,
+   "bh_equiv_pct": 0.1459,
+   "card": "S22",
+   "excess_ci": [
+    -0.2985,
+    -0.0476
+   ],
+   "excess_mean_pct": -0.1734,
+   "excess_p": 0.9962,
+   "n": 1270,
+   "net_ci": [
+    -0.1525,
+    0.0983
+   ],
+   "net_mean_pct": -0.0275,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 12.94,
+   "bh_equiv_pct": 0.0634,
+   "card": "S23",
+   "excess_ci": [
+    -0.2267,
+    -0.1399
+   ],
+   "excess_mean_pct": -0.1827,
+   "excess_p": 1.0,
+   "n": 4014,
+   "net_ci": [
+    -0.1633,
+    -0.0765
+   ],
+   "net_mean_pct": -0.1193,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 19.94,
+   "bh_equiv_pct": 0.0977,
+   "card": "S23",
+   "excess_ci": [
+    -0.2196,
+    -0.0727
+   ],
+   "excess_mean_pct": -0.1457,
+   "excess_p": 1.0,
+   "n": 1785,
+   "net_ci": [
+    -0.1219,
+    0.0249
+   ],
+   "net_mean_pct": -0.048,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 22.12,
+   "bh_equiv_pct": 0.1084,
+   "card": "S24",
+   "excess_ci": [
+    -0.3245,
+    -0.1707
+   ],
+   "excess_mean_pct": -0.2465,
+   "excess_p": 1.0,
+   "n": 1314,
+   "net_ci": [
+    -0.2161,
+    -0.0624
+   ],
+   "net_mean_pct": -0.1382,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 27.1,
+   "bh_equiv_pct": 0.1328,
+   "card": "S27",
+   "excess_ci": [
+    -0.5651,
+    -0.2902
+   ],
+   "excess_mean_pct": -0.4289,
+   "excess_p": 1.0,
+   "n": 848,
+   "net_ci": [
+    -0.4323,
+    -0.1574
+   ],
+   "net_mean_pct": -0.2961,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 29.58,
+   "bh_equiv_pct": 0.1449,
+   "card": "S27",
+   "excess_ci": [
+    -0.6088,
+    -0.2428
+   ],
+   "excess_mean_pct": -0.428,
+   "excess_p": 1.0,
+   "n": 554,
+   "net_ci": [
+    -0.4639,
+    -0.0979
+   ],
+   "net_mean_pct": -0.2831,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 7.61,
+   "bh_equiv_pct": 0.0373,
+   "card": "S28",
+   "excess_ci": [
+    -0.2446,
+    -0.1817
+   ],
+   "excess_mean_pct": -0.2129,
+   "excess_p": 1.0,
+   "n": 7067,
+   "net_ci": [
+    -0.2074,
+    -0.1444
+   ],
+   "net_mean_pct": -0.1757,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 9.35,
+   "bh_equiv_pct": 0.0458,
+   "card": "S28",
+   "excess_ci": [
+    -0.2946,
+    -0.2199
+   ],
+   "excess_mean_pct": -0.2575,
+   "excess_p": 1.0,
+   "n": 4462,
+   "net_ci": [
+    -0.2488,
+    -0.1741
+   ],
+   "net_mean_pct": -0.2117,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 16.36,
+   "bh_equiv_pct": 0.0802,
+   "card": "S29",
+   "excess_ci": [
+    -0.3177,
+    -0.1893
+   ],
+   "excess_mean_pct": -0.2537,
+   "excess_p": 1.0,
+   "n": 3172,
+   "net_ci": [
+    -0.2376,
+    -0.1091
+   ],
+   "net_mean_pct": -0.1736,
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 28.15,
+   "bh_equiv_pct": 0.1614,
+   "card": "S01",
+   "excess_ci": [
+    -0.4542,
+    -0.1861
+   ],
+   "excess_mean_pct": -0.3199,
+   "excess_p": 1.0,
+   "n": 1497,
+   "net_ci": [
+    -0.2928,
+    -0.0247
+   ],
+   "net_mean_pct": -0.1585,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 29.48,
+   "bh_equiv_pct": 0.169,
+   "card": "S01",
+   "excess_ci": [
+    -0.4732,
+    -0.1931
+   ],
+   "excess_mean_pct": -0.3358,
+   "excess_p": 1.0,
+   "n": 1362,
+   "net_ci": [
+    -0.3041,
+    -0.024
+   ],
+   "net_mean_pct": -0.1668,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 34.2,
+   "bh_equiv_pct": 0.1961,
+   "card": "S02",
+   "excess_ci": [
+    -0.5573,
+    -0.1947
+   ],
+   "excess_mean_pct": -0.3776,
+   "excess_p": 1.0,
+   "n": 1085,
+   "net_ci": [
+    -0.3612,
+    0.0014
+   ],
+   "net_mean_pct": -0.1815,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 33.32,
+   "bh_equiv_pct": 0.191,
+   "card": "S03",
+   "excess_ci": [
+    -0.416,
+    -0.0323
+   ],
+   "excess_mean_pct": -0.2242,
+   "excess_p": 0.9876,
+   "n": 1499,
+   "net_ci": [
+    -0.225,
+    0.1587
+   ],
+   "net_mean_pct": -0.0331,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 26.88,
+   "bh_equiv_pct": 0.1541,
+   "card": "S03",
+   "excess_ci": [
+    -0.4699,
+    -0.214
+   ],
+   "excess_mean_pct": -0.3421,
+   "excess_p": 1.0,
+   "n": 1476,
+   "net_ci": [
+    -0.3158,
+    -0.0599
+   ],
+   "net_mean_pct": -0.188,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 24.24,
+   "bh_equiv_pct": 0.139,
+   "card": "S04",
+   "excess_ci": [
+    -0.4428,
+    -0.1641
+   ],
+   "excess_mean_pct": -0.3045,
+   "excess_p": 1.0,
+   "n": 1861,
+   "net_ci": [
+    -0.3039,
+    -0.0251
+   ],
+   "net_mean_pct": -0.1656,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 21.0,
+   "bh_equiv_pct": 0.1204,
+   "card": "S05",
+   "excess_ci": [
+    -0.3002,
+    -0.067
+   ],
+   "excess_mean_pct": -0.1856,
+   "excess_p": 0.999,
+   "n": 2556,
+   "net_ci": [
+    -0.1797,
+    0.0534
+   ],
+   "net_mean_pct": -0.0652,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 14.61,
+   "bh_equiv_pct": 0.0838,
+   "card": "S06",
+   "excess_ci": [
+    -0.3232,
+    -0.1655
+   ],
+   "excess_mean_pct": -0.2435,
+   "excess_p": 1.0,
+   "n": 3562,
+   "net_ci": [
+    -0.2394,
+    -0.0817
+   ],
+   "net_mean_pct": -0.1597,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 58.06,
+   "bh_equiv_pct": 0.3329,
+   "card": "S07",
+   "excess_ci": [
+    -1.9713,
+    0.2568
+   ],
+   "excess_mean_pct": -0.873,
+   "excess_p": 0.9344,
+   "n": 49,
+   "net_ci": [
+    -1.6384,
+    0.5897
+   ],
+   "net_mean_pct": -0.5401,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "INSUFFICIENT",
+   "verdict_net": "INSUFFICIENT"
+  },
+  {
+   "avg_hold_bars": 29.58,
+   "bh_equiv_pct": 0.1696,
+   "card": "S07",
+   "excess_ci": [
+    -0.5676,
+    -0.2541
+   ],
+   "excess_mean_pct": -0.409,
+   "excess_p": 1.0,
+   "n": 662,
+   "net_ci": [
+    -0.398,
+    -0.0844
+   ],
+   "net_mean_pct": -0.2394,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 33.07,
+   "bh_equiv_pct": 0.1896,
+   "card": "S08",
+   "excess_ci": [
+    -0.3167,
+    0.0984
+   ],
+   "excess_mean_pct": -0.1147,
+   "excess_p": 0.8568,
+   "n": 949,
+   "net_ci": [
+    -0.1271,
+    0.288
+   ],
+   "net_mean_pct": 0.075,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 33.14,
+   "bh_equiv_pct": 0.19,
+   "card": "S09",
+   "excess_ci": [
+    -0.4377,
+    -0.0863
+   ],
+   "excess_mean_pct": -0.267,
+   "excess_p": 0.9976,
+   "n": 1249,
+   "net_ci": [
+    -0.2477,
+    0.1037
+   ],
+   "net_mean_pct": -0.077,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 31.84,
+   "bh_equiv_pct": 0.1826,
+   "card": "S10",
+   "excess_ci": [
+    -0.8329,
+    -0.2474
+   ],
+   "excess_mean_pct": -0.5351,
+   "excess_p": 0.9998,
+   "n": 224,
+   "net_ci": [
+    -0.6503,
+    -0.0648
+   ],
+   "net_mean_pct": -0.3525,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 26.1,
+   "bh_equiv_pct": 0.1496,
+   "card": "S10",
+   "excess_ci": [
+    -0.6887,
+    -0.1827
+   ],
+   "excess_mean_pct": -0.4375,
+   "excess_p": 0.9996,
+   "n": 291,
+   "net_ci": [
+    -0.5391,
+    -0.0331
+   ],
+   "net_mean_pct": -0.2879,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 34.66,
+   "bh_equiv_pct": 0.1987,
+   "card": "S11",
+   "excess_ci": [
+    -0.4429,
+    0.219
+   ],
+   "excess_mean_pct": -0.1124,
+   "excess_p": 0.751,
+   "n": 193,
+   "net_ci": [
+    -0.2442,
+    0.4177
+   ],
+   "net_mean_pct": 0.0864,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 29.69,
+   "bh_equiv_pct": 0.1702,
+   "card": "S11",
+   "excess_ci": [
+    -0.384,
+    0.1335
+   ],
+   "excess_mean_pct": -0.1305,
+   "excess_p": 0.8294,
+   "n": 266,
+   "net_ci": [
+    -0.2137,
+    0.3037
+   ],
+   "net_mean_pct": 0.0398,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 54.24,
+   "bh_equiv_pct": 0.311,
+   "card": "S12",
+   "excess_ci": [
+    -1.6299,
+    -0.3976
+   ],
+   "excess_mean_pct": -1.0053,
+   "excess_p": 0.9978,
+   "n": 112,
+   "net_ci": [
+    -1.3189,
+    -0.0866
+   ],
+   "net_mean_pct": -0.6943,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 56.12,
+   "bh_equiv_pct": 0.3218,
+   "card": "S12",
+   "excess_ci": [
+    -1.5427,
+    -0.2726
+   ],
+   "excess_mean_pct": -0.9235,
+   "excess_p": 0.998,
+   "n": 99,
+   "net_ci": [
+    -1.2209,
+    0.0492
+   ],
+   "net_mean_pct": -0.6018,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "INSUFFICIENT",
+   "verdict_net": "INSUFFICIENT"
+  },
+  {
+   "avg_hold_bars": 56.43,
+   "bh_equiv_pct": 0.3235,
+   "card": "S13",
+   "excess_ci": [
+    -1.1774,
+    0.2955
+   ],
+   "excess_mean_pct": -0.4341,
+   "excess_p": 0.8716,
+   "n": 121,
+   "net_ci": [
+    -0.8539,
+    0.6191
+   ],
+   "net_mean_pct": -0.1106,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 56.87,
+   "bh_equiv_pct": 0.3261,
+   "card": "S13",
+   "excess_ci": [
+    -1.0119,
+    0.5225
+   ],
+   "excess_mean_pct": -0.2522,
+   "excess_p": 0.739,
+   "n": 105,
+   "net_ci": [
+    -0.6858,
+    0.8486
+   ],
+   "net_mean_pct": 0.0738,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 27.33,
+   "bh_equiv_pct": 0.1567,
+   "card": "S14",
+   "excess_ci": [
+    -0.6228,
+    -0.3378
+   ],
+   "excess_mean_pct": -0.4828,
+   "excess_p": 1.0,
+   "n": 1395,
+   "net_ci": [
+    -0.4661,
+    -0.1811
+   ],
+   "net_mean_pct": -0.3261,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 31.21,
+   "bh_equiv_pct": 0.179,
+   "card": "S15",
+   "excess_ci": [
+    -0.3778,
+    -0.0313
+   ],
+   "excess_mean_pct": -0.2056,
+   "excess_p": 0.9886,
+   "n": 1120,
+   "net_ci": [
+    -0.1989,
+    0.1477
+   ],
+   "net_mean_pct": -0.0266,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 16.05,
+   "bh_equiv_pct": 0.0921,
+   "card": "S16",
+   "excess_ci": [
+    -0.3996,
+    -0.2685
+   ],
+   "excess_mean_pct": -0.3338,
+   "excess_p": 1.0,
+   "n": 3024,
+   "net_ci": [
+    -0.3076,
+    -0.1765
+   ],
+   "net_mean_pct": -0.2417,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 14.69,
+   "bh_equiv_pct": 0.0842,
+   "card": "S17",
+   "excess_ci": [
+    -0.3081,
+    -0.1679
+   ],
+   "excess_mean_pct": -0.2388,
+   "excess_p": 1.0,
+   "n": 3667,
+   "net_ci": [
+    -0.2239,
+    -0.0836
+   ],
+   "net_mean_pct": -0.1545,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 16.33,
+   "bh_equiv_pct": 0.0936,
+   "card": "S17",
+   "excess_ci": [
+    -0.325,
+    -0.1766
+   ],
+   "excess_mean_pct": -0.2505,
+   "excess_p": 1.0,
+   "n": 3215,
+   "net_ci": [
+    -0.2314,
+    -0.083
+   ],
+   "net_mean_pct": -0.1568,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 22.27,
+   "bh_equiv_pct": 0.1277,
+   "card": "S18",
+   "excess_ci": [
+    -0.299,
+    -0.0959
+   ],
+   "excess_mean_pct": -0.1978,
+   "excess_p": 1.0,
+   "n": 2178,
+   "net_ci": [
+    -0.1713,
+    0.0318
+   ],
+   "net_mean_pct": -0.0701,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 24.2,
+   "bh_equiv_pct": 0.1388,
+   "card": "S18",
+   "excess_ci": [
+    -0.3021,
+    -0.0811
+   ],
+   "excess_mean_pct": -0.1942,
+   "excess_p": 0.999,
+   "n": 1822,
+   "net_ci": [
+    -0.1634,
+    0.0577
+   ],
+   "net_mean_pct": -0.0555,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 30.51,
+   "bh_equiv_pct": 0.175,
+   "card": "S19",
+   "excess_ci": [
+    -0.5174,
+    -0.1776
+   ],
+   "excess_mean_pct": -0.3465,
+   "excess_p": 1.0,
+   "n": 1765,
+   "net_ci": [
+    -0.3424,
+    -0.0026
+   ],
+   "net_mean_pct": -0.1716,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 27.93,
+   "bh_equiv_pct": 0.1602,
+   "card": "S20",
+   "excess_ci": [
+    -0.3689,
+    -0.0363
+   ],
+   "excess_mean_pct": -0.206,
+   "excess_p": 0.991,
+   "n": 1849,
+   "net_ci": [
+    -0.2088,
+    0.1238
+   ],
+   "net_mean_pct": -0.0458,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 34.03,
+   "bh_equiv_pct": 0.1951,
+   "card": "S20",
+   "excess_ci": [
+    -0.4104,
+    0.0151
+   ],
+   "excess_mean_pct": -0.1946,
+   "excess_p": 0.9646,
+   "n": 1179,
+   "net_ci": [
+    -0.2153,
+    0.2103
+   ],
+   "net_mean_pct": 0.0005,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 27.17,
+   "bh_equiv_pct": 0.1558,
+   "card": "S21",
+   "excess_ci": [
+    -0.4171,
+    -0.0649
+   ],
+   "excess_mean_pct": -0.2445,
+   "excess_p": 0.9952,
+   "n": 573,
+   "net_ci": [
+    -0.2613,
+    0.0909
+   ],
+   "net_mean_pct": -0.0887,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 25.96,
+   "bh_equiv_pct": 0.1489,
+   "card": "S21",
+   "excess_ci": [
+    -0.3744,
+    -0.0792
+   ],
+   "excess_mean_pct": -0.229,
+   "excess_p": 0.9982,
+   "n": 814,
+   "net_ci": [
+    -0.2256,
+    0.0697
+   ],
+   "net_mean_pct": -0.0802,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 29.41,
+   "bh_equiv_pct": 0.1686,
+   "card": "S22",
+   "excess_ci": [
+    -0.4902,
+    -0.1762
+   ],
+   "excess_mean_pct": -0.3361,
+   "excess_p": 1.0,
+   "n": 1258,
+   "net_ci": [
+    -0.3216,
+    -0.0076
+   ],
+   "net_mean_pct": -0.1675,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 13.07,
+   "bh_equiv_pct": 0.075,
+   "card": "S23",
+   "excess_ci": [
+    -0.1979,
+    -0.0832
+   ],
+   "excess_mean_pct": -0.1404,
+   "excess_p": 1.0,
+   "n": 4024,
+   "net_ci": [
+    -0.123,
+    -0.0082
+   ],
+   "net_mean_pct": -0.0654,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 20.17,
+   "bh_equiv_pct": 0.1157,
+   "card": "S23",
+   "excess_ci": [
+    -0.1925,
+    -0.0075
+   ],
+   "excess_mean_pct": -0.1013,
+   "excess_p": 0.9812,
+   "n": 1751,
+   "net_ci": [
+    -0.0769,
+    0.1081
+   ],
+   "net_mean_pct": 0.0143,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 23.23,
+   "bh_equiv_pct": 0.1332,
+   "card": "S24",
+   "excess_ci": [
+    -0.4766,
+    -0.2694
+   ],
+   "excess_mean_pct": -0.3747,
+   "excess_p": 1.0,
+   "n": 1230,
+   "net_ci": [
+    -0.3434,
+    -0.1362
+   ],
+   "net_mean_pct": -0.2415,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 27.84,
+   "bh_equiv_pct": 0.1597,
+   "card": "S27",
+   "excess_ci": [
+    -0.4992,
+    -0.0786
+   ],
+   "excess_mean_pct": -0.287,
+   "excess_p": 0.9972,
+   "n": 789,
+   "net_ci": [
+    -0.3395,
+    0.0811
+   ],
+   "net_mean_pct": -0.1274,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 31.86,
+   "bh_equiv_pct": 0.1827,
+   "card": "S27",
+   "excess_ci": [
+    -0.5169,
+    0.0714
+   ],
+   "excess_mean_pct": -0.2267,
+   "excess_p": 0.9354,
+   "n": 486,
+   "net_ci": [
+    -0.3342,
+    0.2541
+   ],
+   "net_mean_pct": -0.044,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 7.78,
+   "bh_equiv_pct": 0.0446,
+   "card": "S28",
+   "excess_ci": [
+    -0.2478,
+    -0.1608
+   ],
+   "excess_mean_pct": -0.2038,
+   "excess_p": 1.0,
+   "n": 6904,
+   "net_ci": [
+    -0.2032,
+    -0.1161
+   ],
+   "net_mean_pct": -0.1592,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 9.5,
+   "bh_equiv_pct": 0.0545,
+   "card": "S28",
+   "excess_ci": [
+    -0.3055,
+    -0.1942
+   ],
+   "excess_mean_pct": -0.2505,
+   "excess_p": 1.0,
+   "n": 4402,
+   "net_ci": [
+    -0.251,
+    -0.1397
+   ],
+   "net_mean_pct": -0.1961,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 16.02,
+   "bh_equiv_pct": 0.0919,
+   "card": "S29",
+   "excess_ci": [
+    -0.3086,
+    -0.1514
+   ],
+   "excess_mean_pct": -0.2305,
+   "excess_p": 1.0,
+   "n": 3233,
+   "net_ci": [
+    -0.2167,
+    -0.0596
+   ],
+   "net_mean_pct": -0.1387,
+   "symbol": "ETHUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 28.02,
+   "bh_equiv_pct": 0.3564,
+   "card": "S01",
+   "excess_ci": [
+    -0.8096,
+    -0.4198
+   ],
+   "excess_mean_pct": -0.6226,
+   "excess_p": 1.0,
+   "n": 1576,
+   "net_ci": [
+    -0.4532,
+    -0.0634
+   ],
+   "net_mean_pct": -0.2662,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 29.32,
+   "bh_equiv_pct": 0.3729,
+   "card": "S01",
+   "excess_ci": [
+    -0.8985,
+    -0.496
+   ],
+   "excess_mean_pct": -0.6957,
+   "excess_p": 1.0,
+   "n": 1443,
+   "net_ci": [
+    -0.5256,
+    -0.1231
+   ],
+   "net_mean_pct": -0.3228,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 33.76,
+   "bh_equiv_pct": 0.4295,
+   "card": "S02",
+   "excess_ci": [
+    -0.606,
+    -0.0229
+   ],
+   "excess_mean_pct": -0.3152,
+   "excess_p": 0.9818,
+   "n": 1034,
+   "net_ci": [
+    -0.1765,
+    0.4066
+   ],
+   "net_mean_pct": 0.1143,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 32.73,
+   "bh_equiv_pct": 0.4164,
+   "card": "S03",
+   "excess_ci": [
+    -0.5774,
+    0.0215
+   ],
+   "excess_mean_pct": -0.2835,
+   "excess_p": 0.9642,
+   "n": 1470,
+   "net_ci": [
+    -0.161,
+    0.4379
+   ],
+   "net_mean_pct": 0.1329,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 26.06,
+   "bh_equiv_pct": 0.3316,
+   "card": "S03",
+   "excess_ci": [
+    -0.5626,
+    -0.1706
+   ],
+   "excess_mean_pct": -0.3657,
+   "excess_p": 0.9996,
+   "n": 1472,
+   "net_ci": [
+    -0.231,
+    0.1609
+   ],
+   "net_mean_pct": -0.0342,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 23.79,
+   "bh_equiv_pct": 0.3027,
+   "card": "S04",
+   "excess_ci": [
+    -0.6681,
+    -0.2602
+   ],
+   "excess_mean_pct": -0.4619,
+   "excess_p": 1.0,
+   "n": 1875,
+   "net_ci": [
+    -0.3655,
+    0.0425
+   ],
+   "net_mean_pct": -0.1592,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 19.85,
+   "bh_equiv_pct": 0.2525,
+   "card": "S05",
+   "excess_ci": [
+    -0.6328,
+    -0.2818
+   ],
+   "excess_mean_pct": -0.458,
+   "excess_p": 1.0,
+   "n": 2700,
+   "net_ci": [
+    -0.3803,
+    -0.0293
+   ],
+   "net_mean_pct": -0.2055,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 14.39,
+   "bh_equiv_pct": 0.183,
+   "card": "S06",
+   "excess_ci": [
+    -0.4621,
+    -0.2306
+   ],
+   "excess_mean_pct": -0.3475,
+   "excess_p": 1.0,
+   "n": 3680,
+   "net_ci": [
+    -0.279,
+    -0.0476
+   ],
+   "net_mean_pct": -0.1645,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 67.03,
+   "bh_equiv_pct": 0.8526,
+   "card": "S07",
+   "excess_ci": [
+    -2.4576,
+    2.9292
+   ],
+   "excess_mean_pct": -0.0736,
+   "excess_p": 0.5468,
+   "n": 40,
+   "net_ci": [
+    -1.605,
+    3.7818
+   ],
+   "net_mean_pct": 0.779,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "INSUFFICIENT",
+   "verdict_net": "INSUFFICIENT"
+  },
+  {
+   "avg_hold_bars": 28.83,
+   "bh_equiv_pct": 0.3668,
+   "card": "S07",
+   "excess_ci": [
+    -0.9722,
+    -0.4544
+   ],
+   "excess_mean_pct": -0.7205,
+   "excess_p": 1.0,
+   "n": 637,
+   "net_ci": [
+    -0.6054,
+    -0.0876
+   ],
+   "net_mean_pct": -0.3537,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 33.16,
+   "bh_equiv_pct": 0.4219,
+   "card": "S08",
+   "excess_ci": [
+    -0.7733,
+    -0.152
+   ],
+   "excess_mean_pct": -0.4567,
+   "excess_p": 0.9982,
+   "n": 838,
+   "net_ci": [
+    -0.3514,
+    0.2699
+   ],
+   "net_mean_pct": -0.0348,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 32.89,
+   "bh_equiv_pct": 0.4184,
+   "card": "S09",
+   "excess_ci": [
+    -0.6048,
+    -0.0677
+   ],
+   "excess_mean_pct": -0.3337,
+   "excess_p": 0.9944,
+   "n": 1206,
+   "net_ci": [
+    -0.1864,
+    0.3506
+   ],
+   "net_mean_pct": 0.0847,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 30.51,
+   "bh_equiv_pct": 0.3881,
+   "card": "S10",
+   "excess_ci": [
+    -0.916,
+    0.3298
+   ],
+   "excess_mean_pct": -0.3071,
+   "excess_p": 0.8392,
+   "n": 217,
+   "net_ci": [
+    -0.5279,
+    0.7179
+   ],
+   "net_mean_pct": 0.081,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 26.12,
+   "bh_equiv_pct": 0.3323,
+   "card": "S10",
+   "excess_ci": [
+    -1.0183,
+    -0.1166
+   ],
+   "excess_mean_pct": -0.565,
+   "excess_p": 0.9938,
+   "n": 294,
+   "net_ci": [
+    -0.686,
+    0.2157
+   ],
+   "net_mean_pct": -0.2327,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 32.48,
+   "bh_equiv_pct": 0.4131,
+   "card": "S11",
+   "excess_ci": [
+    -1.1433,
+    -0.1713
+   ],
+   "excess_mean_pct": -0.6663,
+   "excess_p": 0.9956,
+   "n": 226,
+   "net_ci": [
+    -0.7302,
+    0.2418
+   ],
+   "net_mean_pct": -0.2532,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 28.16,
+   "bh_equiv_pct": 0.3583,
+   "card": "S11",
+   "excess_ci": [
+    -1.0214,
+    -0.2354
+   ],
+   "excess_mean_pct": -0.6279,
+   "excess_p": 0.999,
+   "n": 302,
+   "net_ci": [
+    -0.6631,
+    0.1229
+   ],
+   "net_mean_pct": -0.2697,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 52.65,
+   "bh_equiv_pct": 0.6698,
+   "card": "S12",
+   "excess_ci": [
+    -1.5817,
+    0.5347
+   ],
+   "excess_mean_pct": -0.5464,
+   "excess_p": 0.8396,
+   "n": 127,
+   "net_ci": [
+    -0.9119,
+    1.2045
+   ],
+   "net_mean_pct": 0.1234,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 52.01,
+   "bh_equiv_pct": 0.6616,
+   "card": "S12",
+   "excess_ci": [
+    -1.8023,
+    0.4515
+   ],
+   "excess_mean_pct": -0.6984,
+   "excess_p": 0.8846,
+   "n": 114,
+   "net_ci": [
+    -1.1407,
+    1.1131
+   ],
+   "net_mean_pct": -0.0368,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 54.19,
+   "bh_equiv_pct": 0.6893,
+   "card": "S13",
+   "excess_ci": [
+    -1.8683,
+    0.5237
+   ],
+   "excess_mean_pct": -0.7088,
+   "excess_p": 0.8736,
+   "n": 116,
+   "net_ci": [
+    -1.179,
+    1.213
+   ],
+   "net_mean_pct": -0.0195,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 54.52,
+   "bh_equiv_pct": 0.6936,
+   "card": "S13",
+   "excess_ci": [
+    -2.3997,
+    -0.1874
+   ],
+   "excess_mean_pct": -1.3003,
+   "excess_p": 0.9904,
+   "n": 102,
+   "net_ci": [
+    -1.7061,
+    0.5062
+   ],
+   "net_mean_pct": -0.6067,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 27.29,
+   "bh_equiv_pct": 0.3472,
+   "card": "S14",
+   "excess_ci": [
+    -0.9256,
+    -0.5041
+   ],
+   "excess_mean_pct": -0.7188,
+   "excess_p": 1.0,
+   "n": 1570,
+   "net_ci": [
+    -0.5784,
+    -0.157
+   ],
+   "net_mean_pct": -0.3716,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 29.31,
+   "bh_equiv_pct": 0.3729,
+   "card": "S15",
+   "excess_ci": [
+    -0.7581,
+    -0.2964
+   ],
+   "excess_mean_pct": -0.5264,
+   "excess_p": 1.0,
+   "n": 1216,
+   "net_ci": [
+    -0.3852,
+    0.0765
+   ],
+   "net_mean_pct": -0.1535,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 15.54,
+   "bh_equiv_pct": 0.1977,
+   "card": "S16",
+   "excess_ci": [
+    -0.5063,
+    -0.3047
+   ],
+   "excess_mean_pct": -0.4062,
+   "excess_p": 1.0,
+   "n": 3070,
+   "net_ci": [
+    -0.3087,
+    -0.107
+   ],
+   "net_mean_pct": -0.2085,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 14.24,
+   "bh_equiv_pct": 0.1812,
+   "card": "S17",
+   "excess_ci": [
+    -0.4566,
+    -0.238
+   ],
+   "excess_mean_pct": -0.3487,
+   "excess_p": 1.0,
+   "n": 3754,
+   "net_ci": [
+    -0.2755,
+    -0.0568
+   ],
+   "net_mean_pct": -0.1675,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 15.99,
+   "bh_equiv_pct": 0.2034,
+   "card": "S17",
+   "excess_ci": [
+    -0.436,
+    -0.2088
+   ],
+   "excess_mean_pct": -0.3234,
+   "excess_p": 1.0,
+   "n": 3241,
+   "net_ci": [
+    -0.2327,
+    -0.0054
+   ],
+   "net_mean_pct": -0.1201,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 22.45,
+   "bh_equiv_pct": 0.2856,
+   "card": "S18",
+   "excess_ci": [
+    -0.5722,
+    -0.2441
+   ],
+   "excess_mean_pct": -0.4091,
+   "excess_p": 1.0,
+   "n": 2108,
+   "net_ci": [
+    -0.2866,
+    0.0415
+   ],
+   "net_mean_pct": -0.1235,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 24.31,
+   "bh_equiv_pct": 0.3092,
+   "card": "S18",
+   "excess_ci": [
+    -0.5253,
+    -0.1576
+   ],
+   "excess_mean_pct": -0.3392,
+   "excess_p": 0.9998,
+   "n": 1779,
+   "net_ci": [
+    -0.2161,
+    0.1516
+   ],
+   "net_mean_pct": -0.03,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 30.84,
+   "bh_equiv_pct": 0.3923,
+   "card": "S19",
+   "excess_ci": [
+    -0.8409,
+    -0.3265
+   ],
+   "excess_mean_pct": -0.5874,
+   "excess_p": 1.0,
+   "n": 1757,
+   "net_ci": [
+    -0.4486,
+    0.0659
+   ],
+   "net_mean_pct": -0.195,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 28.39,
+   "bh_equiv_pct": 0.3611,
+   "card": "S20",
+   "excess_ci": [
+    -0.8123,
+    -0.3183
+   ],
+   "excess_mean_pct": -0.57,
+   "excess_p": 1.0,
+   "n": 1853,
+   "net_ci": [
+    -0.4511,
+    0.0428
+   ],
+   "net_mean_pct": -0.2088,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 33.4,
+   "bh_equiv_pct": 0.4248,
+   "card": "S20",
+   "excess_ci": [
+    -1.0571,
+    -0.4405
+   ],
+   "excess_mean_pct": -0.7509,
+   "excess_p": 1.0,
+   "n": 1242,
+   "net_ci": [
+    -0.6323,
+    -0.0157
+   ],
+   "net_mean_pct": -0.3261,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 27.51,
+   "bh_equiv_pct": 0.3499,
+   "card": "S21",
+   "excess_ci": [
+    -0.7589,
+    -0.2683
+   ],
+   "excess_mean_pct": -0.5132,
+   "excess_p": 1.0,
+   "n": 684,
+   "net_ci": [
+    -0.409,
+    0.0816
+   ],
+   "net_mean_pct": -0.1632,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 26.32,
+   "bh_equiv_pct": 0.3348,
+   "card": "S21",
+   "excess_ci": [
+    -0.7825,
+    -0.3552
+   ],
+   "excess_mean_pct": -0.57,
+   "excess_p": 1.0,
+   "n": 902,
+   "net_ci": [
+    -0.4476,
+    -0.0203
+   ],
+   "net_mean_pct": -0.2352,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 31.17,
+   "bh_equiv_pct": 0.3965,
+   "card": "S22",
+   "excess_ci": [
+    -0.5801,
+    -0.0293
+   ],
+   "excess_mean_pct": -0.307,
+   "excess_p": 0.9858,
+   "n": 1150,
+   "net_ci": [
+    -0.1836,
+    0.3672
+   ],
+   "net_mean_pct": 0.0895,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 12.83,
+   "bh_equiv_pct": 0.1632,
+   "card": "S23",
+   "excess_ci": [
+    -0.371,
+    -0.1977
+   ],
+   "excess_mean_pct": -0.2848,
+   "excess_p": 1.0,
+   "n": 4043,
+   "net_ci": [
+    -0.2078,
+    -0.0345
+   ],
+   "net_mean_pct": -0.1216,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 21.47,
+   "bh_equiv_pct": 0.2731,
+   "card": "S23",
+   "excess_ci": [
+    -0.4459,
+    -0.1279
+   ],
+   "excess_mean_pct": -0.2881,
+   "excess_p": 1.0,
+   "n": 1525,
+   "net_ci": [
+    -0.1728,
+    0.1452
+   ],
+   "net_mean_pct": -0.015,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 21.27,
+   "bh_equiv_pct": 0.2705,
+   "card": "S24",
+   "excess_ci": [
+    -0.5595,
+    -0.2511
+   ],
+   "excess_mean_pct": -0.4039,
+   "excess_p": 1.0,
+   "n": 1399,
+   "net_ci": [
+    -0.289,
+    0.0194
+   ],
+   "net_mean_pct": -0.1334,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 27.5,
+   "bh_equiv_pct": 0.3499,
+   "card": "S27",
+   "excess_ci": [
+    -0.9902,
+    -0.4117
+   ],
+   "excess_mean_pct": -0.7087,
+   "excess_p": 1.0,
+   "n": 811,
+   "net_ci": [
+    -0.6403,
+    -0.0618
+   ],
+   "net_mean_pct": -0.3588,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 29.75,
+   "bh_equiv_pct": 0.3785,
+   "card": "S27",
+   "excess_ci": [
+    -0.9857,
+    -0.2505
+   ],
+   "excess_mean_pct": -0.6262,
+   "excess_p": 0.9998,
+   "n": 533,
+   "net_ci": [
+    -0.6073,
+    0.1279
+   ],
+   "net_mean_pct": -0.2478,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 7.16,
+   "bh_equiv_pct": 0.091,
+   "card": "S28",
+   "excess_ci": [
+    -0.3465,
+    -0.2264
+   ],
+   "excess_mean_pct": -0.2864,
+   "excess_p": 1.0,
+   "n": 7558,
+   "net_ci": [
+    -0.2555,
+    -0.1353
+   ],
+   "net_mean_pct": -0.1953,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 9.11,
+   "bh_equiv_pct": 0.1159,
+   "card": "S28",
+   "excess_ci": [
+    -0.4123,
+    -0.2649
+   ],
+   "excess_mean_pct": -0.3392,
+   "excess_p": 1.0,
+   "n": 4525,
+   "net_ci": [
+    -0.2963,
+    -0.149
+   ],
+   "net_mean_pct": -0.2233,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 15.16,
+   "bh_equiv_pct": 0.1929,
+   "card": "S29",
+   "excess_ci": [
+    -0.4877,
+    -0.2603
+   ],
+   "excess_mean_pct": -0.3739,
+   "excess_p": 1.0,
+   "n": 3404,
+   "net_ci": [
+    -0.2948,
+    -0.0674
+   ],
+   "net_mean_pct": -0.181,
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 35.67,
+   "bh_equiv_pct": 0.0448,
+   "card": "S01",
+   "excess_ci": [
+    -0.1876,
+    -0.1381
+   ],
+   "excess_mean_pct": -0.1631,
+   "excess_p": 1.0,
+   "n": 6096,
+   "net_ci": [
+    -0.1428,
+    -0.0933
+   ],
+   "net_mean_pct": -0.1183,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 38.88,
+   "bh_equiv_pct": 0.0488,
+   "card": "S01",
+   "excess_ci": [
+    -0.2132,
+    -0.163
+   ],
+   "excess_mean_pct": -0.1885,
+   "excess_p": 1.0,
+   "n": 5582,
+   "net_ci": [
+    -0.1643,
+    -0.1142
+   ],
+   "net_mean_pct": -0.1397,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 46.79,
+   "bh_equiv_pct": 0.0588,
+   "card": "S02",
+   "excess_ci": [
+    -0.2411,
+    -0.1744
+   ],
+   "excess_mean_pct": -0.2087,
+   "excess_p": 1.0,
+   "n": 4509,
+   "net_ci": [
+    -0.1823,
+    -0.1156
+   ],
+   "net_mean_pct": -0.15,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 35.4,
+   "bh_equiv_pct": 0.0445,
+   "card": "S03",
+   "excess_ci": [
+    -0.1711,
+    -0.1023
+   ],
+   "excess_mean_pct": -0.1371,
+   "excess_p": 1.0,
+   "n": 6160,
+   "net_ci": [
+    -0.1267,
+    -0.0578
+   ],
+   "net_mean_pct": -0.0926,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 35.62,
+   "bh_equiv_pct": 0.0447,
+   "card": "S03",
+   "excess_ci": [
+    -0.1864,
+    -0.1405
+   ],
+   "excess_mean_pct": -0.1628,
+   "excess_p": 1.0,
+   "n": 6004,
+   "net_ci": [
+    -0.1416,
+    -0.0958
+   ],
+   "net_mean_pct": -0.1181,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 26.51,
+   "bh_equiv_pct": 0.0333,
+   "card": "S04",
+   "excess_ci": [
+    -0.1567,
+    -0.1079
+   ],
+   "excess_mean_pct": -0.1325,
+   "excess_p": 1.0,
+   "n": 8143,
+   "net_ci": [
+    -0.1234,
+    -0.0746
+   ],
+   "net_mean_pct": -0.0992,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 19.82,
+   "bh_equiv_pct": 0.0249,
+   "card": "S05",
+   "excess_ci": [
+    -0.1565,
+    -0.1147
+   ],
+   "excess_mean_pct": -0.1351,
+   "excess_p": 1.0,
+   "n": 11040,
+   "net_ci": [
+    -0.1317,
+    -0.0898
+   ],
+   "net_mean_pct": -0.1102,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 14.56,
+   "bh_equiv_pct": 0.0183,
+   "card": "S06",
+   "excess_ci": [
+    -0.1374,
+    -0.1076
+   ],
+   "excess_mean_pct": -0.1225,
+   "excess_p": 1.0,
+   "n": 15025,
+   "net_ci": [
+    -0.1191,
+    -0.0893
+   ],
+   "net_mean_pct": -0.1042,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 131.2,
+   "bh_equiv_pct": 0.1648,
+   "card": "S07",
+   "excess_ci": [
+    -0.6484,
+    -0.1819
+   ],
+   "excess_mean_pct": -0.4117,
+   "excess_p": 1.0,
+   "n": 211,
+   "net_ci": [
+    -0.4837,
+    -0.0171
+   ],
+   "net_mean_pct": -0.2469,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 66.93,
+   "bh_equiv_pct": 0.0841,
+   "card": "S07",
+   "excess_ci": [
+    -0.2174,
+    -0.154
+   ],
+   "excess_mean_pct": -0.187,
+   "excess_p": 1.0,
+   "n": 2400,
+   "net_ci": [
+    -0.1333,
+    -0.0699
+   ],
+   "net_mean_pct": -0.1029,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 55.22,
+   "bh_equiv_pct": 0.0694,
+   "card": "S08",
+   "excess_ci": [
+    -0.2066,
+    -0.1274
+   ],
+   "excess_mean_pct": -0.166,
+   "excess_p": 1.0,
+   "n": 3635,
+   "net_ci": [
+    -0.1372,
+    -0.0581
+   ],
+   "net_mean_pct": -0.0966,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 55.67,
+   "bh_equiv_pct": 0.0699,
+   "card": "S09",
+   "excess_ci": [
+    -0.1818,
+    -0.1015
+   ],
+   "excess_mean_pct": -0.1418,
+   "excess_p": 1.0,
+   "n": 3583,
+   "net_ci": [
+    -0.1119,
+    -0.0316
+   ],
+   "net_mean_pct": -0.0719,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 71.58,
+   "bh_equiv_pct": 0.0899,
+   "card": "S10",
+   "excess_ci": [
+    -0.2204,
+    -0.0948
+   ],
+   "excess_mean_pct": -0.1586,
+   "excess_p": 1.0,
+   "n": 1143,
+   "net_ci": [
+    -0.1305,
+    -0.0049
+   ],
+   "net_mean_pct": -0.0687,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 58.84,
+   "bh_equiv_pct": 0.0739,
+   "card": "S10",
+   "excess_ci": [
+    -0.243,
+    -0.1456
+   ],
+   "excess_mean_pct": -0.1948,
+   "excess_p": 1.0,
+   "n": 1530,
+   "net_ci": [
+    -0.1691,
+    -0.0717
+   ],
+   "net_mean_pct": -0.1209,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 74.28,
+   "bh_equiv_pct": 0.0933,
+   "card": "S11",
+   "excess_ci": [
+    -0.2035,
+    -0.085
+   ],
+   "excess_mean_pct": -0.1433,
+   "excess_p": 1.0,
+   "n": 1040,
+   "net_ci": [
+    -0.1102,
+    0.0083
+   ],
+   "net_mean_pct": -0.05,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 60.19,
+   "bh_equiv_pct": 0.0756,
+   "card": "S11",
+   "excess_ci": [
+    -0.192,
+    -0.099
+   ],
+   "excess_mean_pct": -0.1461,
+   "excess_p": 1.0,
+   "n": 1417,
+   "net_ci": [
+    -0.1164,
+    -0.0234
+   ],
+   "net_mean_pct": -0.0705,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 113.97,
+   "bh_equiv_pct": 0.1431,
+   "card": "S12",
+   "excess_ci": [
+    -0.3139,
+    -0.0695
+   ],
+   "excess_mean_pct": -0.191,
+   "excess_p": 0.9994,
+   "n": 606,
+   "net_ci": [
+    -0.1707,
+    0.0736
+   ],
+   "net_mean_pct": -0.0479,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 116.04,
+   "bh_equiv_pct": 0.1458,
+   "card": "S12",
+   "excess_ci": [
+    -0.3352,
+    -0.0791
+   ],
+   "excess_mean_pct": -0.2053,
+   "excess_p": 0.999,
+   "n": 557,
+   "net_ci": [
+    -0.1895,
+    0.0667
+   ],
+   "net_mean_pct": -0.0595,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 115.98,
+   "bh_equiv_pct": 0.1457,
+   "card": "S13",
+   "excess_ci": [
+    -0.2999,
+    -0.0287
+   ],
+   "excess_mean_pct": -0.1647,
+   "excess_p": 0.9912,
+   "n": 634,
+   "net_ci": [
+    -0.1543,
+    0.117
+   ],
+   "net_mean_pct": -0.019,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 118.44,
+   "bh_equiv_pct": 0.1488,
+   "card": "S13",
+   "excess_ci": [
+    -0.3188,
+    -0.0517
+   ],
+   "excess_mean_pct": -0.1851,
+   "excess_p": 0.9948,
+   "n": 577,
+   "net_ci": [
+    -0.1701,
+    0.097
+   ],
+   "net_mean_pct": -0.0364,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 36.48,
+   "bh_equiv_pct": 0.0458,
+   "card": "S14",
+   "excess_ci": [
+    -0.2132,
+    -0.1572
+   ],
+   "excess_mean_pct": -0.185,
+   "excess_p": 1.0,
+   "n": 5925,
+   "net_ci": [
+    -0.1674,
+    -0.1114
+   ],
+   "net_mean_pct": -0.1392,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 43.7,
+   "bh_equiv_pct": 0.0549,
+   "card": "S15",
+   "excess_ci": [
+    -0.1589,
+    -0.0954
+   ],
+   "excess_mean_pct": -0.1279,
+   "excess_p": 1.0,
+   "n": 4802,
+   "net_ci": [
+    -0.104,
+    -0.0405
+   ],
+   "net_mean_pct": -0.073,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 18.27,
+   "bh_equiv_pct": 0.0229,
+   "card": "S16",
+   "excess_ci": [
+    -0.1573,
+    -0.1321
+   ],
+   "excess_mean_pct": -0.1447,
+   "excess_p": 1.0,
+   "n": 11941,
+   "net_ci": [
+    -0.1344,
+    -0.1092
+   ],
+   "net_mean_pct": -0.1217,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 15.39,
+   "bh_equiv_pct": 0.0193,
+   "card": "S17",
+   "excess_ci": [
+    -0.1649,
+    -0.1379
+   ],
+   "excess_mean_pct": -0.1514,
+   "excess_p": 1.0,
+   "n": 14213,
+   "net_ci": [
+    -0.1456,
+    -0.1185
+   ],
+   "net_mean_pct": -0.1321,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 17.79,
+   "bh_equiv_pct": 0.0223,
+   "card": "S17",
+   "excess_ci": [
+    -0.1673,
+    -0.1399
+   ],
+   "excess_mean_pct": -0.1536,
+   "excess_p": 1.0,
+   "n": 12294,
+   "net_ci": [
+    -0.145,
+    -0.1175
+   ],
+   "net_mean_pct": -0.1313,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 25.49,
+   "bh_equiv_pct": 0.032,
+   "card": "S18",
+   "excess_ci": [
+    -0.1685,
+    -0.1296
+   ],
+   "excess_mean_pct": -0.1489,
+   "excess_p": 1.0,
+   "n": 8574,
+   "net_ci": [
+    -0.1364,
+    -0.0976
+   ],
+   "net_mean_pct": -0.1169,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 30.71,
+   "bh_equiv_pct": 0.0386,
+   "card": "S18",
+   "excess_ci": [
+    -0.1754,
+    -0.1325
+   ],
+   "excess_mean_pct": -0.1543,
+   "excess_p": 1.0,
+   "n": 7077,
+   "net_ci": [
+    -0.1369,
+    -0.0939
+   ],
+   "net_mean_pct": -0.1157,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 31.56,
+   "bh_equiv_pct": 0.0396,
+   "card": "S19",
+   "excess_ci": [
+    -0.1829,
+    -0.1195
+   ],
+   "excess_mean_pct": -0.151,
+   "excess_p": 1.0,
+   "n": 6932,
+   "net_ci": [
+    -0.1432,
+    -0.0798
+   ],
+   "net_mean_pct": -0.1114,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 29.94,
+   "bh_equiv_pct": 0.0376,
+   "card": "S20",
+   "excess_ci": [
+    -0.1811,
+    -0.1193
+   ],
+   "excess_mean_pct": -0.1501,
+   "excess_p": 1.0,
+   "n": 7307,
+   "net_ci": [
+    -0.1435,
+    -0.0817
+   ],
+   "net_mean_pct": -0.1125,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 45.91,
+   "bh_equiv_pct": 0.0577,
+   "card": "S20",
+   "excess_ci": [
+    -0.2142,
+    -0.1285
+   ],
+   "excess_mean_pct": -0.1717,
+   "excess_p": 1.0,
+   "n": 4656,
+   "net_ci": [
+    -0.1565,
+    -0.0708
+   ],
+   "net_mean_pct": -0.114,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 61.85,
+   "bh_equiv_pct": 0.0777,
+   "card": "S21",
+   "excess_ci": [
+    -0.2456,
+    -0.1957
+   ],
+   "excess_mean_pct": -0.2209,
+   "excess_p": 1.0,
+   "n": 2686,
+   "net_ci": [
+    -0.1679,
+    -0.1181
+   ],
+   "net_mean_pct": -0.1432,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 51.78,
+   "bh_equiv_pct": 0.065,
+   "card": "S21",
+   "excess_ci": [
+    -0.2166,
+    -0.169
+   ],
+   "excess_mean_pct": -0.1931,
+   "excess_p": 1.0,
+   "n": 3641,
+   "net_ci": [
+    -0.1516,
+    -0.104
+   ],
+   "net_mean_pct": -0.1281,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 39.97,
+   "bh_equiv_pct": 0.0502,
+   "card": "S22",
+   "excess_ci": [
+    -0.1914,
+    -0.1326
+   ],
+   "excess_mean_pct": -0.1622,
+   "excess_p": 1.0,
+   "n": 5334,
+   "net_ci": [
+    -0.1412,
+    -0.0824
+   ],
+   "net_mean_pct": -0.112,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 13.09,
+   "bh_equiv_pct": 0.0164,
+   "card": "S23",
+   "excess_ci": [
+    -0.1232,
+    -0.1014
+   ],
+   "excess_mean_pct": -0.1126,
+   "excess_p": 1.0,
+   "n": 16706,
+   "net_ci": [
+    -0.1067,
+    -0.085
+   ],
+   "net_mean_pct": -0.0961,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 32.14,
+   "bh_equiv_pct": 0.0404,
+   "card": "S23",
+   "excess_ci": [
+    -0.1435,
+    -0.1027
+   ],
+   "excess_mean_pct": -0.1232,
+   "excess_p": 1.0,
+   "n": 6600,
+   "net_ci": [
+    -0.1031,
+    -0.0624
+   ],
+   "net_mean_pct": -0.0828,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 39.02,
+   "bh_equiv_pct": 0.049,
+   "card": "S24",
+   "excess_ci": [
+    -0.1826,
+    -0.1433
+   ],
+   "excess_mean_pct": -0.1631,
+   "excess_p": 1.0,
+   "n": 5130,
+   "net_ci": [
+    -0.1336,
+    -0.0943
+   ],
+   "net_mean_pct": -0.1141,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 53.45,
+   "bh_equiv_pct": 0.0671,
+   "card": "S27",
+   "excess_ci": [
+    -0.2413,
+    -0.1755
+   ],
+   "excess_mean_pct": -0.209,
+   "excess_p": 1.0,
+   "n": 3344,
+   "net_ci": [
+    -0.1742,
+    -0.1083
+   ],
+   "net_mean_pct": -0.1419,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 65.29,
+   "bh_equiv_pct": 0.082,
+   "card": "S27",
+   "excess_ci": [
+    -0.2688,
+    -0.1846
+   ],
+   "excess_mean_pct": -0.2261,
+   "excess_p": 1.0,
+   "n": 2270,
+   "net_ci": [
+    -0.1868,
+    -0.1026
+   ],
+   "net_mean_pct": -0.1441,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 7.07,
+   "bh_equiv_pct": 0.0089,
+   "card": "S28",
+   "excess_ci": [
+    -0.1307,
+    -0.1145
+   ],
+   "excess_mean_pct": -0.1225,
+   "excess_p": 1.0,
+   "n": 30926,
+   "net_ci": [
+    -0.1218,
+    -0.1056
+   ],
+   "net_mean_pct": -0.1136,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 7.73,
+   "bh_equiv_pct": 0.0097,
+   "card": "S28",
+   "excess_ci": [
+    -0.134,
+    -0.1171
+   ],
+   "excess_mean_pct": -0.1256,
+   "excess_p": 1.0,
+   "n": 28301,
+   "net_ci": [
+    -0.1243,
+    -0.1074
+   ],
+   "net_mean_pct": -0.1159,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 17.33,
+   "bh_equiv_pct": 0.0218,
+   "card": "S29",
+   "excess_ci": [
+    -0.1421,
+    -0.1101
+   ],
+   "excess_mean_pct": -0.1261,
+   "excess_p": 1.0,
+   "n": 12625,
+   "net_ci": [
+    -0.1204,
+    -0.0884
+   ],
+   "net_mean_pct": -0.1043,
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 35.54,
+   "bh_equiv_pct": 0.0525,
+   "card": "S01",
+   "excess_ci": [
+    -0.2047,
+    -0.141
+   ],
+   "excess_mean_pct": -0.1727,
+   "excess_p": 1.0,
+   "n": 6098,
+   "net_ci": [
+    -0.1522,
+    -0.0885
+   ],
+   "net_mean_pct": -0.1203,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 38.62,
+   "bh_equiv_pct": 0.057,
+   "card": "S01",
+   "excess_ci": [
+    -0.211,
+    -0.1459
+   ],
+   "excess_mean_pct": -0.1784,
+   "excess_p": 1.0,
+   "n": 5580,
+   "net_ci": [
+    -0.154,
+    -0.0889
+   ],
+   "net_mean_pct": -0.1214,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 47.74,
+   "bh_equiv_pct": 0.0705,
+   "card": "S02",
+   "excess_ci": [
+    -0.2183,
+    -0.1296
+   ],
+   "excess_mean_pct": -0.1753,
+   "excess_p": 1.0,
+   "n": 4418,
+   "net_ci": [
+    -0.1479,
+    -0.0592
+   ],
+   "net_mean_pct": -0.1048,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 36.08,
+   "bh_equiv_pct": 0.0533,
+   "card": "S03",
+   "excess_ci": [
+    -0.1694,
+    -0.0733
+   ],
+   "excess_mean_pct": -0.122,
+   "excess_p": 1.0,
+   "n": 6058,
+   "net_ci": [
+    -0.1161,
+    -0.02
+   ],
+   "net_mean_pct": -0.0688,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 35.41,
+   "bh_equiv_pct": 0.0523,
+   "card": "S03",
+   "excess_ci": [
+    -0.1905,
+    -0.1315
+   ],
+   "excess_mean_pct": -0.1605,
+   "excess_p": 1.0,
+   "n": 6089,
+   "net_ci": [
+    -0.1383,
+    -0.0793
+   ],
+   "net_mean_pct": -0.1082,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 27.23,
+   "bh_equiv_pct": 0.0402,
+   "card": "S04",
+   "excess_ci": [
+    -0.1741,
+    -0.1107
+   ],
+   "excess_mean_pct": -0.1421,
+   "excess_p": 1.0,
+   "n": 7946,
+   "net_ci": [
+    -0.1339,
+    -0.0705
+   ],
+   "net_mean_pct": -0.1019,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 19.9,
+   "bh_equiv_pct": 0.0294,
+   "card": "S05",
+   "excess_ci": [
+    -0.1642,
+    -0.1101
+   ],
+   "excess_mean_pct": -0.1375,
+   "excess_p": 1.0,
+   "n": 10993,
+   "net_ci": [
+    -0.1348,
+    -0.0808
+   ],
+   "net_mean_pct": -0.1081,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 14.44,
+   "bh_equiv_pct": 0.0213,
+   "card": "S06",
+   "excess_ci": [
+    -0.1474,
+    -0.1087
+   ],
+   "excess_mean_pct": -0.1277,
+   "excess_p": 1.0,
+   "n": 15140,
+   "net_ci": [
+    -0.1261,
+    -0.0874
+   ],
+   "net_mean_pct": -0.1064,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 127.46,
+   "bh_equiv_pct": 0.1881,
+   "card": "S07",
+   "excess_ci": [
+    -0.5122,
+    0.0692
+   ],
+   "excess_mean_pct": -0.224,
+   "excess_p": 0.933,
+   "n": 205,
+   "net_ci": [
+    -0.324,
+    0.2573
+   ],
+   "net_mean_pct": -0.0358,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 64.25,
+   "bh_equiv_pct": 0.0948,
+   "card": "S07",
+   "excess_ci": [
+    -0.2411,
+    -0.1622
+   ],
+   "excess_mean_pct": -0.2027,
+   "excess_p": 1.0,
+   "n": 2498,
+   "net_ci": [
+    -0.1463,
+    -0.0674
+   ],
+   "net_mean_pct": -0.1079,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 55.07,
+   "bh_equiv_pct": 0.0813,
+   "card": "S08",
+   "excess_ci": [
+    -0.1969,
+    -0.0939
+   ],
+   "excess_mean_pct": -0.146,
+   "excess_p": 1.0,
+   "n": 3640,
+   "net_ci": [
+    -0.1156,
+    -0.0126
+   ],
+   "net_mean_pct": -0.0648,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 56.48,
+   "bh_equiv_pct": 0.0834,
+   "card": "S09",
+   "excess_ci": [
+    -0.1863,
+    -0.082
+   ],
+   "excess_mean_pct": -0.1339,
+   "excess_p": 1.0,
+   "n": 3561,
+   "net_ci": [
+    -0.103,
+    0.0014
+   ],
+   "net_mean_pct": -0.0506,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 75.27,
+   "bh_equiv_pct": 0.1111,
+   "card": "S10",
+   "excess_ci": [
+    -0.3033,
+    -0.1408
+   ],
+   "excess_mean_pct": -0.2215,
+   "excess_p": 1.0,
+   "n": 950,
+   "net_ci": [
+    -0.1922,
+    -0.0297
+   ],
+   "net_mean_pct": -0.1104,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 60.48,
+   "bh_equiv_pct": 0.0893,
+   "card": "S10",
+   "excess_ci": [
+    -0.2483,
+    -0.1206
+   ],
+   "excess_mean_pct": -0.1842,
+   "excess_p": 1.0,
+   "n": 1308,
+   "net_ci": [
+    -0.159,
+    -0.0313
+   ],
+   "net_mean_pct": -0.0949,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 73.19,
+   "bh_equiv_pct": 0.108,
+   "card": "S11",
+   "excess_ci": [
+    -0.2661,
+    -0.1092
+   ],
+   "excess_mean_pct": -0.1898,
+   "excess_p": 1.0,
+   "n": 954,
+   "net_ci": [
+    -0.1581,
+    -0.0012
+   ],
+   "net_mean_pct": -0.0818,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 60.01,
+   "bh_equiv_pct": 0.0886,
+   "card": "S11",
+   "excess_ci": [
+    -0.2325,
+    -0.1084
+   ],
+   "excess_mean_pct": -0.1713,
+   "excess_p": 1.0,
+   "n": 1307,
+   "net_ci": [
+    -0.1439,
+    -0.0199
+   ],
+   "net_mean_pct": -0.0828,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 114.03,
+   "bh_equiv_pct": 0.1683,
+   "card": "S12",
+   "excess_ci": [
+    -0.2967,
+    0.0345
+   ],
+   "excess_mean_pct": -0.1328,
+   "excess_p": 0.938,
+   "n": 520,
+   "net_ci": [
+    -0.1284,
+    0.2028
+   ],
+   "net_mean_pct": 0.0355,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 114.4,
+   "bh_equiv_pct": 0.1689,
+   "card": "S12",
+   "excess_ci": [
+    -0.3057,
+    0.0402
+   ],
+   "excess_mean_pct": -0.1339,
+   "excess_p": 0.9394,
+   "n": 465,
+   "net_ci": [
+    -0.1369,
+    0.209
+   ],
+   "net_mean_pct": 0.035,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 115.04,
+   "bh_equiv_pct": 0.1698,
+   "card": "S13",
+   "excess_ci": [
+    -0.2877,
+    0.045
+   ],
+   "excess_mean_pct": -0.1201,
+   "excess_p": 0.9184,
+   "n": 578,
+   "net_ci": [
+    -0.1179,
+    0.2148
+   ],
+   "net_mean_pct": 0.0497,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 115.23,
+   "bh_equiv_pct": 0.1701,
+   "card": "S13",
+   "excess_ci": [
+    -0.3237,
+    0.0343
+   ],
+   "excess_mean_pct": -0.145,
+   "excess_p": 0.95,
+   "n": 535,
+   "net_ci": [
+    -0.1537,
+    0.2043
+   ],
+   "net_mean_pct": 0.0251,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 36.81,
+   "bh_equiv_pct": 0.0543,
+   "card": "S14",
+   "excess_ci": [
+    -0.2473,
+    -0.1752
+   ],
+   "excess_mean_pct": -0.2117,
+   "excess_p": 1.0,
+   "n": 5854,
+   "net_ci": [
+    -0.193,
+    -0.1209
+   ],
+   "net_mean_pct": -0.1573,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 44.81,
+   "bh_equiv_pct": 0.0661,
+   "card": "S15",
+   "excess_ci": [
+    -0.1764,
+    -0.0947
+   ],
+   "excess_mean_pct": -0.1366,
+   "excess_p": 1.0,
+   "n": 4668,
+   "net_ci": [
+    -0.1102,
+    -0.0285
+   ],
+   "net_mean_pct": -0.0705,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 18.0,
+   "bh_equiv_pct": 0.0266,
+   "card": "S16",
+   "excess_ci": [
+    -0.1702,
+    -0.1374
+   ],
+   "excess_mean_pct": -0.1539,
+   "excess_p": 1.0,
+   "n": 12154,
+   "net_ci": [
+    -0.1437,
+    -0.1108
+   ],
+   "net_mean_pct": -0.1273,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 15.33,
+   "bh_equiv_pct": 0.0226,
+   "card": "S17",
+   "excess_ci": [
+    -0.1607,
+    -0.1245
+   ],
+   "excess_mean_pct": -0.1425,
+   "excess_p": 1.0,
+   "n": 14273,
+   "net_ci": [
+    -0.1381,
+    -0.1018
+   ],
+   "net_mean_pct": -0.1199,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 17.61,
+   "bh_equiv_pct": 0.026,
+   "card": "S17",
+   "excess_ci": [
+    -0.1719,
+    -0.1356
+   ],
+   "excess_mean_pct": -0.1543,
+   "excess_p": 1.0,
+   "n": 12421,
+   "net_ci": [
+    -0.1459,
+    -0.1096
+   ],
+   "net_mean_pct": -0.1283,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 25.21,
+   "bh_equiv_pct": 0.0372,
+   "card": "S18",
+   "excess_ci": [
+    -0.1766,
+    -0.1278
+   ],
+   "excess_mean_pct": -0.1516,
+   "excess_p": 1.0,
+   "n": 8667,
+   "net_ci": [
+    -0.1394,
+    -0.0906
+   ],
+   "net_mean_pct": -0.1144,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 30.28,
+   "bh_equiv_pct": 0.0447,
+   "card": "S18",
+   "excess_ci": [
+    -0.1902,
+    -0.132
+   ],
+   "excess_mean_pct": -0.1613,
+   "excess_p": 1.0,
+   "n": 7180,
+   "net_ci": [
+    -0.1455,
+    -0.0873
+   ],
+   "net_mean_pct": -0.1166,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 31.46,
+   "bh_equiv_pct": 0.0464,
+   "card": "S19",
+   "excess_ci": [
+    -0.2074,
+    -0.1241
+   ],
+   "excess_mean_pct": -0.1659,
+   "excess_p": 1.0,
+   "n": 6953,
+   "net_ci": [
+    -0.161,
+    -0.0776
+   ],
+   "net_mean_pct": -0.1195,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 29.89,
+   "bh_equiv_pct": 0.0441,
+   "card": "S20",
+   "excess_ci": [
+    -0.1877,
+    -0.1032
+   ],
+   "excess_mean_pct": -0.1457,
+   "excess_p": 1.0,
+   "n": 7320,
+   "net_ci": [
+    -0.1435,
+    -0.0591
+   ],
+   "net_mean_pct": -0.1016,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 46.79,
+   "bh_equiv_pct": 0.0691,
+   "card": "S20",
+   "excess_ci": [
+    -0.2222,
+    -0.1094
+   ],
+   "excess_mean_pct": -0.1664,
+   "excess_p": 1.0,
+   "n": 4595,
+   "net_ci": [
+    -0.1532,
+    -0.0403
+   ],
+   "net_mean_pct": -0.0974,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 63.67,
+   "bh_equiv_pct": 0.094,
+   "card": "S21",
+   "excess_ci": [
+    -0.2399,
+    -0.1628
+   ],
+   "excess_mean_pct": -0.2018,
+   "excess_p": 1.0,
+   "n": 2572,
+   "net_ci": [
+    -0.1459,
+    -0.0688
+   ],
+   "net_mean_pct": -0.1078,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 53.61,
+   "bh_equiv_pct": 0.0791,
+   "card": "S21",
+   "excess_ci": [
+    -0.2257,
+    -0.1592
+   ],
+   "excess_mean_pct": -0.1922,
+   "excess_p": 1.0,
+   "n": 3488,
+   "net_ci": [
+    -0.1466,
+    -0.0801
+   ],
+   "net_mean_pct": -0.1131,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 40.24,
+   "bh_equiv_pct": 0.0594,
+   "card": "S22",
+   "excess_ci": [
+    -0.2104,
+    -0.1327
+   ],
+   "excess_mean_pct": -0.1713,
+   "excess_p": 1.0,
+   "n": 5248,
+   "net_ci": [
+    -0.151,
+    -0.0733
+   ],
+   "net_mean_pct": -0.1119,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 13.26,
+   "bh_equiv_pct": 0.0196,
+   "card": "S23",
+   "excess_ci": [
+    -0.12,
+    -0.0899
+   ],
+   "excess_mean_pct": -0.1049,
+   "excess_p": 1.0,
+   "n": 16498,
+   "net_ci": [
+    -0.1004,
+    -0.0703
+   ],
+   "net_mean_pct": -0.0853,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 33.42,
+   "bh_equiv_pct": 0.0493,
+   "card": "S23",
+   "excess_ci": [
+    -0.1482,
+    -0.0937
+   ],
+   "excess_mean_pct": -0.1208,
+   "excess_p": 1.0,
+   "n": 6391,
+   "net_ci": [
+    -0.0988,
+    -0.0443
+   ],
+   "net_mean_pct": -0.0715,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 39.71,
+   "bh_equiv_pct": 0.0586,
+   "card": "S24",
+   "excess_ci": [
+    -0.2023,
+    -0.1494
+   ],
+   "excess_mean_pct": -0.1761,
+   "excess_p": 1.0,
+   "n": 4999,
+   "net_ci": [
+    -0.1437,
+    -0.0908
+   ],
+   "net_mean_pct": -0.1174,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 56.53,
+   "bh_equiv_pct": 0.0834,
+   "card": "S27",
+   "excess_ci": [
+    -0.3001,
+    -0.2053
+   ],
+   "excess_mean_pct": -0.253,
+   "excess_p": 1.0,
+   "n": 3131,
+   "net_ci": [
+    -0.2166,
+    -0.1218
+   ],
+   "net_mean_pct": -0.1696,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 68.32,
+   "bh_equiv_pct": 0.1008,
+   "card": "S27",
+   "excess_ci": [
+    -0.3318,
+    -0.2105
+   ],
+   "excess_mean_pct": -0.2703,
+   "excess_p": 1.0,
+   "n": 2158,
+   "net_ci": [
+    -0.231,
+    -0.1097
+   ],
+   "net_mean_pct": -0.1695,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 7.18,
+   "bh_equiv_pct": 0.0106,
+   "card": "S28",
+   "excess_ci": [
+    -0.1433,
+    -0.1217
+   ],
+   "excess_mean_pct": -0.1328,
+   "excess_p": 1.0,
+   "n": 30486,
+   "net_ci": [
+    -0.1327,
+    -0.1112
+   ],
+   "net_mean_pct": -0.1222,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 7.84,
+   "bh_equiv_pct": 0.0116,
+   "card": "S28",
+   "excess_ci": [
+    -0.1455,
+    -0.1228
+   ],
+   "excess_mean_pct": -0.134,
+   "excess_p": 1.0,
+   "n": 27892,
+   "net_ci": [
+    -0.1339,
+    -0.1112
+   ],
+   "net_mean_pct": -0.1224,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 17.64,
+   "bh_equiv_pct": 0.026,
+   "card": "S29",
+   "excess_ci": [
+    -0.1659,
+    -0.1248
+   ],
+   "excess_mean_pct": -0.1454,
+   "excess_p": 1.0,
+   "n": 12405,
+   "net_ci": [
+    -0.1398,
+    -0.0988
+   ],
+   "net_mean_pct": -0.1194,
+   "symbol": "ETHUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 35.29,
+   "bh_equiv_pct": 0.1167,
+   "card": "S01",
+   "excess_ci": [
+    -0.2607,
+    -0.1582
+   ],
+   "excess_mean_pct": -0.2089,
+   "excess_p": 1.0,
+   "n": 6155,
+   "net_ci": [
+    -0.144,
+    -0.0415
+   ],
+   "net_mean_pct": -0.0922,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 38.47,
+   "bh_equiv_pct": 0.1272,
+   "card": "S01",
+   "excess_ci": [
+    -0.2676,
+    -0.1604
+   ],
+   "excess_mean_pct": -0.2136,
+   "excess_p": 1.0,
+   "n": 5604,
+   "net_ci": [
+    -0.1404,
+    -0.0332
+   ],
+   "net_mean_pct": -0.0864,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 48.41,
+   "bh_equiv_pct": 0.1601,
+   "card": "S02",
+   "excess_ci": [
+    -0.2502,
+    -0.1097
+   ],
+   "excess_mean_pct": -0.1806,
+   "excess_p": 1.0,
+   "n": 4339,
+   "net_ci": [
+    -0.0901,
+    0.0503
+   ],
+   "net_mean_pct": -0.0206,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 35.98,
+   "bh_equiv_pct": 0.119,
+   "card": "S03",
+   "excess_ci": [
+    -0.2738,
+    -0.1313
+   ],
+   "excess_mean_pct": -0.2038,
+   "excess_p": 1.0,
+   "n": 6070,
+   "net_ci": [
+    -0.1548,
+    -0.0123
+   ],
+   "net_mean_pct": -0.0849,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 34.83,
+   "bh_equiv_pct": 0.1152,
+   "card": "S03",
+   "excess_ci": [
+    -0.2666,
+    -0.173
+   ],
+   "excess_mean_pct": -0.22,
+   "excess_p": 1.0,
+   "n": 6188,
+   "net_ci": [
+    -0.1515,
+    -0.0578
+   ],
+   "net_mean_pct": -0.1049,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 26.8,
+   "bh_equiv_pct": 0.0886,
+   "card": "S04",
+   "excess_ci": [
+    -0.2327,
+    -0.1366
+   ],
+   "excess_mean_pct": -0.1846,
+   "excess_p": 1.0,
+   "n": 8048,
+   "net_ci": [
+    -0.1441,
+    -0.048
+   ],
+   "net_mean_pct": -0.096,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 19.64,
+   "bh_equiv_pct": 0.065,
+   "card": "S05",
+   "excess_ci": [
+    -0.2241,
+    -0.14
+   ],
+   "excess_mean_pct": -0.1821,
+   "excess_p": 1.0,
+   "n": 11142,
+   "net_ci": [
+    -0.1591,
+    -0.075
+   ],
+   "net_mean_pct": -0.1171,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 14.75,
+   "bh_equiv_pct": 0.0488,
+   "card": "S06",
+   "excess_ci": [
+    -0.183,
+    -0.121
+   ],
+   "excess_mean_pct": -0.1519,
+   "excess_p": 1.0,
+   "n": 14829,
+   "net_ci": [
+    -0.1342,
+    -0.0722
+   ],
+   "net_mean_pct": -0.1032,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 129.66,
+   "bh_equiv_pct": 0.4287,
+   "card": "S07",
+   "excess_ci": [
+    -0.644,
+    0.3771
+   ],
+   "excess_mean_pct": -0.1335,
+   "excess_p": 0.6928,
+   "n": 172,
+   "net_ci": [
+    -0.2153,
+    0.8059
+   ],
+   "net_mean_pct": 0.2953,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 67.65,
+   "bh_equiv_pct": 0.2237,
+   "card": "S07",
+   "excess_ci": [
+    -0.3802,
+    -0.2508
+   ],
+   "excess_mean_pct": -0.3167,
+   "excess_p": 1.0,
+   "n": 2160,
+   "net_ci": [
+    -0.1565,
+    -0.0271
+   ],
+   "net_mean_pct": -0.093,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 58.8,
+   "bh_equiv_pct": 0.1944,
+   "card": "S08",
+   "excess_ci": [
+    -0.3471,
+    -0.1785
+   ],
+   "excess_mean_pct": -0.2613,
+   "excess_p": 1.0,
+   "n": 3270,
+   "net_ci": [
+    -0.1526,
+    0.0159
+   ],
+   "net_mean_pct": -0.0669,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 58.21,
+   "bh_equiv_pct": 0.1925,
+   "card": "S09",
+   "excess_ci": [
+    -0.2891,
+    -0.1198
+   ],
+   "excess_mean_pct": -0.206,
+   "excess_p": 1.0,
+   "n": 3389,
+   "net_ci": [
+    -0.0966,
+    0.0727
+   ],
+   "net_mean_pct": -0.0136,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 68.23,
+   "bh_equiv_pct": 0.2256,
+   "card": "S10",
+   "excess_ci": [
+    -0.4874,
+    -0.263
+   ],
+   "excess_mean_pct": -0.3755,
+   "excess_p": 1.0,
+   "n": 1187,
+   "net_ci": [
+    -0.2618,
+    -0.0374
+   ],
+   "net_mean_pct": -0.1499,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 54.5,
+   "bh_equiv_pct": 0.1802,
+   "card": "S10",
+   "excess_ci": [
+    -0.3762,
+    -0.1972
+   ],
+   "excess_mean_pct": -0.2871,
+   "excess_p": 1.0,
+   "n": 1627,
+   "net_ci": [
+    -0.1959,
+    -0.0169
+   ],
+   "net_mean_pct": -0.1068,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 69.9,
+   "bh_equiv_pct": 0.2311,
+   "card": "S11",
+   "excess_ci": [
+    -0.4285,
+    -0.2035
+   ],
+   "excess_mean_pct": -0.3184,
+   "excess_p": 1.0,
+   "n": 1112,
+   "net_ci": [
+    -0.1974,
+    0.0276
+   ],
+   "net_mean_pct": -0.0872,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 55.57,
+   "bh_equiv_pct": 0.1838,
+   "card": "S11",
+   "excess_ci": [
+    -0.3451,
+    -0.1671
+   ],
+   "excess_mean_pct": -0.2575,
+   "excess_p": 1.0,
+   "n": 1537,
+   "net_ci": [
+    -0.1614,
+    0.0166
+   ],
+   "net_mean_pct": -0.0738,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 105.81,
+   "bh_equiv_pct": 0.3499,
+   "card": "S12",
+   "excess_ci": [
+    -0.7346,
+    -0.2729
+   ],
+   "excess_mean_pct": -0.5093,
+   "excess_p": 1.0,
+   "n": 634,
+   "net_ci": [
+    -0.3847,
+    0.077
+   ],
+   "net_mean_pct": -0.1594,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 106.74,
+   "bh_equiv_pct": 0.3529,
+   "card": "S12",
+   "excess_ci": [
+    -0.8251,
+    -0.3356
+   ],
+   "excess_mean_pct": -0.5812,
+   "excess_p": 1.0,
+   "n": 578,
+   "net_ci": [
+    -0.4721,
+    0.0174
+   ],
+   "net_mean_pct": -0.2283,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 118.38,
+   "bh_equiv_pct": 0.3914,
+   "card": "S13",
+   "excess_ci": [
+    -0.8388,
+    -0.3803
+   ],
+   "excess_mean_pct": -0.6115,
+   "excess_p": 1.0,
+   "n": 606,
+   "net_ci": [
+    -0.4474,
+    0.0111
+   ],
+   "net_mean_pct": -0.22,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 121.77,
+   "bh_equiv_pct": 0.4027,
+   "card": "S13",
+   "excess_ci": [
+    -0.7412,
+    -0.2732
+   ],
+   "excess_mean_pct": -0.511,
+   "excess_p": 1.0,
+   "n": 537,
+   "net_ci": [
+    -0.3385,
+    0.1294
+   ],
+   "net_mean_pct": -0.1083,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 34.54,
+   "bh_equiv_pct": 0.1142,
+   "card": "S14",
+   "excess_ci": [
+    -0.3115,
+    -0.2045
+   ],
+   "excess_mean_pct": -0.2583,
+   "excess_p": 1.0,
+   "n": 6273,
+   "net_ci": [
+    -0.1973,
+    -0.0903
+   ],
+   "net_mean_pct": -0.1441,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 40.5,
+   "bh_equiv_pct": 0.1339,
+   "card": "S15",
+   "excess_ci": [
+    -0.2955,
+    -0.1758
+   ],
+   "excess_mean_pct": -0.2341,
+   "excess_p": 1.0,
+   "n": 5196,
+   "net_ci": [
+    -0.1616,
+    -0.0419
+   ],
+   "net_mean_pct": -0.1001,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 17.94,
+   "bh_equiv_pct": 0.0593,
+   "card": "S16",
+   "excess_ci": [
+    -0.2148,
+    -0.166
+   ],
+   "excess_mean_pct": -0.1904,
+   "excess_p": 1.0,
+   "n": 12176,
+   "net_ci": [
+    -0.1555,
+    -0.1067
+   ],
+   "net_mean_pct": -0.131,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 14.87,
+   "bh_equiv_pct": 0.0492,
+   "card": "S17",
+   "excess_ci": [
+    -0.1963,
+    -0.1419
+   ],
+   "excess_mean_pct": -0.1694,
+   "excess_p": 1.0,
+   "n": 14713,
+   "net_ci": [
+    -0.1471,
+    -0.0927
+   ],
+   "net_mean_pct": -0.1203,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 17.55,
+   "bh_equiv_pct": 0.058,
+   "card": "S17",
+   "excess_ci": [
+    -0.2021,
+    -0.1444
+   ],
+   "excess_mean_pct": -0.1726,
+   "excess_p": 1.0,
+   "n": 12464,
+   "net_ci": [
+    -0.1441,
+    -0.0864
+   ],
+   "net_mean_pct": -0.1146,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 27.03,
+   "bh_equiv_pct": 0.0894,
+   "card": "S18",
+   "excess_ci": [
+    -0.2715,
+    -0.1876
+   ],
+   "excess_mean_pct": -0.23,
+   "excess_p": 1.0,
+   "n": 8053,
+   "net_ci": [
+    -0.1821,
+    -0.0982
+   ],
+   "net_mean_pct": -0.1406,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 30.84,
+   "bh_equiv_pct": 0.102,
+   "card": "S18",
+   "excess_ci": [
+    -0.2906,
+    -0.2001
+   ],
+   "excess_mean_pct": -0.246,
+   "excess_p": 1.0,
+   "n": 7015,
+   "net_ci": [
+    -0.1886,
+    -0.0981
+   ],
+   "net_mean_pct": -0.1441,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 31.06,
+   "bh_equiv_pct": 0.1027,
+   "card": "S19",
+   "excess_ci": [
+    -0.2939,
+    -0.1637
+   ],
+   "excess_mean_pct": -0.2296,
+   "excess_p": 1.0,
+   "n": 7044,
+   "net_ci": [
+    -0.1912,
+    -0.061
+   ],
+   "net_mean_pct": -0.1269,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 29.37,
+   "bh_equiv_pct": 0.0971,
+   "card": "S20",
+   "excess_ci": [
+    -0.2612,
+    -0.1327
+   ],
+   "excess_mean_pct": -0.1988,
+   "excess_p": 1.0,
+   "n": 7448,
+   "net_ci": [
+    -0.1641,
+    -0.0356
+   ],
+   "net_mean_pct": -0.1016,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 44.59,
+   "bh_equiv_pct": 0.1475,
+   "card": "S20",
+   "excess_ci": [
+    -0.3595,
+    -0.2004
+   ],
+   "excess_mean_pct": -0.2815,
+   "excess_p": 1.0,
+   "n": 4824,
+   "net_ci": [
+    -0.2121,
+    -0.0529
+   ],
+   "net_mean_pct": -0.134,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 61.25,
+   "bh_equiv_pct": 0.2025,
+   "card": "S21",
+   "excess_ci": [
+    -0.3897,
+    -0.2785
+   ],
+   "excess_mean_pct": -0.3354,
+   "excess_p": 1.0,
+   "n": 2798,
+   "net_ci": [
+    -0.1872,
+    -0.076
+   ],
+   "net_mean_pct": -0.1329,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 50.8,
+   "bh_equiv_pct": 0.168,
+   "card": "S21",
+   "excess_ci": [
+    -0.3585,
+    -0.2614
+   ],
+   "excess_mean_pct": -0.3101,
+   "excess_p": 1.0,
+   "n": 3806,
+   "net_ci": [
+    -0.1905,
+    -0.0934
+   ],
+   "net_mean_pct": -0.1422,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 42.53,
+   "bh_equiv_pct": 0.1406,
+   "card": "S22",
+   "excess_ci": [
+    -0.2654,
+    -0.1391
+   ],
+   "excess_mean_pct": -0.2024,
+   "excess_p": 1.0,
+   "n": 4948,
+   "net_ci": [
+    -0.1247,
+    0.0015
+   ],
+   "net_mean_pct": -0.0618,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 13.26,
+   "bh_equiv_pct": 0.0439,
+   "card": "S23",
+   "excess_ci": [
+    -0.1659,
+    -0.1201
+   ],
+   "excess_mean_pct": -0.1426,
+   "excess_p": 1.0,
+   "n": 16496,
+   "net_ci": [
+    -0.1221,
+    -0.0763
+   ],
+   "net_mean_pct": -0.0988,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 37.36,
+   "bh_equiv_pct": 0.1236,
+   "card": "S23",
+   "excess_ci": [
+    -0.2706,
+    -0.1768
+   ],
+   "excess_mean_pct": -0.2231,
+   "excess_p": 1.0,
+   "n": 5570,
+   "net_ci": [
+    -0.147,
+    -0.0532
+   ],
+   "net_mean_pct": -0.0996,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 35.5,
+   "bh_equiv_pct": 0.1174,
+   "card": "S24",
+   "excess_ci": [
+    -0.2856,
+    -0.2088
+   ],
+   "excess_mean_pct": -0.2463,
+   "excess_p": 1.0,
+   "n": 5719,
+   "net_ci": [
+    -0.1682,
+    -0.0914
+   ],
+   "net_mean_pct": -0.1289,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 53.91,
+   "bh_equiv_pct": 0.1783,
+   "card": "S27",
+   "excess_ci": [
+    -0.3975,
+    -0.2554
+   ],
+   "excess_mean_pct": -0.325,
+   "excess_p": 1.0,
+   "n": 3317,
+   "net_ci": [
+    -0.2193,
+    -0.0771
+   ],
+   "net_mean_pct": -0.1467,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 65.87,
+   "bh_equiv_pct": 0.2178,
+   "card": "S27",
+   "excess_ci": [
+    -0.424,
+    -0.2479
+   ],
+   "excess_mean_pct": -0.3374,
+   "excess_p": 1.0,
+   "n": 2291,
+   "net_ci": [
+    -0.2062,
+    -0.0301
+   ],
+   "net_mean_pct": -0.1196,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 6.76,
+   "bh_equiv_pct": 0.0224,
+   "card": "S28",
+   "excess_ci": [
+    -0.1619,
+    -0.1315
+   ],
+   "excess_mean_pct": -0.1469,
+   "excess_p": 1.0,
+   "n": 32354,
+   "net_ci": [
+    -0.1396,
+    -0.1091
+   ],
+   "net_mean_pct": -0.1245,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 7.41,
+   "bh_equiv_pct": 0.0245,
+   "card": "S28",
+   "excess_ci": [
+    -0.1652,
+    -0.1333
+   ],
+   "excess_mean_pct": -0.1495,
+   "excess_p": 1.0,
+   "n": 29530,
+   "net_ci": [
+    -0.1407,
+    -0.1088
+   ],
+   "net_mean_pct": -0.125,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  },
+  {
+   "avg_hold_bars": 16.58,
+   "bh_equiv_pct": 0.0548,
+   "card": "S29",
+   "excess_ci": [
+    -0.1972,
+    -0.1387
+   ],
+   "excess_mean_pct": -0.1682,
+   "excess_p": 1.0,
+   "n": 13193,
+   "net_ci": [
+    -0.1423,
+    -0.0839
+   ],
+   "net_mean_pct": -0.1134,
+   "symbol": "SOLUSDT",
+   "tf": "15m",
+   "verdict_excess": "FAIL",
+   "verdict_net": "FAIL"
+  }
+ ],
+ "summary": {
+  "15m": {
+   "bh": 0,
+   "bh_cutoff": 0.0,
+   "excess_ci_pos": 0,
+   "mean_pos": 5,
+   "n": 123
+  },
+  "1h": {
+   "bh": 0,
+   "bh_cutoff": 0.0,
+   "excess_ci_pos": 0,
+   "mean_pos": 13,
+   "n": 123
+  },
+  "4h": {
+   "bh": 0,
+   "bh_cutoff": 0.0,
+   "excess_ci_pos": 0,
+   "mean_pos": 39,
+   "n": 120
+  }
+ }
+}
