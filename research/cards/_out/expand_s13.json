@@ -1,0 +1,380 @@
+[
+ {
+  "avg_hold_bars": 34.48,
+  "bh_equiv_pct": 0.668014,
+  "card": "S13",
+  "excess_ci": [
+   -3.54471,
+   1.182522
+  ],
+  "excess_mean_pct": -1.31129,
+  "exposure_pct": 8.87,
+  "n": 29,
+  "net_ci": [
+   -2.876696,
+   1.850536
+  ],
+  "net_mean_pct": -0.643276,
+  "p_value": 0.8642,
+  "symbol": "BTCUSDT",
+  "tf": "4h",
+  "vol_z": 1.0
+ },
+ {
+  "avg_hold_bars": 32.04,
+  "bh_equiv_pct": 0.620662,
+  "card": "S13",
+  "excess_ci": [
+   -4.168059,
+   0.588523
+  ],
+  "excess_mean_pct": -1.99773,
+  "exposure_pct": 7.47,
+  "n": 26,
+  "net_ci": [
+   -3.547397,
+   1.209185
+  ],
+  "net_mean_pct": -1.377068,
+  "p_value": 0.9428,
+  "symbol": "BTCUSDT",
+  "tf": "4h",
+  "vol_z": 1.5
+ },
+ {
+  "avg_hold_bars": 31.78,
+  "bh_equiv_pct": 0.715827,
+  "card": "S13",
+  "excess_ci": [
+   -1.340628,
+   7.496898
+  ],
+  "excess_mean_pct": 2.761345,
+  "exposure_pct": 8.05,
+  "n": 27,
+  "net_ci": [
+   -0.624801,
+   8.212725
+  ],
+  "net_mean_pct": 3.477172,
+  "p_value": 0.106,
+  "symbol": "ETHUSDT",
+  "tf": "4h",
+  "vol_z": 1.0
+ },
+ {
+  "avg_hold_bars": 34.78,
+  "bh_equiv_pct": 0.783514,
+  "card": "S13",
+  "excess_ci": [
+   0.075501,
+   9.76435
+  ],
+  "excess_mean_pct": 4.532375,
+  "exposure_pct": 7.37,
+  "n": 23,
+  "net_ci": [
+   0.859015,
+   10.547864
+  ],
+  "net_mean_pct": 5.315889,
+  "p_value": 0.0236,
+  "symbol": "ETHUSDT",
+  "tf": "4h",
+  "vol_z": 1.5
+ },
+ {
+  "avg_hold_bars": 34.76,
+  "bh_equiv_pct": 1.727635,
+  "card": "S13",
+  "excess_ci": [
+   -3.59241,
+   5.234457
+  ],
+  "excess_mean_pct": 0.777933,
+  "exposure_pct": 9.01,
+  "n": 29,
+  "net_ci": [
+   -1.864775,
+   6.962092
+  ],
+  "net_mean_pct": 2.505568,
+  "p_value": 0.363,
+  "symbol": "SOLUSDT",
+  "tf": "4h",
+  "vol_z": 1.0
+ },
+ {
+  "avg_hold_bars": 35.04,
+  "bh_equiv_pct": 1.741793,
+  "card": "S13",
+  "excess_ci": [
+   -6.309246,
+   3.887764
+  ],
+  "excess_mean_pct": -1.153897,
+  "exposure_pct": 7.21,
+  "n": 23,
+  "net_ci": [
+   -4.567453,
+   5.629557
+  ],
+  "net_mean_pct": 0.587896,
+  "p_value": 0.6618,
+  "symbol": "SOLUSDT",
+  "tf": "4h",
+  "vol_z": 1.5
+ },
+ {
+  "avg_hold_bars": 29.31,
+  "bh_equiv_pct": 0.143581,
+  "card": "S13",
+  "excess_ci": [
+   -0.905745,
+   0.077148
+  ],
+  "excess_mean_pct": -0.41499,
+  "exposure_pct": 15.62,
+  "n": 160,
+  "net_ci": [
+   -0.762164,
+   0.220729
+  ],
+  "net_mean_pct": -0.27141,
+  "p_value": 0.9508,
+  "symbol": "BTCUSDT",
+  "tf": "1h",
+  "vol_z": 1.0
+ },
+ {
+  "avg_hold_bars": 29.01,
+  "bh_equiv_pct": 0.142083,
+  "card": "S13",
+  "excess_ci": [
+   -0.885506,
+   0.184331
+  ],
+  "excess_mean_pct": -0.355374,
+  "exposure_pct": 14.59,
+  "n": 148,
+  "net_ci": [
+   -0.743423,
+   0.326414
+  ],
+  "net_mean_pct": -0.213291,
+  "p_value": 0.9128,
+  "symbol": "BTCUSDT",
+  "tf": "1h",
+  "vol_z": 1.5
+ },
+ {
+  "avg_hold_bars": 32.17,
+  "bh_equiv_pct": 0.184478,
+  "card": "S13",
+  "excess_ci": [
+   -1.038345,
+   0.434588
+  ],
+  "excess_mean_pct": -0.29507,
+  "exposure_pct": 12.48,
+  "n": 121,
+  "net_ci": [
+   -0.853867,
+   0.619065
+  ],
+  "net_mean_pct": -0.110592,
+  "p_value": 0.7804,
+  "symbol": "ETHUSDT",
+  "tf": "1h",
+  "vol_z": 1.0
+ },
+ {
+  "avg_hold_bars": 31.65,
+  "bh_equiv_pct": 0.181462,
+  "card": "S13",
+  "excess_ci": [
+   -0.867256,
+   0.667154
+  ],
+  "excess_mean_pct": -0.107617,
+  "exposure_pct": 10.92,
+  "n": 105,
+  "net_ci": [
+   -0.685794,
+   0.848616
+  ],
+  "net_mean_pct": 0.073845,
+  "p_value": 0.6078,
+  "symbol": "ETHUSDT",
+  "tf": "1h",
+  "vol_z": 1.5
+ },
+ {
+  "avg_hold_bars": 30.22,
+  "bh_equiv_pct": 0.384474,
+  "card": "S13",
+  "excess_ci": [
+   -1.563478,
+   0.828532
+  ],
+  "excess_mean_pct": -0.403934,
+  "exposure_pct": 11.49,
+  "n": 116,
+  "net_ci": [
+   -1.179004,
+   1.213006
+  ],
+  "net_mean_pct": -0.01946,
+  "p_value": 0.7382,
+  "symbol": "SOLUSDT",
+  "tf": "1h",
+  "vol_z": 1.0
+ },
+ {
+  "avg_hold_bars": 30.09,
+  "bh_equiv_pct": 0.382745,
+  "card": "S13",
+  "excess_ci": [
+   -2.088841,
+   0.123428
+  ],
+  "excess_mean_pct": -0.989449,
+  "exposure_pct": 10.17,
+  "n": 102,
+  "net_ci": [
+   -1.706096,
+   0.506174
+  ],
+  "net_mean_pct": -0.606704,
+  "p_value": 0.9588,
+  "symbol": "SOLUSDT",
+  "tf": "1h",
+  "vol_z": 1.5
+ },
+ {
+  "avg_hold_bars": 32.21,
+  "bh_equiv_pct": 0.040461,
+  "card": "S13",
+  "excess_ci": [
+   -0.194734,
+   0.076501
+  ],
+  "excess_mean_pct": -0.059467,
+  "exposure_pct": 33.61,
+  "n": 634,
+  "net_ci": [
+   -0.154274,
+   0.116962
+  ],
+  "net_mean_pct": -0.019006,
+  "p_value": 0.815,
+  "symbol": "BTCUSDT",
+  "tf": "15m",
+  "vol_z": 1.0
+ },
+ {
+  "avg_hold_bars": 32.36,
+  "bh_equiv_pct": 0.040638,
+  "card": "S13",
+  "excess_ci": [
+   -0.210688,
+   0.056406
+  ],
+  "excess_mean_pct": -0.077008,
+  "exposure_pct": 31.24,
+  "n": 577,
+  "net_ci": [
+   -0.17005,
+   0.097044
+  ],
+  "net_mean_pct": -0.036371,
+  "p_value": 0.873,
+  "symbol": "BTCUSDT",
+  "tf": "15m",
+  "vol_z": 1.5
+ },
+ {
+  "avg_hold_bars": 31.27,
+  "bh_equiv_pct": 0.046151,
+  "card": "S13",
+  "excess_ci": [
+   -0.164042,
+   0.168644
+  ],
+  "excess_mean_pct": 0.003576,
+  "exposure_pct": 30.39,
+  "n": 578,
+  "net_ci": [
+   -0.117891,
+   0.214794
+  ],
+  "net_mean_pct": 0.049726,
+  "p_value": 0.4888,
+  "symbol": "ETHUSDT",
+  "tf": "15m",
+  "vol_z": 1.0
+ },
+ {
+  "avg_hold_bars": 30.92,
+  "bh_equiv_pct": 0.045639,
+  "card": "S13",
+  "excess_ci": [
+   -0.199308,
+   0.158693
+  ],
+  "excess_mean_pct": -0.020586,
+  "exposure_pct": 28.18,
+  "n": 535,
+  "net_ci": [
+   -0.153669,
+   0.204332
+  ],
+  "net_mean_pct": 0.025052,
+  "p_value": 0.603,
+  "symbol": "ETHUSDT",
+  "tf": "15m",
+  "vol_z": 1.5
+ },
+ {
+  "avg_hold_bars": 33.38,
+  "bh_equiv_pct": 0.110366,
+  "card": "S13",
+  "excess_ci": [
+   -0.557725,
+   -0.09926
+  ],
+  "excess_mean_pct": -0.330391,
+  "exposure_pct": 32.79,
+  "n": 606,
+  "net_ci": [
+   -0.447358,
+   0.011106
+  ],
+  "net_mean_pct": -0.220024,
+  "p_value": 0.9966,
+  "symbol": "SOLUSDT",
+  "tf": "15m",
+  "vol_z": 1.0
+ },
+ {
+  "avg_hold_bars": 33.39,
+  "bh_equiv_pct": 0.110428,
+  "card": "S13",
+  "excess_ci": [
+   -0.448977,
+   0.018984
+  ],
+  "excess_mean_pct": -0.218743,
+  "exposure_pct": 29.89,
+  "n": 537,
+  "net_ci": [
+   -0.33855,
+   0.129412
+  ],
+  "net_mean_pct": -0.108316,
+  "p_value": 0.9624,
+  "symbol": "SOLUSDT",
+  "tf": "15m",
+  "vol_z": 1.5
+ }
+]

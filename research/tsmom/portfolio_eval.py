@@ -78,7 +78,11 @@ def build_portfolio(rows: list[dict], variant: str, lookback: int) -> dict:
         events.extend(nets)
     events.sort()  # 仅保证确定性；下方按资产分别抽块
 
-    w = 1.0 / N_ASSETS
+    # **引擎的 `nets` 是小数，不是百分数。** 这里 ×100 转成百分数，
+    # 否则报告里的组合均值会小 100 倍（实测把 18.6% 写成 0.190%）。
+    # 符号和 CI 不受影响，所以当初没被三处校验发现——
+    # 但「18.6% 写成 0.19%」是硬错误，必须改。
+    w = 100.0 / N_ASSETS
     weighted = [[x * w for x in nets] for nets in per_asset]
     r = EV.multi_asset_block_ci(
         {p["symbol"]: ws for p, ws in zip(picks, weighted)},

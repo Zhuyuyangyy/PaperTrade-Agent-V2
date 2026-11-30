@@ -137,3 +137,8 @@ research/cards/data/*.csv
 research/cards/_*.log
 # Python 缓存
 research/cards/__pycache__/
+
+# 策略实验台：信号 CSV 与逐配置引擎输出是中间产物，可重生成，不入库
+research/strategy_lab/signals/
+# LAB_* 的 spec 也不入库（run_lab 每次重新生成）
+research/tsmom/specs/LAB_*.json
