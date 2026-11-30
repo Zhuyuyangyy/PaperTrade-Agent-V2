@@ -139,6 +139,8 @@ def simulate(
     worst_case: bool = True,
     max_entries: int | None = None,
     fill_model: str = "taker",      # 'taker' (market) or 'maker' (limit, crossed)
+    strict_exit: bool = True,       # signal exits fill at the next bar's open
+    liquidation: bool = True,       # cap a short's loss at 100% of notional
 ) -> SimResult:
     """Replay entries over candles, resolving each bar in a disclosed order.
 
@@ -152,6 +154,12 @@ def simulate(
 
     funding: a position pays/receives the funding rate in force at each 8h
     boundary it crosses, prorated by how much of the interval it was open.
+
+    strict_exit=True (default) fills a bar-close-confirmed signal exit at the
+    NEXT bar's open: once the signal is known, that bar's close is gone.
+    False reproduces the legacy same-close fill for old/new A-B comparison.
+    liquidation=True caps a short's loss at -100% of notional (fees and
+    funding still apply); False reproduces the legacy uncapped loss.
     """
     result = SimResult(bars=len(candles))
     funding = funding_series or []
@@ -172,6 +180,7 @@ def simulate(
             candles, i, side, exit_rule, symbol=symbol,
             fee_rate=fee_rate, funding=funding, worst_case=worst_case,
             fill_model=fill_model, stats=stats,
+            strict_exit=strict_exit, liquidation=liquidation,
         )
         if fill is not None:
             result.fills.append(fill)
@@ -222,7 +231,7 @@ def _better_exit(tp_price: float, sl_price: float, side: str, sl_from_trail: boo
 
 
 def _one_trade(candles, i, side, rule: Exit, *, symbol, fee_rate, funding, worst_case,
-               fill_model="taker", stats=None):
+               fill_model="taker", stats=None, strict_exit=True, liquidation=True):
     signal_bar = candles[i]
     # Entry fills at the next bar's open: the signal is only known once the
     # bar closes, and acting inside the bar that produced it is look-ahead.
@@ -256,6 +265,9 @@ def _one_trade(candles, i, side, rule: Exit, *, symbol, fee_rate, funding, worst
         bar = candles[k]
         high, low = bar["h"], bar["l"]
         held_bars = k - j
+        # Actual fill bar. TP/SL/timeout resolve inside bar k; a close-confirmed
+        # signal exit fills at k+1 under strict_exit, which overwrites this.
+        xi = k
 
         # --- funding at every 8h boundary crossed ---
         if funding:
@@ -330,20 +342,58 @@ def _one_trade(candles, i, side, rule: Exit, *, symbol, fee_rate, funding, worst
         elif rule.timeout_bars is not None and held_bars >= rule.timeout_bars:
             reason, price = "timeout", bar["c"]
         elif rule.exit_signals and k in rule.exit_signals:
-            # A signal exit is confirmed on the close, so anything that already
-            # fired inside the bar wins; this is the last check for a reason.
-            reason, price = rule.exit_signals[k], bar["c"]
+            # A signal exit is confirmed on the close of bar k, so anything
+            # that already fired inside the bar wins; this stays the last
+            # check for a reason. Filling at that same close is look-ahead:
+            # once the signal is known, its close is already gone. Mirror the
+            # entry rule and fill at the NEXT bar's open instead. TP/SL and
+            # timeout are intrabar OHLC triggers and keep their in-bar price.
+            reason = rule.exit_signals[k]
+            if strict_exit:
+                xi = k + 1
+                if xi >= len(candles):
+                    # No fill bar exists: no trade, same as an entry that
+                    # cannot fill on the final bar.
+                    return None
+                bar = candles[xi]
+                price = bar["o"]
+                # Funding keeps accruing through the real fill bar, including
+                # an 8h boundary at its timestamp (same window as replay.py).
+                if funding:
+                    for f in funding:
+                        ft = f["t"]
+                        if last_funding_t < ft <= bar["t"]:
+                            covered = min(ft, bar["t"]) - last_funding_t
+                            span = max(bar["t"] - last_funding_t, 1)
+                            funding_paid += f["rate"] * (covered / span) * (
+                                -1 if side == "long" else 1
+                            )
+                            last_funding_t = ft
+            else:
+                # Legacy same-close fill, kept behind the switch for A/B runs.
+                price = bar["c"]
         else:
             continue
 
         gross = (price / entry_price - 1) if side == "long" else (1 - price / entry_price)
+        net = gross - fee_rate * 2 + funding_paid
+        if liquidation and side == "short":
+            # A short's loss has no ceiling: a doubled price is -100%, a
+            # tripled price -200%. Margin is exhausted at +100% adverse, so
+            # cap the loss there and still charge fees/funding. This is an
+            # execution constraint: it applies to every exit reason and is
+            # independent of worst_case / best_case.
+            adverse = price / entry_price - 1.0
+            if adverse >= 1.0:
+                gross = -1.0
+                net = -1.0 - fee_rate * 2 + funding_paid
         return Fill(
             symbol=symbol, side=side, entry_i=j, entry_t=entry_t, entry_price=entry_price,
-            exit_i=k, exit_t=bar["t"], exit_price=price, reason=reason,
+            exit_i=xi, exit_t=bar["t"], exit_price=price, reason=reason,
             gross_pct=round(gross, 6), fee_pct=round(fee_rate * 2, 6),
             funding_pct=round(funding_paid, 6),
-            net_pct=round(gross - fee_rate * 2 + funding_paid, 6),
-            bars_held=k - j,
+            net_pct=round(net, 6),
+            bars_held=xi - j,
         )
 
     # Ran out of candles: the signal never resolved. That is a fact about the

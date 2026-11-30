@@ -309,9 +309,46 @@ def test_replay_engine_compat_is_trade_identical():
     idx = {c["t"]: i for i, c in enumerate(candles)}
     rule = eng.Exit(timeout_bars=100000,
                     exit_signals={idx[t]: s for t, s in exi_t.items()})
+    # 引擎默认已是 strict 口径（退出延后一根 + 强平）。
+    # `engine_compat` 回放模式对应的是**旧**口径，必须显式关掉两个开关，
+    # 否则这个测试会让「回放器与旧引擎一致」和「引擎已修好」互相打架。
     sim = eng.simulate(candles, {idx[t]: s for t, s in ent_t.items()},
-                       rule, fee_rate=0.0004)
+                       rule, fee_rate=0.0004,
+                       strict_exit=False, liquidation=False)
     mine = rp.replay_trades(candles, ent_t, exi_t, mode="engine_compat")
     assert len(sim.fills) == len(mine) == 94
+    assert all(abs(f.net_pct - m["net"]) < 1e-9
+               for f, m in zip(sim.fills, mine))
+
+
+def test_replay_strict_mode_matches_new_engine():
+    """strict 回放模式必须对得上**新**引擎默认口径。
+
+    上一版测试只锁住 engine_compat（旧口径），而引擎修好后没人守着
+    「新口径真的生效」。这条就是补这个缺口——只跑旧口径等价测试，
+    会让人误以为修复已落地。
+    """
+    spec = importlib.util.spec_from_file_location("tsmom_replay_s", TSMOM / "replay.py")
+    rp = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(rp)
+    eng_spec = importlib.util.spec_from_file_location(
+        "tsmom_engine_strict", REPO / "skill" / "strategy-falsifier" / "agensi" / "scripts" / "verify.py")
+    eng = importlib.util.module_from_spec(eng_spec)
+    sys.modules["tsmom_engine_strict"] = eng
+    eng_spec.loader.exec_module(eng)
+
+    sym, lb = "BTCUSDT", 30
+    meta = sg.build(sym, "tsmom_long", lb, offset_start="2020-09-01",
+                    offset_end="2026-11-26")
+    candles = rp.read_candles(TSMOM / "data" / f"{sym}.csv")
+    ent_t = rp.read_signal_csv(TSMOM / meta["entries_path"], "side")
+    exi_t = rp.read_signal_csv(TSMOM / meta["exits_path"], "reason")
+    idx = {c["t"]: i for i, c in enumerate(candles)}
+    rule = eng.Exit(timeout_bars=100000,
+                    exit_signals={idx[t]: s for t, s in exi_t.items()})
+    sim = eng.simulate(candles, {idx[t]: s for t, s in ent_t.items()},
+                       rule, fee_rate=0.0004)
+    mine = rp.replay_trades(candles, ent_t, exi_t, mode="strict")
+    assert len(sim.fills) == len(mine)
     assert all(abs(f.net_pct - m["net"]) < 1e-9
                for f, m in zip(sim.fills, mine))

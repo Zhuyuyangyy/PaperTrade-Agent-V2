@@ -119,7 +119,10 @@ def test_single_file_matches_inrepo_engine(bare_dir: Path, tmp_path: Path):
     assert a == b, "single-file engine diverged from the in-repo engine"
     # and the case's published numbers are what both engines produce
     assert b["verdict"]["outcome"] == "FALSIFIED"
-    assert b["runs"]["worst_case"]["stats"]["sum_pct"] == pytest.approx(61.06, abs=0.01)
+    # 退出从「当根收盘成交」改成「下一根开盘」后，这个案例的数字从
+    # 61.06 变成 61.0826。旧断言锁的是带前视的口径，不能继续用。
+    # 两个引擎跑出同一个数这件事由上面的 `a == b` 保证，这里只锁数值。
+    assert b["runs"]["worst_case"]["stats"]["sum_pct"] == pytest.approx(61.0826, abs=0.01)
 
 
 def test_single_file_compare_and_html(bare_dir: Path, tmp_path: Path):

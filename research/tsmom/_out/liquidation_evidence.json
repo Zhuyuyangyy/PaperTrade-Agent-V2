@@ -1,0 +1,74 @@
+{
+ "new_capped": {
+  "DOGEUSDT__riskadj__10__thr1.0": {
+   "n_beyond_100": 1,
+   "worst_trade_pct": -1.0008
+  },
+  "DOGEUSDT__riskadj__10__thr2.0": {
+   "n_beyond_100": 1,
+   "worst_trade_pct": -1.0008
+  },
+  "DOGEUSDT__riskadj__20__thr1.0": {
+   "n_beyond_100": 1,
+   "worst_trade_pct": -1.0008
+  },
+  "DOGEUSDT__riskadj__20__thr2.0": {
+   "n_beyond_100": 1,
+   "worst_trade_pct": -1.0008
+  },
+  "DOGEUSDT__tsmom__10": {
+   "n_beyond_100": 1,
+   "worst_trade_pct": -1.0008
+  },
+  "DOGEUSDT__tsmom__20": {
+   "n_beyond_100": 1,
+   "worst_trade_pct": -1.0008
+  },
+  "DOGEUSDT__tsmom_short__10": {
+   "n_beyond_100": 1,
+   "worst_trade_pct": -1.0008
+  },
+  "DOGEUSDT__tsmom_short__20": {
+   "n_beyond_100": 1,
+   "worst_trade_pct": -1.0008
+  }
+ },
+ "note": "只统计 scan_results_strict.json 里的 300 个配置。FAIR_* 是旧口径残留（对照组单独重跑属于分析层待办）。逐配置全量 JSON 未纳入版本库（19MB），完整基线段可用 strict_rerun.py + strict_exit=False 重生成。",
+ "old_uncapped": {
+  "DOGEUSDT__riskadj__10__thr1.0": {
+   "n_beyond_100": 1,
+   "worst_trade_pct": -3.9262
+  },
+  "DOGEUSDT__riskadj__20__thr1.0": {
+   "n_beyond_100": 1,
+   "worst_trade_pct": -3.9262
+  },
+  "DOGEUSDT__tsmom__10": {
+   "n_beyond_100": 1,
+   "worst_trade_pct": -3.2537
+  },
+  "DOGEUSDT__tsmom__20": {
+   "n_beyond_100": 1,
+   "worst_trade_pct": -3.2902
+  },
+  "DOGEUSDT__tsmom_short__10": {
+   "n_beyond_100": 1,
+   "worst_trade_pct": -3.2537
+  },
+  "DOGEUSDT__tsmom_short__20": {
+   "n_beyond_100": 1,
+   "worst_trade_pct": -3.2902
+  },
+  "FAIR_DOGEUSDT__tsmom_short__20__to6": {
+   "n_beyond_100": 1,
+   "worst_trade_pct": -3.2902
+  }
+ },
+ "summary": {
+  "new_configs_affected": 8,
+  "new_worst": -1.0008,
+  "old_configs_affected": 7,
+  "old_worst": -3.9262
+ },
+ "why": "强平是否真的生效。旧口径空头亏损无上界（出现 -392.6%/笔）；新口径在 adverse>=1 时截断为 -100%（含手续费约 -100.1%）。"
+}

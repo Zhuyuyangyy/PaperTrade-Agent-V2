@@ -129,7 +129,12 @@ def build_spec(name: str, symbol: str, entries: str, exits: str, *,
         "source": "Moskowitz/Ooi/Pedersen (2012) 时间序列动量 · 本仓库自建日线样本",
         "symbol": symbol,
         "interval": "1d",
-        "venue": "futures",
+        "venue": "spot",
+        "venue_note": (
+            "采用币安现货口径：日线 K 线取自现货（fetch_daily.py），现货不存在资金费，"
+            "因此 funding=False 是刻意设定而非漏配。永续资金费另有单独测算"
+            "（REPORT.md:219-226 的约 11.4% 年化），不属于本主扫描口径。"
+        ),
         "fee_rate": 0.0004,
         "fill_model": "taker",
         "funding": False,

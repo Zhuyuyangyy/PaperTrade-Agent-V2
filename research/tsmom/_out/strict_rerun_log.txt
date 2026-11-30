@@ -1,0 +1,22 @@
+========================================================================================
+TSMOM strict 口径重跑（退出延后一根 + 强平）
+========================================================================================
+配置 300 个  engine_sha=sha256:cd25617f7dc40
+data_hash=sha256:0613d5e324063  ledger=D:\ZYY_Inovation\money\_openalpha\PaperTrade-Agent-V2\reports\trial_ledger.jsonl
+
+  25/300  耗时 21s
+  50/300  耗时 41s
+  75/300  耗时 61s
+  100/300  耗时 81s
+  125/300  耗时 100s
+  150/300  耗时 120s
+  175/300  耗时 140s
+  200/300  耗时 160s
+  225/300  耗时 180s
+  250/300  耗时 200s
+  275/300  耗时 220s
+  300/300  耗时 240s
+
+写出 D:\ZYY_Inovation\money\_openalpha\PaperTrade-Agent-V2\research\tsmom\_out\scan_results_strict.json  (300 条，成功 300，失败 0)
+耗时 240s
+trial ledger 最终状态：306 次试验

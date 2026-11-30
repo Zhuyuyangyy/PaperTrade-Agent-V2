@@ -110,6 +110,16 @@ research/tsmom/_out/*.json
 !research/tsmom/_out/scan_results.json
 !research/tsmom/_out/fair_control.json
 !research/tsmom/_out/ablation_2x2.json
+!research/tsmom/_out/scan_results_strict.json
+!research/tsmom/_out/strict_compare.json
+!research/tsmom/_out/liquidation_evidence.json
+# 逐配置引擎 JSON 与基线备份不入库（19MB+）；判决性证据另存
+# liquidation_evidence.json，完整基线可用 strict_rerun.py + strict_exit=False 重生成
+research/tsmom/_out_baseline/
+research/tsmom/_out/scan_results_strict_smoke.json
+# 试验登记簿是审计证据，必须入库（含压缩前原始日志）
+!reports/trial_ledger*.jsonl
+
 # 每个配置一个 spec，可由 scan.py / fair_control.py 按同一份常量重建；
 # 留着会让每次改参数都刷出上百个 diff，掩盖真正的改动。
 research/tsmom/specs/*.json

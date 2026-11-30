@@ -188,7 +188,15 @@ class TrialLedger:
 
     def register(self, rec: TrialRecord,
                  budget: TrialBudget | None = None) -> None:
-        """登记一次试验，并检查预注册预算。"""
+        """登记一次试验，并检查预注册预算。
+
+        **幂等**：同一个 `trial_id` 已经登记过就直接返回。
+        重跑补失败点时会再次走到这里，如果重复计数，预算检查会把
+        「已经跑过的 300 次」算成 600 次，然后拒绝本该允许的重跑。
+        试了几次按**唯一 trial_id** 算，不是按日志行数算。
+        """
+        if rec.trial_id in self.trials():
+            return
         budgets = self.budgets()
         if budget is not None and not any(
                 b.hypothesis_id == budget.hypothesis_id for b in budgets):
@@ -239,6 +247,50 @@ class TrialLedger:
         for tid, recs in self.trials().items():
             out[tid] = recs[-1].status
         return out
+
+    def compact(self, archive_suffix: str = ".raw") -> dict:
+        """压掉同一个 trial 的重复登记行，只保留首条与最末条。
+
+        **为什么需要**：`strict_rerun.py` 的 `--limit` 验证跑过几轮，
+        每次都会对同一批 trial_id 重新 `register`，于是 306 个唯一试验
+        在日志里留下 1219 行。读取侧 `trials()` 按 id 聚合所以结论没错，
+        但文件本身已经看不出「试了几次」，而**试验次数正是 BH/DSR 的分母**。
+
+        原始文件改名保存为 `<name>.raw`，不删除——审计时需要看到
+        哪些试验被重复登记过。压缩后的文件每个 trial 恰好 2 行
+        （RUNNING + 终态）。
+        """
+        rows = self._rows()
+        if not rows:
+            return {"before": 0, "after": 0, "dropped": 0}
+
+        raw = self.path.with_suffix(self.path.suffix + archive_suffix)
+        raw.write_text(self.path.read_text(encoding="utf-8"), encoding="utf-8")
+
+        # 预算行原样保留；试验行按 trial_id 取首条 RUNNING 与最末条
+        budget_rows = [r for r in rows if r.get("row_type") == "BUDGET"]
+        seen: dict[str, list[dict]] = {}
+        for r in rows:
+            if r.get("row_type") == "BUDGET":
+                continue
+            tid = r.get("trial_id")
+            if not tid:
+                continue
+            seen.setdefault(tid, []).append(r)
+
+        out_rows = list(budget_rows)
+        for tid, recs in seen.items():
+            out_rows.append(recs[0])
+            if len(recs) > 1:
+                out_rows.append(recs[-1])
+
+        self.path.write_text(
+            "".join(json.dumps(r, ensure_ascii=False, sort_keys=True) + "\n"
+                    for r in out_rows),
+            encoding="utf-8")
+        return {"before": len(rows), "after": len(out_rows),
+                "dropped": len(rows) - len(out_rows),
+                "unique_trials": len(seen), "archived": str(raw)}
 
 
 def make_trial_id(candidate_id: str, config: dict,
