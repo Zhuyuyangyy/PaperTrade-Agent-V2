@@ -1,0 +1,563 @@
+{
+  "audited_at_utc": "2026-11-30T00:00:00Z",
+  "auditor": "research/strategy_lab/pit_audit.py",
+  "question": "仓库现存的事件数据能否支撑一次诚实的 PIT 回测？（不产出收益数字，只回答数据可用性）",
+  "price_universe": {
+    "research/tsmom/data": [
+      "ADAUSDT",
+      "BCHUSDT",
+      "BNBUSDT",
+      "BTCUSDT",
+      "DOGEUSDT",
+      "DOTUSDT",
+      "EOSUSDT",
+      "ETCUSDT",
+      "ETHUSDT",
+      "LINKUSDT",
+      "LTCUSDT",
+      "SOLUSDT",
+      "TRXUSDT",
+      "XLMUSDT",
+      "XRPUSDT"
+    ],
+    "research/tsmom/_perp_data": [
+      "ADAUSDT",
+      "BCHUSDT",
+      "BNBUSDT",
+      "BTCUSDT",
+      "DOGEUSDT",
+      "ETHUSDT",
+      "LINKUSDT",
+      "LTCUSDT",
+      "SOLUSDT",
+      "XRPUSDT"
+    ]
+  },
+  "sources": [
+    {
+      "source": "sec_nvda",
+      "path": "data/v3_sec/nvda_submissions.json",
+      "kind": "sec_filing_stream",
+      "checks": [
+        {
+          "name": "record_count",
+          "ok": true,
+          "detail": "1005 条申报记录",
+          "stats": {
+            "n": 1005
+          }
+        },
+        {
+          "name": "timestamp_fields",
+          "ok": true,
+          "detail": "缺失字段: 无",
+          "stats": {
+            "present": [
+              "acceptanceDateTime",
+              "filingDate",
+              "reportDate",
+              "form",
+              "accessionNumber"
+            ]
+          }
+        },
+        {
+          "name": "timezone_format",
+          "ok": true,
+          "detail": "acceptanceDateTime 非 UTC-Z 的 0 条；非空 date-only 字段格式异常 0 条；空报告期 314 条（SEC 正常缺失，非错误）",
+          "stats": {
+            "acc_not_utc_z": 0,
+            "date_field_bad": 0,
+            "date_field_empty": 314
+          }
+        },
+        {
+          "name": "tz_cross_field_consistency",
+          "ok": null,
+          "detail": "122/1005 条记录的 filingDate(美东日期) 与 acceptanceDateTime 的 UTC 日期不同；**若用 filingDate 建事件时间，会在这些记录上偏移一天**",
+          "stats": {
+            "mismatch": 122,
+            "n": 1005,
+            "mismatch_ratio": 0.1214
+          }
+        },
+        {
+          "name": "chronology",
+          "ok": true,
+          "detail": "受理时间比申报日早 4 天以上的 0 条；晚于申报日超过1天的 0 条；晚于当前时间的 0 条。（-4 天容差对应 EDGAR 17:30 ET 截单 + 周末顺延）",
+          "stats": {
+            "accept_before_filing": 0,
+            "accept_far_after_filing": 0,
+            "future_ts": 0,
+            "examples": []
+          }
+        },
+        {
+          "name": "report_date_semantics",
+          "ok": null,
+          "detail": "7 条 reportDate 晚于 filingDate —— 全部是 DEF 14A/PRE 14A 类委托书，reportDate 指股东大会日，**不能当事件时间用**；事件时间只能用 acceptanceDateTime",
+          "stats": {
+            "report_date_after_filing": 7
+          }
+        },
+        {
+          "name": "key_unique",
+          "ok": true,
+          "detail": "accessionNumber 重复 0 条",
+          "stats": {
+            "dups": 0
+          }
+        },
+        {
+          "name": "cross_validation",
+          "ok": true,
+          "detail": "与 reports/sec_edgar_verify_2026-11-25.json 的 3 条逐字段一致",
+          "stats": {}
+        },
+        {
+          "name": "media_lag_evidence",
+          "ok": null,
+          "detail": "官方 8-K 受理 → 财联社汇总稿发布 滞后 742.1 分钟 ≈ 12.37 小时。若拿媒体时间当事件时间，反应窗口已经走完，属于前视。**只能用 acceptanceDateTime**",
+          "stats": {
+            "media_lag_minutes": 742.1
+          }
+        },
+        {
+          "name": "sample_proxy_check",
+          "ok": true,
+          "detail": "抽样 15 条，代理规则命中 15 条 (100%)",
+          "stats": {
+            "n": 15,
+            "hits": 15,
+            "rate": 1.0
+          }
+        },
+        {
+          "name": "instrument_price_join",
+          "ok": false,
+          "detail": "事件标的 ['NVDA']；本地价格宇宙 ['ADAUSDT', 'BCHUSDT', 'BNBUSDT', 'BTCUSDT', 'DOGEUSDT', 'DOTUSDT', 'EOSUSDT', 'ETCUSDT', 'ETHUSDT', 'LINKUSDT', 'LTCUSDT', 'SOLUSDT', 'TRXUSDT', 'XLMUSDT', 'XRPUSDT']；可连接标的 无",
+          "stats": {
+            "instruments": [
+              "NVDA"
+            ],
+            "joined": []
+          }
+        }
+      ],
+      "samples": [
+        {
+          "accession": "0001193125-26-275783",
+          "form": "8-K",
+          "filingDate": "2026-06-18",
+          "reportDate": "2026-06-15",
+          "acceptanceDateTime": "2026-06-18T20:00:24.000Z",
+          "proxy_ok": true
+        },
+        {
+          "accession": "0001921094-26-000344",
+          "form": "144/A",
+          "filingDate": "2026-03-19",
+          "reportDate": "",
+          "acceptanceDateTime": "2026-03-19T21:29:19.000Z",
+          "proxy_ok": true
+        },
+        {
+          "accession": "0001950047-25-009999",
+          "form": "144",
+          "filingDate": "2025-12-09",
+          "reportDate": "",
+          "acceptanceDateTime": "2025-12-09T21:22:43.000Z",
+          "proxy_ok": true
+        },
+        {
+          "accession": "0001045810-25-000177",
+          "form": "4",
+          "filingDate": "2025-06-30",
+          "reportDate": "2025-06-26",
+          "acceptanceDateTime": "2025-06-30T21:06:35.000Z",
+          "proxy_ok": true
+        },
+        {
+          "accession": "0001921094-25-000709",
+          "form": "144",
+          "filingDate": "2025-06-20",
+          "reportDate": "",
+          "acceptanceDateTime": "2025-06-20T20:53:56.000Z",
+          "proxy_ok": true
+        },
+        {
+          "accession": "0001214659-25-008150",
+          "form": "PX14A6G",
+          "filingDate": "2025-05-21",
+          "reportDate": "",
+          "acceptanceDateTime": "2025-05-21T13:00:17.000Z",
+          "proxy_ok": true
+        },
+        {
+          "accession": "0001045810-24-000062",
+          "form": "4",
+          "filingDate": "2024-03-12",
+          "reportDate": "2024-03-08",
+          "acceptanceDateTime": "2024-03-12T20:33:42.000Z",
+          "proxy_ok": true
+        },
+        {
+          "accession": "0001045810-23-000186",
+          "form": "4",
+          "filingDate": "2023-09-06",
+          "reportDate": "2023-09-01",
+          "acceptanceDateTime": "2023-09-06T23:55:42.000Z",
+          "proxy_ok": true
+        },
+        {
+          "accession": "0001045810-23-000175",
+          "form": "10-Q",
+          "filingDate": "2023-08-28",
+          "reportDate": "2023-07-30",
+          "acceptanceDateTime": "2023-08-25T23:36:34.000Z",
+          "proxy_ok": true
+        },
+        {
+          "accession": "0001045810-23-000065",
+          "form": "4",
+          "filingDate": "2023-03-31",
+          "reportDate": "2023-03-30",
+          "acceptanceDateTime": "2023-03-31T22:40:43.000Z",
+          "proxy_ok": true
+        },
+        {
+          "accession": "0001045810-23-000049",
+          "form": "4",
+          "filingDate": "2023-03-14",
+          "reportDate": "2023-03-10",
+          "acceptanceDateTime": "2023-03-14T20:18:28.000Z",
+          "proxy_ok": true
+        },
+        {
+          "accession": "0001045810-22-000189",
+          "form": "4",
+          "filingDate": "2022-12-16",
+          "reportDate": "2022-12-14",
+          "acceptanceDateTime": "2022-12-16T21:24:18.000Z",
+          "proxy_ok": true
+        },
+        {
+          "accession": "0001045810-22-000016",
+          "form": "4",
+          "filingDate": "2022-03-03",
+          "reportDate": "2022-03-03",
+          "acceptanceDateTime": "2022-03-03T23:37:54.000Z",
+          "proxy_ok": true
+        },
+        {
+          "accession": "0001045810-21-000136",
+          "form": "S-8",
+          "filingDate": "2021-08-25",
+          "reportDate": "",
+          "acceptanceDateTime": "2021-08-25T13:01:09.000Z",
+          "proxy_ok": true
+        },
+        {
+          "accession": "0001045810-20-000189",
+          "form": "10-Q",
+          "filingDate": "2020-11-18",
+          "reportDate": "2020-10-25",
+          "acceptanceDateTime": "2020-11-18T21:35:57.000Z",
+          "proxy_ok": true
+        }
+      ],
+      "usable": false,
+      "reject_reasons": [
+        "instrument_price_join",
+        "no_price_series_for_event_instrument"
+      ],
+      "n_rows": 1005,
+      "fields": [
+        "acceptanceDateTime",
+        "accessionNumber",
+        "act",
+        "core_type",
+        "fileNumber",
+        "filingDate",
+        "filmNumber",
+        "form",
+        "isInlineXBRL",
+        "isXBRL",
+        "isXBRLNumeric",
+        "items",
+        "primaryDocDescription",
+        "primaryDocument",
+        "reportDate",
+        "size"
+      ],
+      "n_useful_events": 63,
+      "useful_event_forms": [
+        "8-K",
+        "8-K/A"
+      ]
+    },
+    {
+      "source": "polymarket_snapshot",
+      "path": "research/polymarket/data/cache_markets_5000_5000.json",
+      "kind": "market_snapshot",
+      "checks": [
+        {
+          "name": "timestamp_fields",
+          "ok": true,
+          "detail": "时间字段: ['createdAt', 'startDate', 'endDate', 'closedTime', 'updatedAt']",
+          "stats": {
+            "ts_fields": [
+              "createdAt",
+              "startDate",
+              "endDate",
+              "closedTime",
+              "updatedAt"
+            ]
+          }
+        },
+        {
+          "name": "timezone_format",
+          "ok": true,
+          "detail": "各字段时区分布: {\"createdAt\": {\"z\": 2100, \"offset\": 0, \"naive\": 0, \"other\": 0, \"empty\": 0}, \"startDate\": {\"z\": 2092, \"offset\": 0, \"naive\": 0, \"other\": 0, \"empty\": 8}, \"endDate\": {\"z\": 2075, \"offset\": 0, \"naive\": 0, \"other\": 0, \"empty\": 25}, \"closedTime\": {\"z\": 0, \"offset\": 0, \"naive\": 0, \"other\": 2100, \"empty\": 0}, \"updatedAt\": {\"z\": 2100, \"offset\": 0, \"naive\": 0, \"other\": 0, \"empty\": 0}}",
+          "stats": {
+            "createdAt": {
+              "z": 2100,
+              "offset": 0,
+              "naive": 0,
+              "other": 0,
+              "empty": 0
+            },
+            "startDate": {
+              "z": 2092,
+              "offset": 0,
+              "naive": 0,
+              "other": 0,
+              "empty": 8
+            },
+            "endDate": {
+              "z": 2075,
+              "offset": 0,
+              "naive": 0,
+              "other": 0,
+              "empty": 25
+            },
+            "closedTime": {
+              "z": 0,
+              "offset": 0,
+              "naive": 0,
+              "other": 2100,
+              "empty": 0
+            },
+            "updatedAt": {
+              "z": 2100,
+              "offset": 0,
+              "naive": 0,
+              "other": 0,
+              "empty": 0
+            }
+          }
+        },
+        {
+          "name": "market_price_history",
+          "ok": false,
+          "detail": "只有 outcomePrices 当前值，无历史路径 ⇒ 无法评估事件冲击",
+          "stats": {
+            "fields_present": false
+          }
+        },
+        {
+          "name": "instrument_mapping",
+          "ok": false,
+          "detail": "市场问题文本可提及 BTC，但没有「市场 ↔ ['ADAUSDT', 'BCHUSDT', 'BNBUSDT']…」的可验证映射，且快照时点单一（2026-11-25/26），不能当作覆盖 2020-2026 的事件流",
+          "stats": {
+            "universe_size": 15
+          }
+        }
+      ],
+      "samples": [
+        {
+          "id": "1640919",
+          "question": "US forces enter Iran by April 30?",
+          "createdAt": "2026-03-18T16:29:07.71272Z",
+          "endDate": "2026-04-30T00:00:00Z",
+          "closedTime": "2026-04-09 00:28:21+00",
+          "closed": true
+        },
+        {
+          "id": "540229",
+          "question": "Will the New York Giants win Super Bowl 2026?",
+          "createdAt": "2025-04-30T10:43:16.558552Z",
+          "endDate": "2026-02-08T12:00:00Z",
+          "closedTime": "2025-11-24 02:43:05+00",
+          "closed": true
+        },
+        {
+          "id": "1569627",
+          "question": "US x Iran ceasefire by April 15?",
+          "createdAt": "2026-03-12T16:42:24.632357Z",
+          "endDate": "2026-04-15T00:00:00Z",
+          "closedTime": "2026-04-08 01:24:31+00",
+          "closed": true
+        },
+        {
+          "id": "566191",
+          "question": "Will Manchester United win the 2025–26 English Premier League?",
+          "createdAt": "2025-07-21T21:13:01.538956Z",
+          "endDate": "2026-05-27T00:00:00Z",
+          "closedTime": "2026-05-02 22:40:08+00",
+          "closed": true
+        },
+        {
+          "id": "507417",
+          "question": "Will Israel invade Lebanon in September?",
+          "createdAt": "2024-09-18T17:52:27.740401Z",
+          "endDate": "2024-09-30T12:00:00Z",
+          "closedTime": "2024-10-08 00:25:08+00",
+          "closed": true
+        },
+        {
+          "id": "2316218",
+          "question": "Will Arsenal FC win on 2026-05-30?",
+          "createdAt": "2026-05-20T23:24:55.285343Z",
+          "endDate": "2026-05-30T16:00:00Z",
+          "closedTime": "2026-05-30 19:12:26+00",
+          "closed": true
+        },
+        {
+          "id": "2891665",
+          "question": "England vs. Argentina: O/U 2.5",
+          "createdAt": "2026-07-12T10:30:12.638186Z",
+          "endDate": "2026-07-15T19:00:00Z",
+          "closedTime": "2026-07-15 21:16:16+00",
+          "closed": true
+        },
+        {
+          "id": "685153",
+          "question": "Colts vs. Chiefs",
+          "createdAt": "2025-11-16T06:00:31.961464Z",
+          "endDate": "2025-11-30T18:00:00Z",
+          "closedTime": "2025-11-23 23:45:27+00",
+          "closed": true
+        },
+        {
+          "id": "2755529",
+          "question": "LoL: Bilibili Gaming vs T1 (BO5) - Mid-Season Invitational Playoffs",
+          "createdAt": "2026-07-01T11:31:10.212419Z",
+          "endDate": "2026-07-04T12:15:00Z",
+          "closedTime": "2026-07-04 13:10:25+00",
+          "closed": true
+        },
+        {
+          "id": "2263685",
+          "question": "Will Trump say \"Dumbocrat\" during Bret Baier interview?",
+          "createdAt": "2026-05-14T21:22:47.061521Z",
+          "endDate": "2026-05-15T00:00:00Z",
+          "closedTime": "2026-05-19 00:36:07+00",
+          "closed": true
+        }
+      ],
+      "usable": false,
+      "reject_reasons": [
+        "market_price_history",
+        "instrument_mapping"
+      ],
+      "n_rows": 2100
+    },
+    {
+      "source": "intel_in_decision_logs",
+      "kind": "derived_log",
+      "path": "30 个 decisions.jsonl",
+      "checks": [
+        {
+          "name": "raw_news_persisted",
+          "ok": false,
+          "detail": "扫描 30 个决策日志 / 115 条记录，带 intel.news 计数的 70 条，带新闻原文的 0 条",
+          "stats": {
+            "files": 30,
+            "records_scanned": 115,
+            "news_count_only": 70,
+            "with_headline": 0
+          }
+        },
+        {
+          "name": "historical_event_stream",
+          "ok": false,
+          "detail": "决策日志只有下单当时那一瞬的 intel 计数，且时间跨度仅 2026-11 的实盘/回放，不构成覆盖回测区间的事件流",
+          "stats": {}
+        }
+      ],
+      "samples": [],
+      "usable": false,
+      "reject_reasons": [
+        "raw_news_persisted",
+        "historical_event_stream"
+      ]
+    },
+    {
+      "source": "intel_module",
+      "kind": "code_only",
+      "path": "research/intel",
+      "checks": [
+        {
+          "name": "module_exists",
+          "ok": true,
+          "detail": "15 个模块: ['__init__.py', 'ablation.py', 'contracts.py', 'digest.py', 'evaluation.py', 'features.py', 'feeds.py', 'news.py', 'news_llm.py', 'pipeline.py', 'polymarket.py', 'polymarket_fetch.py', 'sec_edgar.py', 'text_safety.py', 'wallets.py']",
+          "stats": {
+            "modules": [
+              "__init__.py",
+              "ablation.py",
+              "contracts.py",
+              "digest.py",
+              "evaluation.py",
+              "features.py",
+              "feeds.py",
+              "news.py",
+              "news_llm.py",
+              "pipeline.py",
+              "polymarket.py",
+              "polymarket_fetch.py",
+              "sec_edgar.py",
+              "text_safety.py",
+              "wallets.py"
+            ]
+          }
+        },
+        {
+          "name": "corpus_present",
+          "ok": false,
+          "detail": "目录内没有任何数据文件——只有抓取/抽取代码，RSS 实时拉取后不落盘，无法回溯历史事件",
+          "stats": {
+            "data_files": []
+          }
+        }
+      ],
+      "samples": [],
+      "usable": false,
+      "reject_reasons": [
+        "corpus_present"
+      ]
+    }
+  ],
+  "verdict": {
+    "usable": false,
+    "usable_sources": [],
+    "blocking_reasons": {
+      "sec_nvda": [
+        "instrument_price_join",
+        "no_price_series_for_event_instrument"
+      ],
+      "polymarket_snapshot": [
+        "market_price_history",
+        "instrument_mapping"
+      ],
+      "intel_in_decision_logs": [
+        "raw_news_persisted",
+        "historical_event_stream"
+      ],
+      "intel_module": [
+        "corpus_present"
+      ]
+    },
+    "next_step": "停止。SEC 事件流本身 PIT 质量可接受（UTC 时间戳 + 官方来源 + 与交叉验证报告一致），但标的 NVDA 在本仓库**没有任何本地价格序列**，实验台只有 BTC/ETH/SOL 等加密日线。把 NVDA 公告配 BTC 价格是口径错配，禁止。且加密侧完全没有事件语料。**结论：事件驱动在此仓库不可实现，不写 fam_event.py。**"
+  }
+}

@@ -10539,6 +10539,3726 @@
    "symbol": "XRPUSDT"
   },
   {
+   "avg_hold_bars": 6.12,
+   "bh_equiv_pct": 0.708789,
+   "error": "",
+   "excess_ci": [
+    -1.176802,
+    1.773547
+   ],
+   "excess_mean_pct": 0.285396,
+   "exposure_pct": 24.2,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 90,
+      "net_sum_pct": 89.47660000000002
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 90,
+   "name": "vreg_v10_lo20",
+   "net_ci": [
+    -0.468013,
+    2.482336
+   ],
+   "net_mean_pct": 0.994184,
+   "p_value": 0.3568,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": 0,
+    "low_pct": 0.2,
+    "min_hist": 120,
+    "vol_window": 10
+   },
+   "symbol": "BTCUSDT"
+  },
+  {
+   "avg_hold_bars": 5.45,
+   "bh_equiv_pct": 0.745372,
+   "error": "",
+   "excess_ci": [
+    -0.508904,
+    3.391463
+   ],
+   "excess_mean_pct": 1.397255,
+   "exposure_pct": 22.25,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 93,
+      "net_sum_pct": 199.2643000000001
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 93,
+   "name": "vreg_v10_lo20",
+   "net_ci": [
+    0.236468,
+    4.136835
+   ],
+   "net_mean_pct": 2.142627,
+   "p_value": 0.0798,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": 0,
+    "low_pct": 0.2,
+    "min_hist": 120,
+    "vol_window": 10
+   },
+   "symbol": "ETHUSDT"
+  },
+  {
+   "avg_hold_bars": 10.43,
+   "bh_equiv_pct": 3.07393,
+   "error": "",
+   "excess_ci": [
+    -4.837055,
+    0.787654
+   ],
+   "excess_mean_pct": -2.084859,
+   "exposure_pct": 43.5,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 95,
+      "net_sum_pct": 93.96169999999996
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 95,
+   "name": "vreg_v10_lo20",
+   "net_ci": [
+    -1.763125,
+    3.861584
+   ],
+   "net_mean_pct": 0.989071,
+   "p_value": 0.927,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": 0,
+    "low_pct": 0.2,
+    "min_hist": 120,
+    "vol_window": 10
+   },
+   "symbol": "SOLUSDT"
+  },
+  {
+   "avg_hold_bars": 6.56,
+   "bh_equiv_pct": 1.453318,
+   "error": "",
+   "excess_ci": [
+    -2.409041,
+    1.478054
+   ],
+   "excess_mean_pct": -0.534374,
+   "exposure_pct": 26.21,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 91,
+      "net_sum_pct": 83.62389999999999
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 91,
+   "name": "vreg_v10_lo20",
+   "net_ci": [
+    -0.955723,
+    2.931373
+   ],
+   "net_mean_pct": 0.918944,
+   "p_value": 0.718,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": 0,
+    "low_pct": 0.2,
+    "min_hist": 120,
+    "vol_window": 10
+   },
+   "symbol": "BNBUSDT"
+  },
+  {
+   "avg_hold_bars": 6.01,
+   "bh_equiv_pct": 1.139316,
+   "error": "",
+   "excess_ci": [
+    -3.204549,
+    1.679711
+   ],
+   "excess_mean_pct": -0.918691,
+   "exposure_pct": 22.95,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 87,
+      "net_sum_pct": 19.194299999999984
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 87,
+   "name": "vreg_v10_lo20",
+   "net_ci": [
+    -2.065234,
+    2.819026
+   ],
+   "net_mean_pct": 0.220624,
+   "p_value": 0.7826,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": 0,
+    "low_pct": 0.2,
+    "min_hist": 120,
+    "vol_window": 10
+   },
+   "symbol": "XRPUSDT"
+  },
+  {
+   "avg_hold_bars": 7.09,
+   "bh_equiv_pct": 2.923287,
+   "error": "",
+   "excess_ci": [
+    -4.222821,
+    1.004528
+   ],
+   "excess_mean_pct": -1.65315,
+   "exposure_pct": 19.62,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 63,
+      "net_sum_pct": 80.0186
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 63,
+   "name": "vreg_v10_lo20",
+   "net_ci": [
+    -1.299534,
+    3.927815
+   ],
+   "net_mean_pct": 1.270137,
+   "p_value": 0.8942,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": 0,
+    "low_pct": 0.2,
+    "min_hist": 120,
+    "vol_window": 10
+   },
+   "symbol": "DOGEUSDT"
+  },
+  {
+   "avg_hold_bars": 7.94,
+   "bh_equiv_pct": 0.91847,
+   "error": "",
+   "excess_ci": [
+    -2.149672,
+    1.24802
+   ],
+   "excess_mean_pct": -0.478524,
+   "exposure_pct": 32.4,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 93,
+      "net_sum_pct": 40.914999999999985
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 93,
+   "name": "vreg_v10_lo30",
+   "net_ci": [
+    -1.231202,
+    2.16649
+   ],
+   "net_mean_pct": 0.439946,
+   "p_value": 0.7156,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": 0,
+    "low_pct": 0.3,
+    "min_hist": 120,
+    "vol_window": 10
+   },
+   "symbol": "BTCUSDT"
+  },
+  {
+   "avg_hold_bars": 8.26,
+   "bh_equiv_pct": 1.129648,
+   "error": "",
+   "excess_ci": [
+    -1.485947,
+    4.252859
+   ],
+   "excess_mean_pct": 1.219107,
+   "exposure_pct": 31.54,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 87,
+      "net_sum_pct": 204.3417000000001
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 87,
+   "name": "vreg_v10_lo30",
+   "net_ci": [
+    -0.356299,
+    5.382507
+   ],
+   "net_mean_pct": 2.348755,
+   "p_value": 0.199,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": 0,
+    "low_pct": 0.3,
+    "min_hist": 120,
+    "vol_window": 10
+   },
+   "symbol": "ETHUSDT"
+  },
+  {
+   "avg_hold_bars": 13.64,
+   "bh_equiv_pct": 4.019981,
+   "error": "",
+   "excess_ci": [
+    -5.127704,
+    1.321406
+   ],
+   "excess_mean_pct": -1.91155,
+   "exposure_pct": 56.29,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 94,
+      "net_sum_pct": 198.19250000000017
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 94,
+   "name": "vreg_v10_lo30",
+   "net_ci": [
+    -1.107723,
+    5.341386
+   ],
+   "net_mean_pct": 2.108431,
+   "p_value": 0.8746,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": 0,
+    "low_pct": 0.3,
+    "min_hist": 120,
+    "vol_window": 10
+   },
+   "symbol": "SOLUSDT"
+  },
+  {
+   "avg_hold_bars": 9.3,
+   "bh_equiv_pct": 2.06102,
+   "error": "",
+   "excess_ci": [
+    -3.460435,
+    0.899009
+   ],
+   "excess_mean_pct": -1.315638,
+   "exposure_pct": 35.94,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 88,
+      "net_sum_pct": 65.5936
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 88,
+   "name": "vreg_v10_lo30",
+   "net_ci": [
+    -1.399415,
+    2.960029
+   ],
+   "net_mean_pct": 0.745382,
+   "p_value": 0.8822,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": 0,
+    "low_pct": 0.3,
+    "min_hist": 120,
+    "vol_window": 10
+   },
+   "symbol": "BNBUSDT"
+  },
+  {
+   "avg_hold_bars": 9.1,
+   "bh_equiv_pct": 1.724782,
+   "error": "",
+   "excess_ci": [
+    -4.646075,
+    0.798423
+   ],
+   "excess_mean_pct": -2.054192,
+   "exposure_pct": 32.34,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 81,
+      "net_sum_pct": -26.68219999999999
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 81,
+   "name": "vreg_v10_lo30",
+   "net_ci": [
+    -2.921292,
+    2.523206
+   ],
+   "net_mean_pct": -0.32941,
+   "p_value": 0.9198,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": 0,
+    "low_pct": 0.3,
+    "min_hist": 120,
+    "vol_window": 10
+   },
+   "symbol": "XRPUSDT"
+  },
+  {
+   "avg_hold_bars": 7.91,
+   "bh_equiv_pct": 3.260703,
+   "error": "",
+   "excess_ci": [
+    -5.714343,
+    -0.052319
+   ],
+   "excess_mean_pct": -2.879101,
+   "exposure_pct": 29.87,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 86,
+      "net_sum_pct": 32.817699999999974
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 86,
+   "name": "vreg_v10_lo30",
+   "net_ci": [
+    -2.453641,
+    3.208383
+   ],
+   "net_mean_pct": 0.381601,
+   "p_value": 0.976,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": 0,
+    "low_pct": 0.3,
+    "min_hist": 120,
+    "vol_window": 10
+   },
+   "symbol": "DOGEUSDT"
+  },
+  {
+   "avg_hold_bars": 10.82,
+   "bh_equiv_pct": 1.252482,
+   "error": "",
+   "excess_ci": [
+    -3.958934,
+    1.957516
+   ],
+   "excess_mean_pct": -1.08346,
+   "exposure_pct": 23.75,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 50,
+      "net_sum_pct": 8.45110000000001
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 50,
+   "name": "vreg_v20_lo20",
+   "net_ci": [
+    -2.706452,
+    3.209997
+   ],
+   "net_mean_pct": 0.169022,
+   "p_value": 0.7632,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": 0,
+    "low_pct": 0.2,
+    "min_hist": 120,
+    "vol_window": 20
+   },
+   "symbol": "BTCUSDT"
+  },
+  {
+   "avg_hold_bars": 11.98,
+   "bh_equiv_pct": 1.638129,
+   "error": "",
+   "excess_ci": [
+    -5.055954,
+    4.573935
+   ],
+   "excess_mean_pct": -0.460593,
+   "exposure_pct": 23.13,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 44,
+      "net_sum_pct": 51.8116
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 44,
+   "name": "vreg_v20_lo20",
+   "net_ci": [
+    -3.417825,
+    6.212064
+   ],
+   "net_mean_pct": 1.177536,
+   "p_value": 0.58,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": 0,
+    "low_pct": 0.2,
+    "min_hist": 120,
+    "vol_window": 20
+   },
+   "symbol": "ETHUSDT"
+  },
+  {
+   "avg_hold_bars": 18.4,
+   "bh_equiv_pct": 5.423291,
+   "error": "",
+   "excess_ci": [
+    -9.221674,
+    2.836141
+   ],
+   "excess_mean_pct": -3.408591,
+   "exposure_pct": 45.24,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 56,
+      "net_sum_pct": 112.82320000000001
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 56,
+   "name": "vreg_v20_lo20",
+   "net_ci": [
+    -3.798383,
+    8.259431
+   ],
+   "net_mean_pct": 2.0147,
+   "p_value": 0.866,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": 0,
+    "low_pct": 0.2,
+    "min_hist": 120,
+    "vol_window": 20
+   },
+   "symbol": "SOLUSDT"
+  },
+  {
+   "avg_hold_bars": 13.79,
+   "bh_equiv_pct": 3.054041,
+   "error": "",
+   "excess_ci": [
+    -4.989294,
+    2.350987
+   ],
+   "excess_mean_pct": -1.563164,
+   "exposure_pct": 28.45,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 47,
+      "net_sum_pct": 70.07119999999999
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 47,
+   "name": "vreg_v20_lo20",
+   "net_ci": [
+    -1.935253,
+    5.405027
+   ],
+   "net_mean_pct": 1.490877,
+   "p_value": 0.8004,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": 0,
+    "low_pct": 0.2,
+    "min_hist": 120,
+    "vol_window": 20
+   },
+   "symbol": "BNBUSDT"
+  },
+  {
+   "avg_hold_bars": 10.5,
+   "bh_equiv_pct": 1.991117,
+   "error": "",
+   "excess_ci": [
+    -4.757727,
+    2.782206
+   ],
+   "excess_mean_pct": -1.311026,
+   "exposure_pct": 23.97,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 52,
+      "net_sum_pct": 35.36470000000001
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 52,
+   "name": "vreg_v20_lo20",
+   "net_ci": [
+    -2.766611,
+    4.773323
+   ],
+   "net_mean_pct": 0.68009,
+   "p_value": 0.7622,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": 0,
+    "low_pct": 0.2,
+    "min_hist": 120,
+    "vol_window": 20
+   },
+   "symbol": "XRPUSDT"
+  },
+  {
+   "avg_hold_bars": 12.88,
+   "bh_equiv_pct": 5.307834,
+   "error": "",
+   "excess_ci": [
+    -9.630415,
+    -0.936039
+   ],
+   "excess_mean_pct": -5.510144,
+   "exposure_pct": 22.61,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 40,
+      "net_sum_pct": -8.092399999999994
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 40,
+   "name": "vreg_v20_lo20",
+   "net_ci": [
+    -4.322581,
+    4.371795
+   ],
+   "net_mean_pct": -0.20231,
+   "p_value": 0.992,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": 0,
+    "low_pct": 0.2,
+    "min_hist": 120,
+    "vol_window": 20
+   },
+   "symbol": "DOGEUSDT"
+  },
+  {
+   "avg_hold_bars": 11.53,
+   "bh_equiv_pct": 1.334107,
+   "error": "",
+   "excess_ci": [
+    -3.152902,
+    2.86112
+   ],
+   "excess_mean_pct": -0.293558,
+   "exposure_pct": 33.9,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 67,
+      "net_sum_pct": 69.7168
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 67,
+   "name": "vreg_v20_lo30",
+   "net_ci": [
+    -1.818795,
+    4.195227
+   ],
+   "net_mean_pct": 1.040549,
+   "p_value": 0.5888,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": 0,
+    "low_pct": 0.3,
+    "min_hist": 120,
+    "vol_window": 20
+   },
+   "symbol": "BTCUSDT"
+  },
+  {
+   "avg_hold_bars": 14.66,
+   "bh_equiv_pct": 2.0046,
+   "error": "",
+   "excess_ci": [
+    -3.481663,
+    7.255763
+   ],
+   "excess_mean_pct": 1.56938,
+   "exposure_pct": 29.6,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 46,
+      "net_sum_pct": 164.40310000000002
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 46,
+   "name": "vreg_v20_lo30",
+   "net_ci": [
+    -1.477062,
+    9.260363
+   ],
+   "net_mean_pct": 3.57398,
+   "p_value": 0.2804,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": 0,
+    "low_pct": 0.3,
+    "min_hist": 120,
+    "vol_window": 20
+   },
+   "symbol": "ETHUSDT"
+  },
+  {
+   "avg_hold_bars": 23.83,
+   "bh_equiv_pct": 7.02393,
+   "error": "",
+   "excess_ci": [
+    -8.557183,
+    4.097236
+   ],
+   "excess_mean_pct": -2.580395,
+   "exposure_pct": 59.63,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 57,
+      "net_sum_pct": 253.28150000000008
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 57,
+   "name": "vreg_v20_lo30",
+   "net_ci": [
+    -1.533253,
+    11.121165
+   ],
+   "net_mean_pct": 4.443535,
+   "p_value": 0.7908,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": 0,
+    "low_pct": 0.3,
+    "min_hist": 120,
+    "vol_window": 20
+   },
+   "symbol": "SOLUSDT"
+  },
+  {
+   "avg_hold_bars": 18.91,
+   "bh_equiv_pct": 4.18791,
+   "error": "",
+   "excess_ci": [
+    -6.664106,
+    2.837664
+   ],
+   "excess_mean_pct": -2.071094,
+   "exposure_pct": 36.52,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 44,
+      "net_sum_pct": 93.13989999999997
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 44,
+   "name": "vreg_v20_lo30",
+   "net_ci": [
+    -2.476197,
+    7.025574
+   ],
+   "net_mean_pct": 2.116816,
+   "p_value": 0.8034,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": 0,
+    "low_pct": 0.3,
+    "min_hist": 120,
+    "vol_window": 20
+   },
+   "symbol": "BNBUSDT"
+  },
+  {
+   "avg_hold_bars": 18.43,
+   "bh_equiv_pct": 3.493999,
+   "error": "",
+   "excess_ci": [
+    -8.609772,
+    3.301372
+   ],
+   "excess_mean_pct": -2.917749,
+   "exposure_pct": 33.97,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 42,
+      "net_sum_pct": 24.202499999999997
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 42,
+   "name": "vreg_v20_lo30",
+   "net_ci": [
+    -5.115773,
+    6.795371
+   ],
+   "net_mean_pct": 0.57625,
+   "p_value": 0.8334,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": 0,
+    "low_pct": 0.3,
+    "min_hist": 120,
+    "vol_window": 20
+   },
+   "symbol": "XRPUSDT"
+  },
+  {
+   "avg_hold_bars": 15.14,
+   "bh_equiv_pct": 6.241104,
+   "error": "",
+   "excess_ci": [
+    -10.769518,
+    -1.228507
+   ],
+   "excess_mean_pct": -6.16349,
+   "exposure_pct": 33.9,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 51,
+      "net_sum_pct": 3.958299999999973
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 51,
+   "name": "vreg_v20_lo30",
+   "net_ci": [
+    -4.528414,
+    5.012596
+   ],
+   "net_mean_pct": 0.077614,
+   "p_value": 0.9936,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": 0,
+    "low_pct": 0.3,
+    "min_hist": 120,
+    "vol_window": 20
+   },
+   "symbol": "DOGEUSDT"
+  },
+  {
+   "avg_hold_bars": 10.16,
+   "bh_equiv_pct": 1.176197,
+   "error": "",
+   "excess_ci": [
+    -3.997812,
+    0.903763
+   ],
+   "excess_mean_pct": -1.547497,
+   "exposure_pct": 29.89,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 67,
+      "net_sum_pct": -24.877099999999963
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 67,
+   "name": "vreg_short_v20_lo20",
+   "net_ci": [
+    -2.821615,
+    2.079961
+   ],
+   "net_mean_pct": -0.3713,
+   "p_value": 0.8896,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": -1,
+    "low_pct": 0.2,
+    "min_hist": 120,
+    "vol_window": 20
+   },
+   "symbol": "BTCUSDT"
+  },
+  {
+   "avg_hold_bars": 11.76,
+   "bh_equiv_pct": 1.608877,
+   "error": "",
+   "excess_ci": [
+    -5.223846,
+    2.808753
+   ],
+   "excess_mean_pct": -1.270071,
+   "exposure_pct": 29.95,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 58,
+      "net_sum_pct": 19.650699999999986
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 58,
+   "name": "vreg_short_v20_lo20",
+   "net_ci": [
+    -3.61497,
+    4.41763
+   ],
+   "net_mean_pct": 0.338805,
+   "p_value": 0.7318,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": -1,
+    "low_pct": 0.2,
+    "min_hist": 120,
+    "vol_window": 20
+   },
+   "symbol": "ETHUSDT"
+  },
+  {
+   "avg_hold_bars": 17.44,
+   "bh_equiv_pct": 5.138739,
+   "error": "",
+   "excess_ci": [
+    -8.15709,
+    2.05998
+   ],
+   "excess_mean_pct": -3.189639,
+   "exposure_pct": 51.28,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 67,
+      "net_sum_pct": 130.58969999999997
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 67,
+   "name": "vreg_short_v20_lo20",
+   "net_ci": [
+    -3.018351,
+    7.198719
+   ],
+   "net_mean_pct": 1.9491,
+   "p_value": 0.8826,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": -1,
+    "low_pct": 0.2,
+    "min_hist": 120,
+    "vol_window": 20
+   },
+   "symbol": "SOLUSDT"
+  },
+  {
+   "avg_hold_bars": 12.7,
+   "bh_equiv_pct": 2.812936,
+   "error": "",
+   "excess_ci": [
+    -8.094336,
+    0.947353
+   ],
+   "excess_mean_pct": -3.266201,
+   "exposure_pct": 32.89,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 59,
+      "net_sum_pct": -26.742599999999996
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 59,
+   "name": "vreg_short_v20_lo20",
+   "net_ci": [
+    -5.281399,
+    3.760289
+   ],
+   "net_mean_pct": -0.453264,
+   "p_value": 0.9304,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": -1,
+    "low_pct": 0.2,
+    "min_hist": 120,
+    "vol_window": 20
+   },
+   "symbol": "BNBUSDT"
+  },
+  {
+   "avg_hold_bars": 10.66,
+   "bh_equiv_pct": 2.020973,
+   "error": "",
+   "excess_ci": [
+    -8.457101,
+    1.578254
+   ],
+   "excess_mean_pct": -3.292761,
+   "exposure_pct": 28.54,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 61,
+      "net_sum_pct": -77.57909999999998
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 61,
+   "name": "vreg_short_v20_lo20",
+   "net_ci": [
+    -6.436128,
+    3.599227
+   ],
+   "net_mean_pct": -1.271789,
+   "p_value": 0.9056,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": -1,
+    "low_pct": 0.2,
+    "min_hist": 120,
+    "vol_window": 20
+   },
+   "symbol": "XRPUSDT"
+  },
+  {
+   "avg_hold_bars": 12.07,
+   "bh_equiv_pct": 4.974184,
+   "error": "",
+   "excess_ci": [
+    -12.343028,
+    -2.326892
+   ],
+   "excess_mean_pct": -7.314547,
+   "exposure_pct": 28.61,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 54,
+      "net_sum_pct": -126.3796
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 54,
+   "name": "vreg_short_v20_lo20",
+   "net_ci": [
+    -7.368844,
+    2.647291
+   ],
+   "net_mean_pct": -2.340363,
+   "p_value": 0.9982,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": -1,
+    "low_pct": 0.2,
+    "min_hist": 120,
+    "vol_window": 20
+   },
+   "symbol": "DOGEUSDT"
+  },
+  {
+   "avg_hold_bars": 10.86,
+   "bh_equiv_pct": 1.256742,
+   "error": "",
+   "excess_ci": [
+    -3.32421,
+    1.857929
+   ],
+   "excess_mean_pct": -0.823544,
+   "exposure_pct": 40.04,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 84,
+      "net_sum_pct": 36.388600000000004
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 84,
+   "name": "vreg_short_v20_lo30",
+   "net_ci": [
+    -2.067468,
+    3.114671
+   ],
+   "net_mean_pct": 0.433198,
+   "p_value": 0.7392,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": -1,
+    "low_pct": 0.3,
+    "min_hist": 120,
+    "vol_window": 20
+   },
+   "symbol": "BTCUSDT"
+  },
+  {
+   "avg_hold_bars": 13.82,
+   "bh_equiv_pct": 1.890813,
+   "error": "",
+   "excess_ci": [
+    -4.06195,
+    4.901856
+   ],
+   "excess_mean_pct": 0.313224,
+   "exposure_pct": 36.41,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 60,
+      "net_sum_pct": 132.24219999999997
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 60,
+   "name": "vreg_short_v20_lo30",
+   "net_ci": [
+    -2.171137,
+    6.792669
+   ],
+   "net_mean_pct": 2.204037,
+   "p_value": 0.4508,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": -1,
+    "low_pct": 0.3,
+    "min_hist": 120,
+    "vol_window": 20
+   },
+   "symbol": "ETHUSDT"
+  },
+  {
+   "avg_hold_bars": 22.0,
+   "bh_equiv_pct": 6.484636,
+   "error": "",
+   "excess_ci": [
+    -7.745379,
+    2.98231
+   ],
+   "excess_mean_pct": -2.498636,
+   "exposure_pct": 65.68,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 68,
+      "net_sum_pct": 271.0480000000001
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 68,
+   "name": "vreg_short_v20_lo30",
+   "net_ci": [
+    -1.260743,
+    9.466946
+   ],
+   "net_mean_pct": 3.986,
+   "p_value": 0.821,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": -1,
+    "low_pct": 0.3,
+    "min_hist": 120,
+    "vol_window": 20
+   },
+   "symbol": "SOLUSDT"
+  },
+  {
+   "avg_hold_bars": 16.66,
+   "bh_equiv_pct": 3.690917,
+   "error": "",
+   "excess_ci": [
+    -9.312706,
+    1.235708
+   ],
+   "excess_mean_pct": -3.756523,
+   "exposure_pct": 40.96,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 56,
+      "net_sum_pct": -3.6738999999999837
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 56,
+   "name": "vreg_short_v20_lo30",
+   "net_ci": [
+    -5.621788,
+    4.926625
+   ],
+   "net_mean_pct": -0.065605,
+   "p_value": 0.931,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": -1,
+    "low_pct": 0.3,
+    "min_hist": 120,
+    "vol_window": 20
+   },
+   "symbol": "BNBUSDT"
+  },
+  {
+   "avg_hold_bars": 17.22,
+   "bh_equiv_pct": 3.264495,
+   "error": "",
+   "excess_ci": [
+    -11.894842,
+    1.680159
+   ],
+   "excess_mean_pct": -5.00452,
+   "exposure_pct": 38.54,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 51,
+      "net_sum_pct": -88.74130000000001
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 51,
+   "name": "vreg_short_v20_lo30",
+   "net_ci": [
+    -8.630347,
+    4.944653
+   ],
+   "net_mean_pct": -1.740025,
+   "p_value": 0.9304,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": -1,
+    "low_pct": 0.3,
+    "min_hist": 120,
+    "vol_window": 20
+   },
+   "symbol": "XRPUSDT"
+  },
+  {
+   "avg_hold_bars": 13.98,
+   "bh_equiv_pct": 5.762906,
+   "error": "",
+   "excess_ci": [
+    -12.311277,
+    -2.561308
+   ],
+   "excess_mean_pct": -7.521812,
+   "exposure_pct": 39.9,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 65,
+      "net_sum_pct": -114.32889999999998
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 65,
+   "name": "vreg_short_v20_lo30",
+   "net_ci": [
+    -6.548371,
+    3.201597
+   ],
+   "net_mean_pct": -1.758906,
+   "p_value": 0.9992,
+   "params": {
+    "high_pct": 0.8,
+    "high_pos": -1,
+    "low_pct": 0.3,
+    "min_hist": 120,
+    "vol_window": 20
+   },
+   "symbol": "DOGEUSDT"
+  },
+  {
+   "avg_hold_bars": 5.56,
+   "bh_equiv_pct": 0.643961,
+   "error": "",
+   "excess_ci": [
+    -2.986588,
+    2.443459
+   ],
+   "excess_mean_pct": -0.519431,
+   "exposure_pct": 13.19,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 54,
+      "net_sum_pct": 6.724599999999985
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 54,
+   "name": "vbrk_v10_k0.5",
+   "net_ci": [
+    -2.342628,
+    3.087419
+   ],
+   "net_mean_pct": 0.12453,
+   "p_value": 0.6646,
+   "params": {
+    "k": 0.5,
+    "vol_window": 10
+   },
+   "symbol": "BTCUSDT"
+  },
+  {
+   "avg_hold_bars": 6.22,
+   "bh_equiv_pct": 0.851406,
+   "error": "",
+   "excess_ci": [
+    -2.151907,
+    6.059483
+   ],
+   "excess_mean_pct": 1.516473,
+   "exposure_pct": 12.57,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 46,
+      "net_sum_pct": 108.9224
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 46,
+   "name": "vbrk_v10_k0.5",
+   "net_ci": [
+    -1.300501,
+    6.910888
+   ],
+   "net_mean_pct": 2.367878,
+   "p_value": 0.2394,
+   "params": {
+    "k": 0.5,
+    "vol_window": 10
+   },
+   "symbol": "ETHUSDT"
+  },
+  {
+   "avg_hold_bars": 9.66,
+   "bh_equiv_pct": 2.847228,
+   "error": "",
+   "excess_ci": [
+    -5.72662,
+    20.117978
+   ],
+   "excess_mean_pct": 5.140278,
+   "exposure_pct": 22.05,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 52,
+      "net_sum_pct": 415.3502999999999
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 52,
+   "name": "vbrk_v10_k0.5",
+   "net_ci": [
+    -2.879393,
+    22.965206
+   ],
+   "net_mean_pct": 7.987506,
+   "p_value": 0.2386,
+   "params": {
+    "k": 0.5,
+    "vol_window": 10
+   },
+   "symbol": "SOLUSDT"
+  },
+  {
+   "avg_hold_bars": 6.34,
+   "bh_equiv_pct": 1.403842,
+   "error": "",
+   "excess_ci": [
+    -2.680453,
+    3.171565
+   ],
+   "excess_mean_pct": -0.067097,
+   "exposure_pct": 17.81,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 64,
+      "net_sum_pct": 85.55169999999994
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 64,
+   "name": "vbrk_v10_k0.5",
+   "net_ci": [
+    -1.276611,
+    4.575408
+   ],
+   "net_mean_pct": 1.336745,
+   "p_value": 0.5536,
+   "params": {
+    "k": 0.5,
+    "vol_window": 10
+   },
+   "symbol": "BNBUSDT"
+  },
+  {
+   "avg_hold_bars": 5.35,
+   "bh_equiv_pct": 1.013881,
+   "error": "",
+   "excess_ci": [
+    -6.189033,
+    -1.893875
+   ],
+   "excess_mean_pct": -4.129791,
+   "exposure_pct": 14.32,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 61,
+      "net_sum_pct": -190.07049999999998
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 61,
+   "name": "vbrk_v10_k0.5",
+   "net_ci": [
+    -5.175152,
+    -0.879994
+   ],
+   "net_mean_pct": -3.11591,
+   "p_value": 0.9998,
+   "params": {
+    "k": 0.5,
+    "vol_window": 10
+   },
+   "symbol": "XRPUSDT"
+  },
+  {
+   "avg_hold_bars": 7.25,
+   "bh_equiv_pct": 2.988371,
+   "error": "",
+   "excess_ci": [
+    -8.350247,
+    -0.818057
+   ],
+   "excess_mean_pct": -4.28634,
+   "exposure_pct": 22.28,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 70,
+      "net_sum_pct": -90.85779999999997
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 70,
+   "name": "vbrk_v10_k0.5",
+   "net_ci": [
+    -5.361876,
+    2.170315
+   ],
+   "net_mean_pct": -1.297969,
+   "p_value": 0.9942,
+   "params": {
+    "k": 0.5,
+    "vol_window": 10
+   },
+   "symbol": "DOGEUSDT"
+  },
+  {
+   "avg_hold_bars": 5.58,
+   "bh_equiv_pct": 0.645689,
+   "error": "",
+   "excess_ci": [
+    -3.300587,
+    3.248534
+   ],
+   "excess_mean_pct": -0.488229,
+   "exposure_pct": 9.8,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 40,
+      "net_sum_pct": 6.298400000000001
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 40,
+   "name": "vbrk_v10_k1",
+   "net_ci": [
+    -2.654897,
+    3.894223
+   ],
+   "net_mean_pct": 0.15746,
+   "p_value": 0.6362,
+   "params": {
+    "k": 1.0,
+    "vol_window": 10
+   },
+   "symbol": "BTCUSDT"
+  },
+  {
+   "avg_hold_bars": 6.23,
+   "bh_equiv_pct": 0.852496,
+   "error": "",
+   "excess_ci": [
+    -3.159227,
+    6.131479
+   ],
+   "excess_mean_pct": 0.901562,
+   "exposure_pct": 9.03,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 33,
+      "net_sum_pct": 57.8839
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 33,
+   "name": "vbrk_v10_k1",
+   "net_ci": [
+    -2.306732,
+    6.983975
+   ],
+   "net_mean_pct": 1.754058,
+   "p_value": 0.3738,
+   "params": {
+    "k": 1.0,
+    "vol_window": 10
+   },
+   "symbol": "ETHUSDT"
+  },
+  {
+   "avg_hold_bars": 10.35,
+   "bh_equiv_pct": 3.050022,
+   "error": "",
+   "excess_ci": [
+    -7.053538,
+    28.093158
+   ],
+   "excess_mean_pct": 7.476115,
+   "exposure_pct": 16.35,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 36,
+      "net_sum_pct": 378.9408999999999
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 36,
+   "name": "vbrk_v10_k1",
+   "net_ci": [
+    -4.003516,
+    31.14318
+   ],
+   "net_mean_pct": 10.526136,
+   "p_value": 0.22,
+   "params": {
+    "k": 1.0,
+    "vol_window": 10
+   },
+   "symbol": "SOLUSDT"
+  },
+  {
+   "avg_hold_bars": 5.86,
+   "bh_equiv_pct": 1.298362,
+   "error": "",
+   "excess_ci": [
+    -3.749199,
+    3.052777
+   ],
+   "excess_mean_pct": -0.774476,
+   "exposure_pct": 11.06,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 43,
+      "net_sum_pct": 22.527099999999997
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 43,
+   "name": "vbrk_v10_k1",
+   "net_ci": [
+    -2.450837,
+    4.351139
+   ],
+   "net_mean_pct": 0.523886,
+   "p_value": 0.6906,
+   "params": {
+    "k": 1.0,
+    "vol_window": 10
+   },
+   "symbol": "BNBUSDT"
+  },
+  {
+   "avg_hold_bars": 5.24,
+   "bh_equiv_pct": 0.993966,
+   "error": "",
+   "excess_ci": [
+    -8.021873,
+    -3.150719
+   ],
+   "excess_mean_pct": -5.585231,
+   "exposure_pct": 9.2,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 40,
+      "net_sum_pct": -183.65060000000005
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 40,
+   "name": "vbrk_v10_k1",
+   "net_ci": [
+    -7.027908,
+    -2.156753
+   ],
+   "net_mean_pct": -4.591265,
+   "p_value": 1.0,
+   "params": {
+    "k": 1.0,
+    "vol_window": 10
+   },
+   "symbol": "XRPUSDT"
+  },
+  {
+   "avg_hold_bars": 7.31,
+   "bh_equiv_pct": 3.013643,
+   "error": "",
+   "excess_ci": [
+    -10.958029,
+    -2.047845
+   ],
+   "excess_mean_pct": -6.068717,
+   "exposure_pct": 17.65,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 55,
+      "net_sum_pct": -168.02910000000006
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 55,
+   "name": "vbrk_v10_k1",
+   "net_ci": [
+    -7.944386,
+    0.965797
+   ],
+   "net_mean_pct": -3.055075,
+   "p_value": 0.9996,
+   "params": {
+    "k": 1.0,
+    "vol_window": 10
+   },
+   "symbol": "DOGEUSDT"
+  },
+  {
+   "avg_hold_bars": 11.16,
+   "bh_equiv_pct": 1.291379,
+   "error": "",
+   "excess_ci": [
+    -3.84113,
+    6.529188
+   ],
+   "excess_mean_pct": 0.885281,
+   "exposure_pct": 12.25,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 25,
+      "net_sum_pct": 54.41650000000001
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 25,
+   "name": "vbrk_v20_k0.5",
+   "net_ci": [
+    -2.549751,
+    7.820567
+   ],
+   "net_mean_pct": 2.17666,
+   "p_value": 0.3948,
+   "params": {
+    "k": 0.5,
+    "vol_window": 20
+   },
+   "symbol": "BTCUSDT"
+  },
+  {
+   "avg_hold_bars": 11.9,
+   "bh_equiv_pct": 1.62803,
+   "error": "",
+   "excess_ci": [
+    -5.424535,
+    5.871368
+   ],
+   "excess_mean_pct": -0.014484,
+   "exposure_pct": 12.54,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 24,
+      "net_sum_pct": 38.725100000000005
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 24,
+   "name": "vbrk_v20_k0.5",
+   "net_ci": [
+    -3.796505,
+    7.499398
+   ],
+   "net_mean_pct": 1.613546,
+   "p_value": 0.5136,
+   "params": {
+    "k": 0.5,
+    "vol_window": 20
+   },
+   "symbol": "ETHUSDT"
+  },
+  {
+   "avg_hold_bars": 19.21,
+   "bh_equiv_pct": 5.66076,
+   "error": "",
+   "excess_ci": [
+    -5.79503,
+    30.581448
+   ],
+   "excess_mean_pct": 8.841748,
+   "exposure_pct": 21.92,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 26,
+      "net_sum_pct": 377.06520000000006
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 26,
+   "name": "vbrk_v20_k0.5",
+   "net_ci": [
+    -0.13427,
+    36.242209
+   ],
+   "net_mean_pct": 14.502508,
+   "p_value": 0.183,
+   "params": {
+    "k": 0.5,
+    "vol_window": 20
+   },
+   "symbol": "SOLUSDT"
+  },
+  {
+   "avg_hold_bars": 10.53,
+   "bh_equiv_pct": 2.332382,
+   "error": "",
+   "excess_ci": [
+    -5.166437,
+    8.347109
+   ],
+   "excess_mean_pct": 0.657295,
+   "exposure_pct": 14.33,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 31,
+      "net_sum_pct": 92.67999999999998
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 31,
+   "name": "vbrk_v20_k0.5",
+   "net_ci": [
+    -2.834055,
+    10.679491
+   ],
+   "net_mean_pct": 2.989677,
+   "p_value": 0.4582,
+   "params": {
+    "k": 0.5,
+    "vol_window": 20
+   },
+   "symbol": "BNBUSDT"
+  },
+  {
+   "avg_hold_bars": 9.81,
+   "bh_equiv_pct": 1.859371,
+   "error": "",
+   "excess_ci": [
+    -11.295318,
+    1.907726
+   ],
+   "excess_mean_pct": -4.426146,
+   "exposure_pct": 13.77,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 32,
+      "net_sum_pct": -82.13680000000004
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 32,
+   "name": "vbrk_v20_k0.5",
+   "net_ci": [
+    -9.435947,
+    3.767098
+   ],
+   "net_mean_pct": -2.566775,
+   "p_value": 0.9166,
+   "params": {
+    "k": 0.5,
+    "vol_window": 20
+   },
+   "symbol": "XRPUSDT"
+  },
+  {
+   "avg_hold_bars": 13.45,
+   "bh_equiv_pct": 5.544652,
+   "error": "",
+   "excess_ci": [
+    -20.724945,
+    72.751694
+   ],
+   "excess_mean_pct": 14.249,
+   "exposure_pct": 13.58,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 23,
+      "net_sum_pct": 455.25399999999996
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 23,
+   "name": "vbrk_v20_k0.5",
+   "net_ci": [
+    -15.180293,
+    78.296346
+   ],
+   "net_mean_pct": 19.793652,
+   "p_value": 0.37,
+   "params": {
+    "k": 0.5,
+    "vol_window": 20
+   },
+   "symbol": "DOGEUSDT"
+  },
+  {
+   "avg_hold_bars": 11.52,
+   "bh_equiv_pct": 1.33361,
+   "error": "",
+   "excess_ci": [
+    -4.422012,
+    7.654826
+   ],
+   "excess_mean_pct": 1.097743,
+   "exposure_pct": 10.62,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 21,
+      "net_sum_pct": 51.05839999999999
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 21,
+   "name": "vbrk_v20_k1",
+   "net_ci": [
+    -3.088402,
+    8.988436
+   ],
+   "net_mean_pct": 2.431352,
+   "p_value": 0.378,
+   "params": {
+    "k": 1.0,
+    "vol_window": 20
+   },
+   "symbol": "BTCUSDT"
+  },
+  {
+   "avg_hold_bars": 13.86,
+   "bh_equiv_pct": 1.896176,
+   "error": "",
+   "excess_ci": [
+    -4.411661,
+    8.76331
+   ],
+   "excess_mean_pct": 2.041686,
+   "exposure_pct": 9.74,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 16,
+      "net_sum_pct": 63.005799999999994
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 16,
+   "name": "vbrk_v20_k1",
+   "net_ci": [
+    -2.515485,
+    10.659486
+   ],
+   "net_mean_pct": 3.937862,
+   "p_value": 0.2692,
+   "params": {
+    "k": 1.0,
+    "vol_window": 20
+   },
+   "symbol": "ETHUSDT"
+  },
+  {
+   "avg_hold_bars": 17.4,
+   "bh_equiv_pct": 5.126632,
+   "error": "",
+   "excess_ci": [
+    -10.574857,
+    9.643619
+   ],
+   "excess_mean_pct": -2.000521,
+   "exposure_pct": 13.75,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 18,
+      "net_sum_pct": 56.27000000000001
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 18,
+   "name": "vbrk_v20_k1",
+   "net_ci": [
+    -5.448225,
+    14.770251
+   ],
+   "net_mean_pct": 3.126111,
+   "p_value": 0.6796,
+   "params": {
+    "k": 1.0,
+    "vol_window": 20
+   },
+   "symbol": "SOLUSDT"
+  },
+  {
+   "avg_hold_bars": 10.41,
+   "bh_equiv_pct": 2.305045,
+   "error": "",
+   "excess_ci": [
+    -6.184069,
+    9.224802
+   ],
+   "excess_mean_pct": 0.402503,
+   "exposure_pct": 12.33,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 27,
+      "net_sum_pct": 73.10379999999999
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 27,
+   "name": "vbrk_v20_k1",
+   "net_ci": [
+    -3.879024,
+    11.529847
+   ],
+   "net_mean_pct": 2.707548,
+   "p_value": 0.4944,
+   "params": {
+    "k": 1.0,
+    "vol_window": 20
+   },
+   "symbol": "BNBUSDT"
+  },
+  {
+   "avg_hold_bars": 10.16,
+   "bh_equiv_pct": 1.926959,
+   "error": "",
+   "excess_ci": [
+    -13.867615,
+    3.080417
+   ],
+   "excess_mean_pct": -5.254542,
+   "exposure_pct": 10.71,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 24,
+      "net_sum_pct": -79.86200000000001
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 24,
+   "name": "vbrk_v20_k1",
+   "net_ci": [
+    -11.940657,
+    5.007375
+   ],
+   "net_mean_pct": -3.327583,
+   "p_value": 0.8968,
+   "params": {
+    "k": 1.0,
+    "vol_window": 20
+   },
+   "symbol": "XRPUSDT"
+  },
+  {
+   "avg_hold_bars": 13.91,
+   "bh_equiv_pct": 5.733503,
+   "error": "",
+   "excess_ci": [
+    -27.425749,
+    -0.557353
+   ],
+   "excess_mean_pct": -12.988714,
+   "exposure_pct": 10.99,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 18,
+      "net_sum_pct": -130.5938
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 18,
+   "name": "vbrk_v20_k1",
+   "net_ci": [
+    -21.692246,
+    5.17615
+   ],
+   "net_mean_pct": -7.255211,
+   "p_value": 0.9784,
+   "params": {
+    "k": 1.0,
+    "vol_window": 20
+   },
+   "symbol": "DOGEUSDT"
+  },
+  {
+   "avg_hold_bars": 6.51,
+   "bh_equiv_pct": 0.753736,
+   "error": "",
+   "excess_ci": [
+    -6.809572,
+    0.600938
+   ],
+   "excess_mean_pct": -2.820156,
+   "exposure_pct": 12.87,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 45,
+      "net_sum_pct": -92.98889999999999
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 45,
+   "name": "rfade_w20_z1.5",
+   "net_ci": [
+    -6.055836,
+    1.354674
+   ],
+   "net_mean_pct": -2.06642,
+   "p_value": 0.9396,
+   "params": {
+    "exit_z": 0.5,
+    "width_pct": 1.0,
+    "window": 20,
+    "z_entry": 1.5
+   },
+   "symbol": "BTCUSDT"
+  },
+  {
+   "avg_hold_bars": 6.81,
+   "bh_equiv_pct": 0.931059,
+   "error": "",
+   "excess_ci": [
+    -4.434927,
+    1.33596
+   ],
+   "excess_mean_pct": -1.456246,
+   "exposure_pct": 16.44,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 55,
+      "net_sum_pct": -28.885299999999983
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 55,
+   "name": "rfade_w20_z1.5",
+   "net_ci": [
+    -3.503868,
+    2.267019
+   ],
+   "net_mean_pct": -0.525187,
+   "p_value": 0.8364,
+   "params": {
+    "exit_z": 0.5,
+    "width_pct": 1.0,
+    "window": 20,
+    "z_entry": 1.5
+   },
+   "symbol": "ETHUSDT"
+  },
+  {
+   "avg_hold_bars": 11.1,
+   "bh_equiv_pct": 3.271853,
+   "error": "",
+   "excess_ci": [
+    -14.700389,
+    -1.814118
+   ],
+   "excess_mean_pct": -7.813664,
+   "exposure_pct": 23.88,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 49,
+      "net_sum_pct": -222.54869999999997
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 49,
+   "name": "rfade_w20_z1.5",
+   "net_ci": [
+    -11.428535,
+    1.457735
+   ],
+   "net_mean_pct": -4.54181,
+   "p_value": 0.997,
+   "params": {
+    "exit_z": 0.5,
+    "width_pct": 1.0,
+    "window": 20,
+    "z_entry": 1.5
+   },
+   "symbol": "SOLUSDT"
+  },
+  {
+   "avg_hold_bars": 6.99,
+   "bh_equiv_pct": 1.548422,
+   "error": "",
+   "excess_ci": [
+    -9.675772,
+    -0.218315
+   ],
+   "excess_mean_pct": -4.356581,
+   "exposure_pct": 16.26,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 53,
+      "net_sum_pct": -148.83239999999998
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 53,
+   "name": "rfade_w20_z1.5",
+   "net_ci": [
+    -8.127349,
+    1.330108
+   ],
+   "net_mean_pct": -2.808158,
+   "p_value": 0.981,
+   "params": {
+    "exit_z": 0.5,
+    "width_pct": 1.0,
+    "window": 20,
+    "z_entry": 1.5
+   },
+   "symbol": "BNBUSDT"
+  },
+  {
+   "avg_hold_bars": 7.05,
+   "bh_equiv_pct": 1.336227,
+   "error": "",
+   "excess_ci": [
+    -8.811482,
+    1.206091
+   ],
+   "excess_mean_pct": -3.182346,
+   "exposure_pct": 16.4,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 53,
+      "net_sum_pct": -97.84430000000002
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 53,
+   "name": "rfade_w20_z1.5",
+   "net_ci": [
+    -7.475255,
+    2.542318
+   ],
+   "net_mean_pct": -1.846119,
+   "p_value": 0.9016,
+   "params": {
+    "exit_z": 0.5,
+    "width_pct": 1.0,
+    "window": 20,
+    "z_entry": 1.5
+   },
+   "symbol": "XRPUSDT"
+  },
+  {
+   "avg_hold_bars": 7.91,
+   "bh_equiv_pct": 3.260041,
+   "error": "",
+   "excess_ci": [
+    -11.32801,
+    -0.603983
+   ],
+   "excess_mean_pct": -5.536694,
+   "exposure_pct": 19.1,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 55,
+      "net_sum_pct": -125.2159
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 55,
+   "name": "rfade_w20_z1.5",
+   "net_ci": [
+    -8.067969,
+    2.656059
+   ],
+   "net_mean_pct": -2.276653,
+   "p_value": 0.9876,
+   "params": {
+    "exit_z": 0.5,
+    "width_pct": 1.0,
+    "window": 20,
+    "z_entry": 1.5
+   },
+   "symbol": "DOGEUSDT"
+  },
+  {
+   "avg_hold_bars": 8.81,
+   "bh_equiv_pct": 1.019965,
+   "error": "",
+   "excess_ci": [
+    -15.428858,
+    0.291526
+   ],
+   "excess_mean_pct": -6.799281,
+   "exposure_pct": 6.96,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 18,
+      "net_sum_pct": -104.0277
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 18,
+   "name": "rfade_w20_z2",
+   "net_ci": [
+    -14.408894,
+    1.311491
+   ],
+   "net_mean_pct": -5.779317,
+   "p_value": 0.9686,
+   "params": {
+    "exit_z": 0.5,
+    "width_pct": 1.0,
+    "window": 20,
+    "z_entry": 2.0
+   },
+   "symbol": "BTCUSDT"
+  },
+  {
+   "avg_hold_bars": 7.53,
+   "bh_equiv_pct": 1.030447,
+   "error": "",
+   "excess_ci": [
+    -6.097078,
+    2.585576
+   ],
+   "excess_mean_pct": -1.304256,
+   "exposure_pct": 7.94,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 24,
+      "net_sum_pct": -6.571400000000011
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 24,
+   "name": "rfade_w20_z2",
+   "net_ci": [
+    -5.066631,
+    3.616023
+   ],
+   "net_mean_pct": -0.273808,
+   "p_value": 0.6932,
+   "params": {
+    "exit_z": 0.5,
+    "width_pct": 1.0,
+    "window": 20,
+    "z_entry": 2.0
+   },
+   "symbol": "ETHUSDT"
+  },
+  {
+   "avg_hold_bars": 12.2,
+   "bh_equiv_pct": 3.595537,
+   "error": "",
+   "excess_ci": [
+    -23.960878,
+    4.288601
+   ],
+   "excess_mean_pct": -8.565644,
+   "exposure_pct": 8.57,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 16,
+      "net_sum_pct": -79.52170000000001
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 16,
+   "name": "rfade_w20_z2",
+   "net_ci": [
+    -20.365341,
+    7.884138
+   ],
+   "net_mean_pct": -4.970106,
+   "p_value": 0.8946,
+   "params": {
+    "exit_z": 0.5,
+    "width_pct": 1.0,
+    "window": 20,
+    "z_entry": 2.0
+   },
+   "symbol": "SOLUSDT"
+  },
+  {
+   "avg_hold_bars": 7.29,
+   "bh_equiv_pct": 1.615535,
+   "error": "",
+   "excess_ci": [
+    -13.387049,
+    3.6125
+   ],
+   "excess_mean_pct": -2.947612,
+   "exposure_pct": 7.04,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 22,
+      "net_sum_pct": -29.305699999999987
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 22,
+   "name": "rfade_w20_z2",
+   "net_ci": [
+    -11.771515,
+    5.228034
+   ],
+   "net_mean_pct": -1.332077,
+   "p_value": 0.6674,
+   "params": {
+    "exit_z": 0.5,
+    "width_pct": 1.0,
+    "window": 20,
+    "z_entry": 2.0
+   },
+   "symbol": "BNBUSDT"
+  },
+  {
+   "avg_hold_bars": 8.28,
+   "bh_equiv_pct": 1.570923,
+   "error": "",
+   "excess_ci": [
+    -15.766337,
+    0.852236
+   ],
+   "excess_mean_pct": -6.586812,
+   "exposure_pct": 10.55,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 29,
+      "net_sum_pct": -145.4608
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 29,
+   "name": "rfade_w20_z2",
+   "net_ci": [
+    -14.195414,
+    2.423158
+   ],
+   "net_mean_pct": -5.01589,
+   "p_value": 0.9508,
+   "params": {
+    "exit_z": 0.5,
+    "width_pct": 1.0,
+    "window": 20,
+    "z_entry": 2.0
+   },
+   "symbol": "XRPUSDT"
+  },
+  {
+   "avg_hold_bars": 8.18,
+   "bh_equiv_pct": 3.373501,
+   "error": "",
+   "excess_ci": [
+    -21.075306,
+    2.240665
+   ],
+   "excess_mean_pct": -8.39638,
+   "exposure_pct": 8.62,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 24,
+      "net_sum_pct": -120.54910000000004
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 24,
+   "name": "rfade_w20_z2",
+   "net_ci": [
+    -17.701805,
+    5.614166
+   ],
+   "net_mean_pct": -5.022879,
+   "p_value": 0.927,
+   "params": {
+    "exit_z": 0.5,
+    "width_pct": 1.0,
+    "window": 20,
+    "z_entry": 2.0
+   },
+   "symbol": "DOGEUSDT"
+  },
+  {
+   "avg_hold_bars": 10.45,
+   "bh_equiv_pct": 1.209342,
+   "error": "",
+   "excess_ci": [
+    -6.479518,
+    0.619933
+   ],
+   "excess_mean_pct": -2.88702,
+   "exposure_pct": 15.14,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 33,
+      "net_sum_pct": -55.363399999999984
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 33,
+   "name": "rfade_w30_z1.5",
+   "net_ci": [
+    -5.270176,
+    1.829274
+   ],
+   "net_mean_pct": -1.677679,
+   "p_value": 0.9488,
+   "params": {
+    "exit_z": 0.5,
+    "width_pct": 1.0,
+    "window": 30,
+    "z_entry": 1.5
+   },
+   "symbol": "BTCUSDT"
+  },
+  {
+   "avg_hold_bars": 9.57,
+   "bh_equiv_pct": 1.309293,
+   "error": "",
+   "excess_ci": [
+    -5.554613,
+    2.925962
+   ],
+   "excess_mean_pct": -1.192358,
+   "exposure_pct": 12.19,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 29,
+      "net_sum_pct": 3.391100000000008
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 29,
+   "name": "rfade_w30_z1.5",
+   "net_ci": [
+    -4.245321,
+    4.235255
+   ],
+   "net_mean_pct": 0.116934,
+   "p_value": 0.696,
+   "params": {
+    "exit_z": 0.5,
+    "width_pct": 1.0,
+    "window": 30,
+    "z_entry": 1.5
+   },
+   "symbol": "ETHUSDT"
+  },
+  {
+   "avg_hold_bars": 13.47,
+   "bh_equiv_pct": 3.969354,
+   "error": "",
+   "excess_ci": [
+    -19.582449,
+    -0.988931
+   ],
+   "excess_mean_pct": -9.425154,
+   "exposure_pct": 15.96,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 27,
+      "net_sum_pct": -147.30660000000003
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 27,
+   "name": "rfade_w30_z1.5",
+   "net_ci": [
+    -15.613094,
+    2.980424
+   ],
+   "net_mean_pct": -5.4558,
+   "p_value": 0.9874,
+   "params": {
+    "exit_z": 0.5,
+    "width_pct": 1.0,
+    "window": 30,
+    "z_entry": 1.5
+   },
+   "symbol": "SOLUSDT"
+  },
+  {
+   "avg_hold_bars": 9.33,
+   "bh_equiv_pct": 2.067761,
+   "error": "",
+   "excess_ci": [
+    -3.754319,
+    3.392862
+   ],
+   "excess_mean_pct": -0.111046,
+   "exposure_pct": 11.06,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 27,
+      "net_sum_pct": 52.8313
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 27,
+   "name": "rfade_w30_z1.5",
+   "net_ci": [
+    -1.686558,
+    5.460623
+   ],
+   "net_mean_pct": 1.956715,
+   "p_value": 0.5096,
+   "params": {
+    "exit_z": 0.5,
+    "width_pct": 1.0,
+    "window": 30,
+    "z_entry": 1.5
+   },
+   "symbol": "BNBUSDT"
+  },
+  {
+   "avg_hold_bars": 10.97,
+   "bh_equiv_pct": 2.079965,
+   "error": "",
+   "excess_ci": [
+    -20.93496,
+    -0.702749
+   ],
+   "excess_mean_pct": -9.759615,
+   "exposure_pct": 14.45,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 30,
+      "net_sum_pct": -230.3894999999999
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 30,
+   "name": "rfade_w30_z1.5",
+   "net_ci": [
+    -18.854995,
+    1.377216
+   ],
+   "net_mean_pct": -7.67965,
+   "p_value": 0.9824,
+   "params": {
+    "exit_z": 0.5,
+    "width_pct": 1.0,
+    "window": 30,
+    "z_entry": 1.5
+   },
+   "symbol": "XRPUSDT"
+  },
+  {
+   "avg_hold_bars": 10.69,
+   "bh_equiv_pct": 4.404884,
+   "error": "",
+   "excess_ci": [
+    -18.649302,
+    0.079272
+   ],
+   "excess_mean_pct": -8.474198,
+   "exposure_pct": 15.95,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 34,
+      "net_sum_pct": -138.35669999999996
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 34,
+   "name": "rfade_w30_z1.5",
+   "net_ci": [
+    -14.244418,
+    4.484156
+   ],
+   "net_mean_pct": -4.069315,
+   "p_value": 0.9736,
+   "params": {
+    "exit_z": 0.5,
+    "width_pct": 1.0,
+    "window": 30,
+    "z_entry": 1.5
+   },
+   "symbol": "DOGEUSDT"
+  },
+  {
+   "avg_hold_bars": 11.73,
+   "bh_equiv_pct": 1.357071,
+   "error": "",
+   "excess_ci": [
+    -9.413271,
+    4.142042
+   ],
+   "excess_mean_pct": -2.156294,
+   "exposure_pct": 4.63,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 9,
+      "net_sum_pct": -7.1930000000000005
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 9,
+   "name": "rfade_w30_z2",
+   "net_ci": [
+    -8.0562,
+    5.499113
+   ],
+   "net_mean_pct": -0.799222,
+   "p_value": 0.722,
+   "params": {
+    "exit_z": 0.5,
+    "width_pct": 1.0,
+    "window": 30,
+    "z_entry": 2.0
+   },
+   "symbol": "BTCUSDT"
+  },
+  {
+   "avg_hold_bars": 11.02,
+   "bh_equiv_pct": 1.507747,
+   "error": "",
+   "excess_ci": [
+    -5.085051,
+    3.759861
+   ],
+   "excess_mean_pct": -0.472667,
+   "exposure_pct": 4.84,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 10,
+      "net_sum_pct": 10.350800000000005
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 10,
+   "name": "rfade_w30_z2",
+   "net_ci": [
+    -3.577304,
+    5.267608
+   ],
+   "net_mean_pct": 1.03508,
+   "p_value": 0.5566,
+   "params": {
+    "exit_z": 0.5,
+    "width_pct": 1.0,
+    "window": 30,
+    "z_entry": 2.0
+   },
+   "symbol": "ETHUSDT"
+  },
+  {
+   "avg_hold_bars": 16.68,
+   "bh_equiv_pct": 4.915726,
+   "error": "",
+   "excess_ci": [
+    -54.560426,
+    4.732845
+   ],
+   "excess_mean_pct": -18.179026,
+   "exposure_pct": 4.39,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 6,
+      "net_sum_pct": -79.57979999999999
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 6,
+   "name": "rfade_w30_z2",
+   "net_ci": [
+    -49.6447,
+    9.648572
+   ],
+   "net_mean_pct": -13.2633,
+   "p_value": 0.8432,
+   "params": {
+    "exit_z": 0.5,
+    "width_pct": 1.0,
+    "window": 30,
+    "z_entry": 2.0
+   },
+   "symbol": "SOLUSDT"
+  },
+  {
+   "avg_hold_bars": 11.64,
+   "bh_equiv_pct": 2.579309,
+   "error": "",
+   "excess_ci": [
+    -8.265374,
+    4.721144
+   ],
+   "excess_mean_pct": -1.524318,
+   "exposure_pct": 5.62,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 11,
+      "net_sum_pct": 11.604899999999995
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 11,
+   "name": "rfade_w30_z2",
+   "net_ci": [
+    -5.686065,
+    7.300453
+   ],
+   "net_mean_pct": 1.054991,
+   "p_value": 0.6602,
+   "params": {
+    "exit_z": 0.5,
+    "width_pct": 1.0,
+    "window": 30,
+    "z_entry": 2.0
+   },
+   "symbol": "BNBUSDT"
+  },
+  {
+   "avg_hold_bars": 12.56,
+   "bh_equiv_pct": 2.381376,
+   "error": "",
+   "excess_ci": [
+    -31.588623,
+    2.369927
+   ],
+   "excess_mean_pct": -12.189259,
+   "exposure_pct": 6.62,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 12,
+      "net_sum_pct": -117.69459999999998
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 12,
+   "name": "rfade_w30_z2",
+   "net_ci": [
+    -29.207248,
+    4.751302
+   ],
+   "net_mean_pct": -9.807883,
+   "p_value": 0.9344,
+   "params": {
+    "exit_z": 0.5,
+    "width_pct": 1.0,
+    "window": 30,
+    "z_entry": 2.0
+   },
+   "symbol": "XRPUSDT"
+  },
+  {
+   "avg_hold_bars": 10.96,
+   "bh_equiv_pct": 4.517305,
+   "error": "",
+   "excess_ci": [
+    -23.654677,
+    3.740045
+   ],
+   "excess_mean_pct": -8.746483,
+   "exposure_pct": 8.66,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 18,
+      "net_sum_pct": -76.12519999999999
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 18,
+   "name": "rfade_w30_z2",
+   "net_ci": [
+    -19.137372,
+    8.257351
+   ],
+   "net_mean_pct": -4.229178,
+   "p_value": 0.899,
+   "params": {
+    "exit_z": 0.5,
+    "width_pct": 1.0,
+    "window": 30,
+    "z_entry": 2.0
+   },
+   "symbol": "DOGEUSDT"
+  },
+  {
+   "avg_hold_bars": 16.23,
+   "bh_equiv_pct": 1.877945,
+   "error": "",
+   "excess_ci": [
+    -3.121191,
+    12.317819
+   ],
+   "excess_mean_pct": 3.241397,
+   "exposure_pct": 35.62,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 50,
+      "net_sum_pct": 255.96710000000004
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 50,
+   "name": "tstr_w30_r0.5",
+   "net_ci": [
+    -1.243247,
+    14.195764
+   ],
+   "net_mean_pct": 5.119342,
+   "p_value": 0.2234,
+   "params": {
+    "r2_min": 0.5,
+    "window": 30
+   },
+   "symbol": "BTCUSDT"
+  },
+  {
+   "avg_hold_bars": 19.03,
+   "bh_equiv_pct": 2.602183,
+   "error": "",
+   "excess_ci": [
+    -2.205178,
+    23.351262
+   ],
+   "excess_mean_pct": 7.697265,
+   "exposure_pct": 38.42,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 46,
+      "net_sum_pct": 473.7746000000001
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 46,
+   "name": "tstr_w30_r0.5",
+   "net_ci": [
+    0.397005,
+    25.953445
+   ],
+   "net_mean_pct": 10.299448,
+   "p_value": 0.1056,
+   "params": {
+    "r2_min": 0.5,
+    "window": 30
+   },
+   "symbol": "ETHUSDT"
+  },
+  {
+   "avg_hold_bars": 25.15,
+   "bh_equiv_pct": 7.4129,
+   "error": "",
+   "excess_ci": [
+    -6.660954,
+    31.177101
+   ],
+   "excess_mean_pct": 10.088192,
+   "exposure_pct": 57.42,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 52,
+      "net_sum_pct": 910.0567999999996
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 52,
+   "name": "tstr_w30_r0.5",
+   "net_ci": [
+    0.751947,
+    38.590001
+   ],
+   "net_mean_pct": 17.501092,
+   "p_value": 0.1502,
+   "params": {
+    "r2_min": 0.5,
+    "window": 30
+   },
+   "symbol": "SOLUSDT"
+  },
+  {
+   "avg_hold_bars": 16.72,
+   "bh_equiv_pct": 3.704537,
+   "error": "",
+   "excess_ci": [
+    -3.621856,
+    20.350714
+   ],
+   "excess_mean_pct": 5.74362,
+   "exposure_pct": 35.97,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 49,
+      "net_sum_pct": 462.95970000000005
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 49,
+   "name": "tstr_w30_r0.5",
+   "net_ci": [
+    0.082681,
+    24.055251
+   ],
+   "net_mean_pct": 9.448157,
+   "p_value": 0.2014,
+   "params": {
+    "r2_min": 0.5,
+    "window": 30
+   },
+   "symbol": "BNBUSDT"
+  },
+  {
+   "avg_hold_bars": 14.43,
+   "bh_equiv_pct": 2.736522,
+   "error": "",
+   "excess_ci": [
+    -8.612375,
+    7.062537
+   ],
+   "excess_mean_pct": -1.580561,
+   "exposure_pct": 39.28,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 62,
+      "net_sum_pct": 71.66959999999999
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 62,
+   "name": "tstr_w30_r0.5",
+   "net_ci": [
+    -5.875852,
+    9.79906
+   ],
+   "net_mean_pct": 1.155961,
+   "p_value": 0.6794,
+   "params": {
+    "r2_min": 0.5,
+    "window": 30
+   },
+   "symbol": "XRPUSDT"
+  },
+  {
+   "avg_hold_bars": 21.58,
+   "bh_equiv_pct": 8.89428,
+   "error": "",
+   "excess_ci": [
+    -7.538756,
+    10.501062
+   ],
+   "excess_mean_pct": 0.483877,
+   "exposure_pct": 49.26,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 52,
+      "net_sum_pct": 487.66420000000005
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 52,
+   "name": "tstr_w30_r0.5",
+   "net_ci": [
+    1.355525,
+    19.395342
+   ],
+   "net_mean_pct": 9.378158,
+   "p_value": 0.4928,
+   "params": {
+    "r2_min": 0.5,
+    "window": 30
+   },
+   "symbol": "DOGEUSDT"
+  },
+  {
+   "avg_hold_bars": 15.39,
+   "bh_equiv_pct": 1.781071,
+   "error": "",
+   "excess_ci": [
+    -2.716755,
+    7.616767
+   ],
+   "excess_mean_pct": 2.001029,
+   "exposure_pct": 25.67,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 38,
+      "net_sum_pct": 143.7198
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 38,
+   "name": "tstr_w30_r0.7",
+   "net_ci": [
+    -0.935684,
+    9.397838
+   ],
+   "net_mean_pct": 3.7821,
+   "p_value": 0.237,
+   "params": {
+    "r2_min": 0.7,
+    "window": 30
+   },
+   "symbol": "BTCUSDT"
+  },
+  {
+   "avg_hold_bars": 18.31,
+   "bh_equiv_pct": 2.503899,
+   "error": "",
+   "excess_ci": [
+    -1.552671,
+    14.014036
+   ],
+   "excess_mean_pct": 5.601795,
+   "exposure_pct": 27.32,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 34,
+      "net_sum_pct": 275.5935999999999
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 34,
+   "name": "tstr_w30_r0.7",
+   "net_ci": [
+    0.951228,
+    16.517935
+   ],
+   "net_mean_pct": 8.105694,
+   "p_value": 0.0744,
+   "params": {
+    "r2_min": 0.7,
+    "window": 30
+   },
+   "symbol": "ETHUSDT"
+  },
+  {
+   "avg_hold_bars": 23.06,
+   "bh_equiv_pct": 6.794885,
+   "error": "",
+   "excess_ci": [
+    -8.633916,
+    38.891431
+   ],
+   "excess_mean_pct": 12.717498,
+   "exposure_pct": 41.5,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 41,
+      "net_sum_pct": 800.0077
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 41,
+   "name": "tstr_w30_r0.7",
+   "net_ci": [
+    -1.839032,
+    45.686316
+   ],
+   "net_mean_pct": 19.512383,
+   "p_value": 0.1534,
+   "params": {
+    "r2_min": 0.7,
+    "window": 30
+   },
+   "symbol": "SOLUSDT"
+  },
+  {
+   "avg_hold_bars": 14.96,
+   "bh_equiv_pct": 3.312851,
+   "error": "",
+   "excess_ci": [
+    -4.692571,
+    8.467272
+   ],
+   "excess_mean_pct": 1.119439,
+   "exposure_pct": 25.6,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 39,
+      "net_sum_pct": 172.85930000000005
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 39,
+   "name": "tstr_w30_r0.7",
+   "net_ci": [
+    -1.37972,
+    11.780123
+   ],
+   "net_mean_pct": 4.43229,
+   "p_value": 0.3912,
+   "params": {
+    "r2_min": 0.7,
+    "window": 30
+   },
+   "symbol": "BNBUSDT"
+  },
+  {
+   "avg_hold_bars": 13.8,
+   "bh_equiv_pct": 2.615885,
+   "error": "",
+   "excess_ci": [
+    -9.057554,
+    13.554848
+   ],
+   "excess_mean_pct": 0.254733,
+   "exposure_pct": 23.62,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 39,
+      "net_sum_pct": 111.95409999999991
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 39,
+   "name": "tstr_w30_r0.7",
+   "net_ci": [
+    -6.441669,
+    16.170733
+   ],
+   "net_mean_pct": 2.870618,
+   "p_value": 0.521,
+   "params": {
+    "r2_min": 0.7,
+    "window": 30
+   },
+   "symbol": "XRPUSDT"
+  },
+  {
+   "avg_hold_bars": 19.91,
+   "bh_equiv_pct": 8.204508,
+   "error": "",
+   "excess_ci": [
+    -8.806603,
+    13.697625
+   ],
+   "excess_mean_pct": 1.29924,
+   "exposure_pct": 31.46,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 36,
+      "net_sum_pct": 342.1348999999999
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 36,
+   "name": "tstr_w30_r0.7",
+   "net_ci": [
+    -0.602096,
+    21.902132
+   ],
+   "net_mean_pct": 9.503747,
+   "p_value": 0.447,
+   "params": {
+    "r2_min": 0.7,
+    "window": 30
+   },
+   "symbol": "DOGEUSDT"
+  },
+  {
+   "avg_hold_bars": 32.67,
+   "bh_equiv_pct": 3.781339,
+   "error": "",
+   "excess_ci": [
+    -7.402,
+    28.030601
+   ],
+   "excess_mean_pct": 5.994678,
+   "exposure_pct": 40.16,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 28,
+      "net_sum_pct": 273.7285
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 28,
+   "name": "tstr_w60_r0.5",
+   "net_ci": [
+    -3.620661,
+    31.81194
+   ],
+   "net_mean_pct": 9.776018,
+   "p_value": 0.3178,
+   "params": {
+    "r2_min": 0.5,
+    "window": 60
+   },
+   "symbol": "BTCUSDT"
+  },
+  {
+   "avg_hold_bars": 35.0,
+   "bh_equiv_pct": 4.787472,
+   "error": "",
+   "excess_ci": [
+    -8.508742,
+    27.340781
+   ],
+   "excess_mean_pct": 5.602395,
+   "exposure_pct": 41.49,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 27,
+      "net_sum_pct": 280.5263999999999
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 27,
+   "name": "tstr_w60_r0.5",
+   "net_ci": [
+    -3.72127,
+    32.128253
+   ],
+   "net_mean_pct": 10.389867,
+   "p_value": 0.3186,
+   "params": {
+    "r2_min": 0.5,
+    "window": 60
+   },
+   "symbol": "ETHUSDT"
+  },
+  {
+   "avg_hold_bars": 41.55,
+   "bh_equiv_pct": 12.245512,
+   "error": "",
+   "excess_ci": [
+    -20.161587,
+    81.894253
+   ],
+   "excess_mean_pct": 19.442911,
+   "exposure_pct": 54.72,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 30,
+      "net_sum_pct": 950.6527000000002
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 30,
+   "name": "tstr_w60_r0.5",
+   "net_ci": [
+    -7.916074,
+    94.139765
+   ],
+   "net_mean_pct": 31.688423,
+   "p_value": 0.2762,
+   "params": {
+    "r2_min": 0.5,
+    "window": 60
+   },
+   "symbol": "SOLUSDT"
+  },
+  {
+   "avg_hold_bars": 32.21,
+   "bh_equiv_pct": 7.134167,
+   "error": "",
+   "excess_ci": [
+    -9.014941,
+    66.291736
+   ],
+   "excess_mean_pct": 17.962168,
+   "exposure_pct": 36.76,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 26,
+      "net_sum_pct": 652.5047
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 26,
+   "name": "tstr_w60_r0.5",
+   "net_ci": [
+    -1.880774,
+    73.425903
+   ],
+   "net_mean_pct": 25.096335,
+   "p_value": 0.2982,
+   "params": {
+    "r2_min": 0.5,
+    "window": 60
+   },
+   "symbol": "BNBUSDT"
+  },
+  {
+   "avg_hold_bars": 26.41,
+   "bh_equiv_pct": 5.008654,
+   "error": "",
+   "excess_ci": [
+    -22.747737,
+    -5.249844
+   ],
+   "excess_mean_pct": -14.421854,
+   "exposure_pct": 37.1,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 32,
+      "net_sum_pct": -301.22239999999994
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 32,
+   "name": "tstr_w60_r0.5",
+   "net_ci": [
+    -17.739083,
+    -0.241189
+   ],
+   "net_mean_pct": -9.4132,
+   "p_value": 0.999,
+   "params": {
+    "r2_min": 0.5,
+    "window": 60
+   },
+   "symbol": "XRPUSDT"
+  },
+  {
+   "avg_hold_bars": 34.51,
+   "bh_equiv_pct": 14.224468,
+   "error": "",
+   "excess_ci": [
+    -20.569061,
+    126.380849
+   ],
+   "excess_mean_pct": 31.146593,
+   "exposure_pct": 46.97,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 31,
+      "net_sum_pct": 1406.5029
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 31,
+   "name": "tstr_w60_r0.5",
+   "net_ci": [
+    -6.344593,
+    140.605317
+   ],
+   "net_mean_pct": 45.371061,
+   "p_value": 0.3516,
+   "params": {
+    "r2_min": 0.5,
+    "window": 60
+   },
+   "symbol": "DOGEUSDT"
+  },
+  {
+   "avg_hold_bars": 31.29,
+   "bh_equiv_pct": 3.620953,
+   "error": "",
+   "excess_ci": [
+    -8.264359,
+    35.73796
+   ],
+   "excess_mean_pct": 7.995847,
+   "exposure_pct": 30.22,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 22,
+      "net_sum_pct": 255.5696
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 22,
+   "name": "tstr_w60_r0.7",
+   "net_ci": [
+    -4.643407,
+    39.358912
+   ],
+   "net_mean_pct": 11.6168,
+   "p_value": 0.3276,
+   "params": {
+    "r2_min": 0.7,
+    "window": 60
+   },
+   "symbol": "BTCUSDT"
+  },
+  {
+   "avg_hold_bars": 30.5,
+   "bh_equiv_pct": 4.171587,
+   "error": "",
+   "excess_ci": [
+    -8.720901,
+    31.684016
+   ],
+   "excess_mean_pct": 6.517,
+   "exposure_pct": 32.13,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 24,
+      "net_sum_pct": 256.5261
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 24,
+   "name": "tstr_w60_r0.7",
+   "net_ci": [
+    -4.549314,
+    35.855603
+   ],
+   "net_mean_pct": 10.688588,
+   "p_value": 0.3384,
+   "params": {
+    "r2_min": 0.7,
+    "window": 60
+   },
+   "symbol": "ETHUSDT"
+  },
+  {
+   "avg_hold_bars": 44.54,
+   "bh_equiv_pct": 13.126449,
+   "error": "",
+   "excess_ci": [
+    -19.439187,
+    89.860285
+   ],
+   "excess_mean_pct": 23.054251,
+   "exposure_pct": 39.1,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 20,
+      "net_sum_pct": 723.614
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 20,
+   "name": "tstr_w60_r0.7",
+   "net_ci": [
+    -6.312737,
+    102.986735
+   ],
+   "net_mean_pct": 36.1807,
+   "p_value": 0.2326,
+   "params": {
+    "r2_min": 0.7,
+    "window": 60
+   },
+   "symbol": "SOLUSDT"
+  },
+  {
+   "avg_hold_bars": 30.85,
+   "bh_equiv_pct": 6.833781,
+   "error": "",
+   "excess_ci": [
+    -11.581775,
+    84.816701
+   ],
+   "excess_mean_pct": 22.655014,
+   "exposure_pct": 27.09,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 20,
+      "net_sum_pct": 589.7758999999998
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 20,
+   "name": "tstr_w60_r0.7",
+   "net_ci": [
+    -4.747994,
+    91.650482
+   ],
+   "net_mean_pct": 29.488795,
+   "p_value": 0.3424,
+   "params": {
+    "r2_min": 0.7,
+    "window": 60
+   },
+   "symbol": "BNBUSDT"
+  },
+  {
+   "avg_hold_bars": 23.5,
+   "bh_equiv_pct": 4.457068,
+   "error": "",
+   "excess_ci": [
+    -26.043577,
+    -9.052898
+   ],
+   "excess_mean_pct": -17.426034,
+   "exposure_pct": 21.67,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 21,
+      "net_sum_pct": -272.34829999999994
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 21,
+   "name": "tstr_w60_r0.7",
+   "net_ci": [
+    -21.586509,
+    -4.595831
+   ],
+   "net_mean_pct": -12.968967,
+   "p_value": 1.0,
+   "params": {
+    "r2_min": 0.7,
+    "window": 60
+   },
+   "symbol": "XRPUSDT"
+  },
+  {
+   "avg_hold_bars": 35.1,
+   "bh_equiv_pct": 14.468013,
+   "error": "",
+   "excess_ci": [
+    -22.505961,
+    144.995048
+   ],
+   "excess_mean_pct": 36.948996,
+   "exposure_pct": 33.9,
+   "extra": {
+    "by_reason": {
+     "flip": {
+      "n": 22,
+      "net_sum_pct": 1131.1741999999997
+     }
+    }
+   },
+   "family": "volrange",
+   "fills": 22,
+   "name": "tstr_w60_r0.7",
+   "net_ci": [
+    -8.037948,
+    159.463061
+   ],
+   "net_mean_pct": 51.417009,
+   "p_value": 0.3466,
+   "params": {
+    "r2_min": 0.7,
+    "window": 60
+   },
+   "symbol": "DOGEUSDT"
+  },
+  {
    "avg_hold_bars": 2.15,
    "bh_equiv_pct": 0.248342,
    "error": "",
@@ -15164,6 +18884,11 @@
    "n": 110,
    "net_pos": 0
   },
+  "volrange": {
+   "excess_pos": 0,
+   "n": 108,
+   "net_pos": 6
+  },
   "xsection": {
    "excess_pos": 0,
    "n": 128,
@@ -15171,7 +18896,7 @@
   }
  },
  "label": "（全部族）",
- "n_attempts": 442,
+ "n_attempts": 550,
  "n_error": 2,
- "n_ok": 440
+ "n_ok": 548
 }
