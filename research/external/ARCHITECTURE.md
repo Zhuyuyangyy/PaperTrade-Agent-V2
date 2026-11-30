@@ -366,7 +366,7 @@ X-ICT-FVG-RETEST、X-EXTREMA-PIVOT、X-VWAP-ANCHOR、X-MOMENTUM-TSMOM。
 |---|---|---|
 | **P0-A** | 修正证据机制（已完成） | 门槛错了，后面所有结论都不可信 |
 | **P0-B** | 30 卡真实回测 + **保存逐笔数据** | 没有逐笔序列就永远只能给近似区间 |
-| ~~**P0-C**~~ | ~~LLM 决策卡实验~~ **已完成，四组全部 INSUFFICIENT** | 见 `RESULTS_P0C.md` |
+| ~~**P0-C**~~ | ~~LLM 决策卡实验~~ **v1/v2 均完成，四组全部不显著** | 见 `RESULTS_P0C.md` / `RESULTS_P0C_V2.md` |
 | ~~P1-A~~ | ~~出场机制消融~~ **已完成，五个机制全部无效** | 见 `RESULTS_P1A.md`；分级止盈显著更差 |
 | P1-B | 扩币池（**目的改为验证泛化，不是凑 MIN_USES**） | 数学上凑不出，但能看跨资产稳健性 |
 | P1-C | RD-Agent(Q) 深读 | 与 Minara 互补：怎么发现新方法论 |

@@ -548,3 +548,218 @@ def bootstrap_p_value(samples: list[float], iters: int = BOOTSTRAP_ITERS,
     idx = rng.integers(0, n, size=(iters, n))
     means = arr[idx].mean(axis=1)
     return float((means <= 0).mean())
+
+
+# ---------------------------------------------------------------------------
+# Block Bootstrap：保留时序相关性
+# ---------------------------------------------------------------------------
+
+def block_bootstrap_ci(samples: list[float], block_size: int = 10,
+                       ci: float = 0.95, iters: int = BOOTSTRAP_ITERS,
+                       seed: int = 20261130) -> tuple[float, float]:
+    """移动块 bootstrap 区间。
+
+    **为什么普通 bootstrap 不够**：它假设每个观测独立同分布。
+    但交易是按时间成簇的——趋势里连开十几笔，震荡里一笔没有。
+    三币在同一段行情上更是高度相关（v2 样本实测 0.85–0.89）。
+    独立重抽样会把这些聚集拆散，得到的区间系统性偏窄，
+    偏向「更容易 PASS」。
+
+    做法：把序列切成连续块，重抽**块**而不是单笔，块内相关性保留。
+    块长默认 10 笔：太短保留不了相关性，太长会让有效重抽次数太少。
+    这个值是先验固定的，不根据结果调。
+
+    **与 `bootstrap_ci` 的关系**：两者都保留，报告中同时给出。
+    如果结论只在普通 bootstrap 下成立、在 block 下不成立，
+    说明那个「优势」是时序聚集造成的假象。
+
+    **一个踩过的坑：不能把三个币的逐笔序列首尾拼接后再喂进来。**
+    v2 实验里这么做得到「块区间比简单区间还窄（宽度比 0.7）」，
+    与理论相反。原因是拼接序列不是时间序列——BTC 的最后一笔和
+    ETH 的第一笔之间没有任何时间相邻关系，跨币的块把不同市场
+    的收益混在一起，反而成了负相关对冲。
+    **多资产必须按币分别做 block bootstrap，再按权重合并统计量。**
+    见 `multi_asset_block_ci()`。
+    """
+    n = len(samples)
+    if n < 2:
+        return (0.0, 0.0)
+    b = max(2, min(int(block_size), n))
+    try:
+        import numpy as np
+    except ImportError:                      # pragma: no cover
+        rng = random.Random(seed)
+        starts_max = n - b
+        means = []
+        for _ in range(iters):
+            buf: list[float] = []
+            while len(buf) < n:
+                s = rng.randint(0, starts_max)
+                buf.extend(samples[s:s + b])
+            means.append(sum(buf[:n]) / n)
+        means.sort()
+        lo_i = int((1 - ci) / 2 * iters)
+        hi_i = int((1 + ci) / 2 * iters) - 1
+        return (means[max(0, lo_i)], means[min(iters - 1, hi_i)])
+
+    arr = np.asarray(samples, dtype=float)
+    rng = np.random.default_rng(seed)
+    n_blocks = (n + b - 1) // b
+    # **循环块**：起点允许覆盖全部 n 个位置，越界时回绕。
+    # 之前用 `n - b + 1` 做上界，末尾 b-1 个观测从不被抽到；
+    # 实测让 bootstrap 均值从 0.1286 漂到 0.2589（区间中心都是错的）。
+    starts = rng.integers(0, n, size=(iters, n_blocks))
+    idx = (starts[:, :, None] + np.arange(b)[None, None, :]) % n
+    idx = idx.reshape(iters, -1)[:, :n]
+    means = arr[idx].mean(axis=1)
+    lo = float(np.quantile(means, (1 - ci) / 2))
+    hi = float(np.quantile(means, (1 + ci) / 2))
+    return (lo, hi)
+
+
+def compare_bootstrap_methods(samples: list[float],
+                              block_size: int = 10) -> dict:
+    """同一串收益用两种方法算区间，看结论会不会变。
+
+    **这是 v2 报告必须做的一步**：三币相关性 0.85+ 时，
+    简单 bootstrap 的区间不可信。如果两者判定不同，
+    以 block 版本为准，并把差异写进报告。
+    """
+    lo1, hi1 = bootstrap_ci(samples)
+    lo2, hi2 = block_bootstrap_ci(samples, block_size=block_size)
+    def verdict(lo, hi):
+        return "PASS" if lo > 0 else ("FAIL" if hi < 0 else "UNPROVEN")
+    return {
+        "n": len(samples), "block_size": block_size,
+        "iid_ci": [round(lo1, 4), round(hi1, 4)],
+        "iid_width": round(hi1 - lo1, 4),
+        "block_ci": [round(lo2, 4), round(hi2, 4)],
+        "block_width": round(hi2 - lo2, 4),
+        "width_ratio": round((hi2 - lo2) / (hi1 - lo1), 3)
+                       if hi1 > lo1 else None,
+        "iid_verdict": verdict(lo1, hi1),
+        "block_verdict": verdict(lo2, hi2),
+        "agrees": verdict(lo1, hi1) == verdict(lo2, hi2),
+    }
+
+
+def multi_asset_block_ci(by_asset: dict[str, list[float]],
+                         block_size: int = 10,
+                         ci: float = 0.95,
+                         iters: int = BOOTSTRAP_ITERS,
+                         seed: int = 20261130) -> dict:
+    """多资产 block bootstrap：**每个资产内部独立重抽块**，再合并均值。
+
+    `by_asset` 形如 `{"BTC": [逐笔收益], "ETH": [...], ...}`。
+
+    **为什么不能直接把三个序列拼起来**：拼接处不是时间相邻的。
+    跨币的块会把 BTC 的最后一段和 ETH 的第一段绑在一起，
+    它们之间的相关性是人为的（由拼接顺序决定），
+    得到的区间不可信——v2 实测宽度比 0.7，与理论方向相反。
+
+    正确做法：对每个资产各自抽块算均值，然后把各资产的均值
+    按笔数加权合并。这样保留了每个资产内部的时序相关性，
+    同时不引入资产之间的人为邻接关系。
+
+    返回值包含每种资产单独的区间，便于检查是否某一币在拖后腿。
+    """
+    if not by_asset:
+        return {"mean": 0.0, "ci": [0.0, 0.0], "verdict": "NO_DATA",
+                "per_asset": {}}
+
+    try:
+        import numpy as np
+    except ImportError:                      # pragma: no cover
+        return _multi_asset_block_ci_pure(by_asset, block_size, ci, iters,
+                                          seed)
+
+    rng = np.random.default_rng(seed)
+    total_n = sum(len(v) for v in by_asset.values())
+    if total_n == 0:
+        return {"mean": 0.0, "ci": [0.0, 0.0], "verdict": "NO_DATA",
+                "per_asset": {}}
+
+    combined = np.zeros(iters, dtype=float)
+    per_asset = {}
+    for name, samples in sorted(by_asset.items()):
+        n = len(samples)
+        if n == 0:
+            per_asset[name] = {"n": 0, "ci": [0.0, 0.0]}
+            continue
+        arr = np.asarray(samples, dtype=float)
+        b = max(2, min(block_size, n))
+        # **用循环块（circular block），且只取恰好 n 个观测。**
+        # 之前的实现有两个偏差，实测让总体均值从 0.1286 漂到 0.2589：
+        #   ① 起点范围 n-b+1 不含尾部，末尾 b-1 个观测永远不会被抽到；
+        #   ② n_blocks*b > n 时最后一块被截断，尾部样本被少抽。
+        # 循环块让所有位置等概率，均值无偏（bootstrap 区间仍保留相关性）。
+        starts = rng.integers(0, n, size=(iters, (n + b - 1) // b))
+        offsets = (starts[:, :, None] + np.arange(b)[None, None, :]) % n
+        idx = offsets.reshape(iters, -1)[:, :n]
+        means = arr[idx].mean(axis=1)
+        lo = float(np.quantile(means, (1 - ci) / 2))
+        hi = float(np.quantile(means, (1 + ci) / 2))
+        per_asset[name] = {
+            "n": n, "mean": round(float(arr.mean()), 4),
+            "ci": [round(lo, 4), round(hi, 4)],
+        }
+        # 按笔数加权合并到总体均值
+        combined += means * (n / total_n)
+
+    lo = float(np.quantile(combined, (1 - ci) / 2))
+    hi = float(np.quantile(combined, (1 + ci) / 2))
+    lo1, hi1 = bootstrap_ci([x for v in by_asset.values() for x in v])
+    verdict = "PASS" if lo > 0 else ("FAIL" if hi < 0 else "UNPROVEN")
+    return {
+        "mean": round(float(combined.mean()), 4),
+        "ci": [round(lo, 4), round(hi, 4)],
+        "iid_ci": [round(lo1, 4), round(hi1, 4)],
+        "block_width": round(hi - lo, 4),
+        "iid_width": round(hi1 - lo1, 4),
+        "width_ratio": round((hi - lo) / (hi1 - lo1), 3)
+                       if hi1 > lo1 else None,
+        "verdict": verdict, "per_asset": per_asset,
+    }
+
+
+def _multi_asset_block_ci_pure(by_asset, block_size, ci, iters, seed):
+    """纯 Python 回退。**慢，只用于无 numpy 环境。**"""
+    rng = random.Random(seed)
+    total_n = sum(len(v) for v in by_asset.values())
+    if total_n == 0:
+        return {"mean": 0.0, "ci": [0.0, 0.0], "verdict": "NO_DATA",
+                "per_asset": {}}
+    combined = [0.0] * iters
+    per_asset = {}
+    for name, samples in sorted(by_asset.items()):
+        n = len(samples)
+        if n == 0:
+            per_asset[name] = {"n": 0, "ci": [0.0, 0.0]}
+            continue
+        b = max(2, min(block_size, n))
+        means = []
+        for _ in range(iters):
+            buf = []
+            while len(buf) < n:
+                s = rng.randint(0, n - b)
+                buf.extend(samples[s:s + b])
+            means.append(sum(buf[:n]) / n)
+        means.sort()
+        lo_i = max(0, int((1 - ci) / 2 * iters))
+        hi_i = min(iters - 1, int((1 + ci) / 2 * iters) - 1)
+        per_asset[name] = {"n": n,
+                           "ci": [round(means[lo_i], 4),
+                                  round(means[hi_i], 4)]}
+        w = n / total_n
+        for k in range(iters):
+            combined[k] += means[k] * w
+    combined.sort()
+    lo_i = max(0, int((1 - ci) / 2 * iters))
+    hi_i = min(iters - 1, int((1 + ci) / 2 * iters) - 1)
+    lo, hi = combined[lo_i], combined[hi_i]
+    verdict = "PASS" if lo > 0 else ("FAIL" if hi < 0 else "UNPROVEN")
+    return {"mean": round(sum(combined) / iters, 4),
+            "ci": [round(lo, 4), round(hi, 4)],
+            "iid_ci": [0.0, 0.0], "block_width": round(hi - lo, 4),
+            "iid_width": 0.0, "width_ratio": None,
+            "verdict": verdict, "per_asset": per_asset}

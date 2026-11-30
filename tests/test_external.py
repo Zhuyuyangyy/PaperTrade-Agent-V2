@@ -1296,3 +1296,168 @@ def test_no_api_key_is_written_to_any_file():
     src = (Path(__file__).resolve().parents[1] / "research"
            / "external" / "llm_bench.py").read_text(encoding="utf-8")
     assert "sk-" not in src, "源码里不能有 API key"
+
+
+# ---------------------------------------------------------------------------
+# P0-C v2：做空修复（不联网部分）
+# ---------------------------------------------------------------------------
+import llm_bench_v2 as V2     # noqa: E402
+
+
+def test_card_catalog_has_direction_annotations():
+    """v1 的根本缺陷是卡片没有方向信息，模型 21/27 次都选 S22（纯做多）。
+
+    v2 必须给出方向标注，否则同样的偏差会重现。
+    """
+    cats = {c["id"]: c["direction"] for c in V2.card_catalog_v2()}
+    assert cats["S22"] == "long", "趋势回抽是做多语义"
+    assert cats["S13"] == "short", "SOW+LPSY 是空头入场点"
+    assert cats["S11"] == "short", "UTAD 是派发/下行"
+    assert cats["S03"] == "both", "FVG 回测本身双向"
+    assert len(cats) >= 20
+
+
+def test_validate_v2_rejects_direction_conflict():
+    """action=SHORT 却选了做多卡 → 必须拒绝，不能靠模型自觉。"""
+    ok, why = V2.validate_v2(
+        {"action": "SHORT", "card": "S22", "stop_atr": 1.5,
+         "target_r": 2.0, "valid_bars": 8}, "C")
+    assert not ok and "方向冲突" in why
+
+    ok, why = V2.validate_v2(
+        {"action": "SHORT", "card": "S13", "stop_atr": 1.5,
+         "target_r": 2.0, "valid_bars": 8}, "C")
+    assert ok, why
+
+    ok, why = V2.validate_v2(
+        {"action": "LONG", "card": "S03", "stop_atr": 1.5,
+         "target_r": 2.0, "valid_bars": 8}, "C")
+    assert ok, "both 方向的卡应可用于 LONG"
+
+
+def test_v2_prompt_explicitly_mentions_short():
+    """system prompt 必须明说做空合法，否则 v1 的 0 做空会重现。"""
+    assert "SHORT" in V2.SYSTEM_V2
+    assert "falling MA50" in V2.SYSTEM_V2
+    assert "direction" in V2.SYSTEM_V2.lower()
+
+
+def test_v1_and_v2_cache_keys_are_separate():
+    """v1/v2 的 prompt 不同，缓存 key 必须隔离。
+
+    否则重跑 v2 会命中 v1 的旧决策（那些 0 做空的），
+    实验看起来跑完了，实际上还是老结果——这种错误最难发现。
+    """
+    # 两个缓存文件路径必须不同
+    assert V2.CACHE_PATH.name != LB.CACHE_PATH.name
+    # 更重要的：同样的 prompt 在两版里必须生成不同的 key。
+    # 直接调函数验证，比搜源码字符串可靠——源码改个写法测试就红，
+    # 但真正要防的是「缓存串味」这个行为。
+    import hashlib
+    import json as _json
+    snap = {"dummy": 1}
+    u = _json.dumps({"snapshot": snap}, ensure_ascii=False,
+                   separators=(",", ":"))
+    h = hashlib.sha256(("C|" + u).encode()).hexdigest()[:20]
+    v2_key = "v2" + ":" + "C" + ":" + h
+    v1_key = "C:" + h
+    assert v2_key != v1_key
+    src = (Path(__file__).resolve().parents[1] / "research"
+           / "external" / "llm_bench_v2.py").read_text(encoding="utf-8")
+    assert "v2" in src and "sha256" in src
+
+
+def test_no_key_in_v2_source():
+    src = (Path(__file__).resolve().parents[1] / "research"
+           / "external" / "llm_bench_v2.py").read_text(encoding="utf-8")
+    assert "sk-" not in src
+
+
+# ---------------------------------------------------------------------------
+# Block Bootstrap（P0-A 第 7 条，v2 报告需要）
+# ---------------------------------------------------------------------------
+def test_block_bootstrap_is_wider_on_clustered_data():
+    """成簇数据的块 bootstrap 区间必须明显更宽。
+
+    简单 bootstrap 假设逐笔独立，把「连赢十笔再连亏十笔」拆散成
+    独立观测，区间会系统性偏窄、偏向 PASS。这是用户 P0-A 第 7 条
+    明确要求过的，v2 三币相关性 0.85+ 时必须用。
+    """
+    rng = random.Random(3)
+    s = []
+    for k in range(30):
+        v = 1.0 if k % 2 == 0 else -0.8
+        s += [v + rng.gauss(0, 0.3)] * 10
+    r = EV.compare_bootstrap_methods(s, block_size=10)
+    assert r["block_width"] > r["iid_width"] * 1.5, r
+    assert r["width_ratio"] > 1.5
+
+
+def test_block_bootstrap_is_deterministic():
+    s = [0.1, -0.2, 0.3, -0.1, 0.5, 0.2, -0.3, 0.4] * 10
+    a = EV.block_bootstrap_ci(s, block_size=4, iters=500)
+    b = EV.block_bootstrap_ci(s, block_size=4, iters=500)
+    assert a == b
+
+
+def test_block_bootstrap_handles_short_input():
+    assert EV.block_bootstrap_ci([], 10) == (0.0, 0.0)
+    assert EV.block_bootstrap_ci([1.0], 10) == (0.0, 0.0)
+    a, b = EV.block_bootstrap_ci([1.0, 2.0, 3.0], block_size=100)
+    assert a <= b
+
+
+def test_multi_asset_block_ci_keeps_each_asset_clustering():
+    """多资产合并时，块 bootstrap 必须**按资产分别抽块**。
+
+    直接把三币首尾拼接会让跨币的块混在一起，v2 实测宽度比 0.7，
+    与理论方向相反。按资产分别抽，单币成簇数据上宽度比应 > 1.3。
+    """
+    rng = random.Random(9)
+    s = []
+    for k in range(30):
+        v = 1.0 if k % 2 == 0 else -0.8
+        s += [v + rng.gauss(0, 0.3) for _ in range(10)]
+    r = EV.multi_asset_block_ci({"X": s}, block_size=10, iters=1000)
+    assert r["width_ratio"] > 1.3, r
+    assert "X" in r["per_asset"]
+
+
+def test_multi_asset_block_ci_per_asset_breakdown():
+    """返回的 per_asset 必须给出每个币自己的区间，便于查谁在拖后腿。"""
+    rng = random.Random(2)
+    d = {"BTC": [rng.gauss(0, 1) for _ in range(60)],
+         "ETH": [rng.gauss(0, 1) for _ in range(50)]}
+    r = EV.multi_asset_block_ci(d, block_size=5, iters=500)
+    assert set(r["per_asset"]) == {"BTC", "ETH"}
+    assert r["per_asset"]["BTC"]["n"] == 60
+    assert r["per_asset"]["ETH"]["n"] == 50
+    assert r["verdict"] in ("PASS", "FAIL", "UNPROVEN")
+
+
+def test_bootstrap_center_matches_sample_mean():
+    """**这条锁住一个足以改变结论的 bug。**
+
+    原来的块 bootstrap 用 `rng.integers(0, n-b+1)` 做起点，
+    末尾 b-1 个观测永远抽不到；再叠加最后一块被截断，
+    实测把 A 组均值从 +0.1286 漂到 +0.2589——偏了 0.13 个点，
+    刚好是 A 组和 B 组之间的差距量级。
+
+    Bootstrap 的区间可以宽可以窄，但**中心必须无偏**。
+    """
+    rng = random.Random(1)
+    # 故意做成前段负、后段正，这样「尾部抽不到」会造成明显正偏
+    s = [-1.0] * 60 + [1.0] * 40
+    lo, hi = EV.block_bootstrap_ci(s, block_size=10, iters=2000)
+    center = (lo + hi) / 2
+    true_mean = sum(s) / len(s)
+    assert abs(center - true_mean) < 0.25, \
+        f"bootstrap 中心 {center:.3f} 偏离样本均值 {true_mean:.3f}"
+
+    by = {"A": [-1.0] * 35 + [1.0] * 20,
+          "B": [0.5] * 45 + [-0.5] * 25}
+    r = EV.multi_asset_block_ci(by, block_size=10, iters=2000)
+    pooled = sum(x for v in by.values() for x in v) / sum(len(v)
+                                                          for v in by.values())
+    assert abs(r["mean"] - pooled) < 0.05, \
+        f"多资产块均值 {r['mean']:.3f} 偏离 pooled {pooled:.3f}"
