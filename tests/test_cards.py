@@ -466,3 +466,207 @@ def test_cache_reuse_across_params_is_identical_to_fresh_cache():
     assert (a.n_trades, round(a.net_expectancy, 6)) != \
            (b.n_trades, round(b.net_expectancy, 6)), \
         "S03 信号函数似乎已无状态——若真改成无状态，可放宽本测试"
+
+
+# ---------------------------------------------------------------------------
+# P1-A 出场机制
+# ---------------------------------------------------------------------------
+MIN_BARS = 60
+"""引擎在 `n < 50` 时直接返回「数据不足」。
+
+写合成 K 线测试时**必须先补到这个长度**，否则回测什么都不做、
+`n_trades == 0`，而「两个空结果相等」会让等价性测试假通过。
+这个坑本轮踩过：第一版三条测试全绿，其实一条都没真的跑起来。
+"""
+
+
+def _synth(bars):
+    """把 [(o,h,l,c), ...] 变成引擎要的 bar 结构，末尾补齐到 MIN_BARS 根。
+
+    补齐用最后一根的收盘价做平盘 bar —— 不会触发任何出场，
+    但能让循环真正跑起来。
+    """
+    bars = list(bars)
+    while len(bars) < MIN_BARS:
+        c = bars[-1][3]
+        bars.append((c, c, c, c))
+    return [{"t": i * 14400_000, "o": o, "h": h, "l": l, "c": c, "v": 1.0}
+            for i, (o, h, l, c) in enumerate(bars)]
+
+
+def _run_synth(bars, policy, *, stop, target, side="long", max_hold=40):
+    """在合成 K 线上跑一次。信号在第 0 根收盘给出，第 1 根开盘成交。"""
+    candles = _synth(bars)
+
+    def sig(i, ctx):
+        if i == 0:
+            return {"side": side, "stop": stop, "target": target,
+                    "limit": None, "tif": 5, "atr": 1.0}
+        return None
+
+    return E.run(candles, card="TEST", symbol="X", timeframe="4h",
+                 params={}, signal_fn=sig, bar_hours=4,
+                 max_hold_bars=max_hold, exit_policy=policy)
+
+
+def test_synth_helper_actually_produces_trades():
+    """**先证明测试脚手架本身是有效的。**
+
+    这一条是补一个真实踩过的坑：第一版合成数据只有 9 根，
+    引擎直接返回「数据不足」，于是 `a.n_trades == b.n_trades == 0`，
+    等价性测试全绿——但一次回测都没跑。测试假通过比测试失败危险得多。
+    """
+    bars = [(100, 108, 99, 107)] * 2 + [(107, 107, 106, 106)] * 3
+    res = _run_synth(bars, None, stop=95.0, target=105.0)
+    assert res.error == "", f"脚手架没跑起来：{res.error}"
+    assert res.n_trades == 1, "信号应当成交一笔"
+    assert res.trades[0].exit_reason == "tp"
+
+
+def test_default_exit_is_identical_to_legacy():
+    """默认路径必须与 P1-A 之前完全一致（传 policy vs 不传 policy）。"""
+    bars = [(100, 101, 99, 100)] * 2 + [(100, 104, 99, 103),
+                                       (103, 105, 96, 97),
+                                       (97, 98, 90, 91)] + [(91, 92, 88, 89)] * 5
+    a = _run_synth(bars, None, stop=95.0, target=103.0)
+    b = _run_synth(bars, E.ExitPolicy(mode="fixed_target"),
+                   stop=95.0, target=103.0)
+    assert a.n_trades == 1 and b.n_trades == 1, "两边都应有成交"
+    assert [round(t.net_pct, 9) for t in a.trades] == \
+           [round(t.net_pct, 9) for t in b.trades]
+    assert [t.exit_reason for t in a.trades] == [t.exit_reason for t in b.trades]
+
+
+def test_default_exit_matches_frozen_baseline_on_real_data():
+    """**默认路径在真实数据上必须重现 P0-B 的基线数字。**
+
+    硬编码 265 笔 / +1.394209% 是有意的：这两个数字是
+    `RESULTS_P0B.md` 里 S22 SOL 的全部依据。任何人改动默认出场路径、
+    或改动成本口径，都会在这里立刻变红——而不是等到几轮之后
+    发现报告里的数字和代码对不上。
+    """
+    import runner as RUN
+    data = CARDS / "data" / "SOLUSDT_4h.csv"
+    if not data.is_file():
+        pytest.skip("缺 SOLUSDT_4h.csv")
+    candles = RUN.load(data)
+    factory, _, max_hold = RUN.CARDS["S22"]
+    cache = RUN.Cache(candles, left=5, right=5)
+    params = {"ma_fast": 20, "ma_slow": 50}
+    fn = factory(cache, params)
+    res = E.run(candles, card="S22", symbol="SOLUSDT", timeframe="4h",
+                params=params, signal_fn=fn, bar_hours=4,
+                max_hold_bars=max_hold)
+    assert res.n_trades == 265, f"基线笔数变了：{res.n_trades}"
+    assert res.net_expectancy == pytest.approx(1.394209, abs=1e-6)
+    # 默认路径不应产生任何中间腿
+    assert all(not t.legs for t in res.trades), \
+        "默认出场不该有分级止盈的中间腿"
+
+
+def test_partial_blends_intermediate_leg():
+    """分级止盈必须把中间腿的盈利算进最终净收益。
+
+    构造：入场 100，止损 95（风险 5%），target 120。
+      i=1 开盘 100 成交
+      i=2 冲到 106 → 到 1R(105)，平一半，止损移到 100（l=101 未触及）
+      i=3 冲到 121 → 剩余半仓到 target 120
+
+    正确净收益 = 0.5×(+5%) + 0.5×(+20%) − 成本 ≈ +12.2%
+    若中间腿被丢掉，只剩 0.5×(+20%) − 成本 ≈ +9.9%，差 2.4 个点。
+    """
+    bars = [(100, 100, 100, 100)] * 2 \
+        + [(100, 106, 101, 105), (105, 121, 104, 120)] \
+        + [(120, 120, 119, 120)] * 3
+    res = _run_synth(bars, E.ExitPolicy(mode="partial", partial_at_r=1.0,
+                                        partial_frac=0.5),
+                     stop=95.0, target=120.0)
+    assert res.n_trades == 1
+    tr = res.trades[0]
+    assert len(tr.legs) == 1, f"应有 1 条中间腿，实际 {len(tr.legs)}"
+    assert tr.legs[0]["frac"] == 0.5
+    assert tr.legs[0]["price"] == pytest.approx(105.0)
+    assert tr.exit_reason == "tp"
+    # 加权后应接近 12%，明显高于「只剩最后一段」的约 9.9%
+    assert tr.net_pct > 11.5, f"中间腿的盈利没算进去：net={tr.net_pct:.3f}"
+
+
+def test_partial_does_not_fire_twice():
+    """分级止盈必须幂等：同一笔不能反复在 R1 平仓。"""
+    bars = [(100, 100, 100, 100)] * 2 \
+        + [(100, 106, 101, 105)] * 5 + [(105, 121, 104, 120)] \
+        + [(120, 120, 119, 120)] * 3
+    res = _run_synth(bars, E.ExitPolicy(mode="partial", partial_at_r=1.0,
+                                        partial_frac=0.5),
+                     stop=95.0, target=120.0)
+    assert res.n_trades == 1
+    assert len(res.trades[0].legs) == 1, \
+        f"重复触发分级止盈：{len(res.trades[0].legs)} 条腿"
+
+
+def test_trailing_stop_moves_and_never_reverts():
+    """移动止损生效且只进不退。
+
+    入场 100，止损 90（风险 10%），atr=1.0，2×ATR 移动。
+      i=2 高点 112 → peak 112，r=(112-100)/10=1.2R ≥1 → 新止损 112-2=110
+      i=3 低点 110 → 打 110 止损出场
+    出场价必须高于初始止损 90，否则说明移动止损根本没生效。
+    """
+    bars = [(100, 100, 100, 100)] * 2 \
+        + [(100, 112, 100, 111), (111, 120, 110, 119),
+           (119, 122, 108, 109), (109, 110, 100, 101)]
+    res = _run_synth(bars, E.ExitPolicy(mode="atr_trail", trail_atr_mult=2.0,
+                                        trail_activate_r=1.0),
+                     stop=90.0, target=None)
+    assert res.n_trades == 1
+    tr = res.trades[0]
+    assert tr.exit_reason == "sl"
+    assert tr.exit_price > 90.0, \
+        f"移动止损没生效，仍按初始止损出场：{tr.exit_price}"
+    assert tr.net_pct > 5.0, "止损被推到成本之上，净收益应明显为正"
+
+
+def test_trailing_respects_activation_threshold():
+    """盈利没到激活门槛时不许移动止损。
+
+    不设门槛时，入场后的正常回撤立刻把止损推到成本区，
+    把本来要走向目标的交易提前踢出去——这是移动止损最常见的失败原因。
+    """
+    bars = [(100, 100, 100, 100)] * 2 + [(100, 101, 97, 98)] \
+        + [(98, 99, 88, 89)] * 4
+    res = _run_synth(bars, E.ExitPolicy(mode="atr_trail", trail_atr_mult=2.0,
+                                        trail_activate_r=1.0),
+                     stop=90.0, target=None)
+    tr = res.trades[0]
+    # 从未到过 1R（100），所以只能按初始止损 90 出场
+    assert tr.exit_price == pytest.approx(90.0), \
+        f"未达激活门槛却移动了止损：exit={tr.exit_price}"
+
+
+def test_structure_stop_excludes_current_bar():
+    """结构止损窗口必须严格不含当根 bar，否则是前视。"""
+    candles = _synth([(100, 101, 90, 100)] * 5 + [(100, 101, 50, 100)])
+    pos = E.Position("long", 100.0, 0, 0, 95.0, None, 10, 1.0, 5.0, "TEST")
+    got = E._structure_stop(pos, 5, candles, 10)
+    assert got == pytest.approx(90.0), \
+        f"窗口含了当根 bar（l=50），得到 {got}"
+
+
+def test_time_decay_tightens_only_after_half_hold():
+    """时间衰减在过半持仓期之前不许动止损。"""
+    bars = [(100, 100, 100, 100)] * 2 + [(100, 101, 99, 100)] * 3 \
+        + [(100, 101, 94, 95)] + [(95, 96, 90, 91)] * 3
+    res = _run_synth(bars, E.ExitPolicy(mode="time_decay",
+                                        decay_after_frac=0.5,
+                                        decay_tighten_atr=1.0),
+                     stop=90.0, target=None, max_hold=40)
+    tr = res.trades[0]
+    # 4 根就打到 90，远未到 20 根（40×0.5），止损应保持 90
+    assert tr.exit_price == pytest.approx(90.0)
+
+
+def test_unknown_exit_mode_raises():
+    bars = [(100, 100, 100, 100)] * 6
+    with pytest.raises(ValueError, match="未知出场模式"):
+        _run_synth(bars, E.ExitPolicy(mode="nonsense"),
+                   stop=95.0, target=110.0)

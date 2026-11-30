@@ -1,0 +1,46 @@
+{
+ "partial": {
+  "n_pairs": 120,
+  "mean_diff": -0.2158,
+  "ci": [
+   -0.2936,
+   -0.1402
+  ],
+  "verdict": "WORSE",
+  "median_diff": -0.144,
+  "n_improved": 25
+ },
+ "atr_trail": {
+  "n_pairs": 120,
+  "mean_diff": -0.0789,
+  "ci": [
+   -0.1638,
+   0.0035
+  ],
+  "verdict": "UNPROVEN",
+  "median_diff": -0.0095,
+  "n_improved": 57
+ },
+ "structure_trail": {
+  "n_pairs": 120,
+  "mean_diff": -0.0501,
+  "ci": [
+   -0.1128,
+   0.0118
+  ],
+  "verdict": "UNPROVEN",
+  "median_diff": -0.0119,
+  "n_improved": 49
+ },
+ "time_decay": {
+  "n_pairs": 120,
+  "mean_diff": -0.0148,
+  "ci": [
+   -0.061,
+   0.0292
+  ],
+  "verdict": "UNPROVEN",
+  "median_diff": -0.002,
+  "n_improved": 58
+ }
+}
