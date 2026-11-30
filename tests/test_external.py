@@ -1195,3 +1195,104 @@ def test_card_level_rollup_passes_only_when_all_pass():
     rolled = RE.rollup_by_card(rows)
     assert rolled[0]["verdict"] == "PASS"
     assert rolled[0]["n_configs"] == 2
+
+
+# ---------------------------------------------------------------------------
+# P0-C LLM 决策卡 Benchmark（不联网部分）
+# ---------------------------------------------------------------------------
+import llm_bench as LB          # noqa: E402
+
+
+def test_snapshot_has_no_absolute_time_or_price():
+    """盲测快照必须去掉绝对日期与绝对价格，否则模型会背答案。"""
+    import runner as RUN
+    p = (Path(__file__).resolve().parents[1] / "research" / "cards"
+         / "data" / "SOLUSDT_4h.csv")
+    if not p.exists():
+        pytest.skip("缺 SOLUSDT_4h.csv")
+    candles = RUN.load(p)[-LB.N_BARS:]
+    s = LB.build_snapshot(candles, 500)
+    assert s["bars"][-1]["c"] == 1.0, "最后收盘价必须归一化为 1"
+    assert "t" not in s["bars"][0], "快照里不能有绝对时间戳"
+    assert "as_of" not in s and "date" not in s
+    assert all(k.startswith("b") for k in s["bars"][0] if k in ("b",))
+    # 所有价格都在 1 附近，说明是归一化而不是绝对价
+    assert 0 < min(b["c"] for b in s["bars"]) < 2
+
+
+def test_snapshot_is_causal():
+    """快照右端必须是决策点那根，不能含下一根。"""
+    import runner as RUN
+    p = (Path(__file__).resolve().parents[1] / "research" / "cards"
+         / "data" / "SOLUSDT_4h.csv")
+    if not p.exists():
+        pytest.skip("缺 SOLUSDT_4h.csv")
+    candles = RUN.load(p)[-LB.N_BARS:]
+    i = 500
+    s = LB.build_snapshot(candles, i)
+    assert len(s["bars"]) == LB.LOOKBACK
+    # 最后一根的归一化收盘 = 1.0，且等于 candles[i] 的收盘
+    assert s["bars"][-1]["c"] == 1.0
+    # 倒数第二根的相对收盘应等于 candles[i-1]/candles[i]
+    expected = round(candles[i - 1]["c"] / candles[i]["c"], 5)
+    assert s["bars"][-2]["c"] == pytest.approx(expected, abs=1e-5)
+
+
+def test_validate_decision_rejects_out_of_budget():
+    """风险预算由程序强制，不能靠模型自觉。"""
+    ok, why = LB.validate_decision(
+        {"action": "LONG", "stop_atr": 9.9, "target_r": 2.0,
+         "valid_bars": 8, "card": "S22"}, "C")
+    assert not ok and "stop_atr" in why
+    ok, why = LB.validate_decision(
+        {"action": "LONG", "stop_atr": 1.5, "target_r": 2.0,
+         "valid_bars": 999, "card": "S22"}, "C")
+    assert not ok and "valid_bars" in why
+
+
+def test_validate_decision_rejects_unknown_card():
+    ok, why = LB.validate_decision(
+        {"action": "LONG", "stop_atr": 1.5, "target_r": 2.0,
+         "valid_bars": 8, "card": "S99_NOT_EXIST"}, "C")
+    assert not ok and "card" in why
+
+
+def test_validate_decision_allows_abstain():
+    """ABSTAIN 必须合法，否则模型会硬编一个方向。"""
+    ok, why = LB.validate_decision({"action": "ABSTAIN"}, "B")
+    assert ok, why
+
+
+def test_decision_to_signal_uses_relative_params_only():
+    """模型只给相对量，绝对价位由程序算——这是「模型不下单」的实现保证。"""
+    d = {"action": "LONG", "stop_atr": 1.5, "target_r": 2.0,
+         "valid_bars": 8, "entry_zone": [0.98, 1.0]}
+    sig = LB.decision_to_signal(d, price=100.0, atr=2.0)
+    assert sig is not None
+    assert sig["side"] == "long"
+    assert sig["stop"] == pytest.approx(97.0)     # 100 - 1.5*2
+    assert sig["target"] == pytest.approx(106.0)  # 100 + 2*3
+    assert sig["limit"] is None, "四组统一市价单，不能让 LLM 组挂限价占便宜"
+
+
+def test_abstain_produces_no_signal():
+    sig = LB.decision_to_signal({"action": "ABSTAIN"}, 100.0, 2.0)
+    assert sig is None
+
+
+def test_verified_memory_is_empty_by_fact():
+    """**这条锁住一个事实，不是缺陷。**
+
+    P0-B：BH 校正后 0 个存活。P1-A：五种出场均未改善。
+    所以没有已毕业的方法论能注入正式 D 组。
+    若有人往里面塞未验证条目，D vs C 就失去意义——测试会红。
+    """
+    assert LB.methodology_memory() == [], \
+        "D 组记忆库必须为空，直到有方法论通过全部检验"
+
+
+def test_no_api_key_is_written_to_any_file():
+    """API key 只能从环境变量读，不能落盘。"""
+    src = (Path(__file__).resolve().parents[1] / "research"
+           / "external" / "llm_bench.py").read_text(encoding="utf-8")
+    assert "sk-" not in src, "源码里不能有 API key"

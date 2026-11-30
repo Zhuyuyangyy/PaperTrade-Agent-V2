@@ -1,0 +1,3690 @@
+{
+ "B:17b1a4b3d321e719b9e2": {
+  "action": "ABSTAIN",
+  "market_context": "Strong downtrend: price below MA20/MA50, sharp selloff with high volume, last bar long lower wick bounce off lows.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "None; wait for base above 1.0 with higher low",
+  "invalidation": "Break below 0.98 resumes downtrend",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.25,
+  "rationale": "Downtrend intact and volatility elevated; bounce is unconfirmed. No edge for a long, and shorting into a wick-reversal bar is poor R:R. Stand aside."
+ },
+ "B:831c6f10279d72f2bdc1": {
+  "action": "ABSTAIN",
+  "market_context": "Strong downtrend from 1.26 to 0.99, now basing near 1.00 with flat MAs; high volatility chop, no clear edge.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "none",
+  "invalidation": "none",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Downtrend intact but price consolidating at lows with mixed candles; no confirmed reversal or breakdown trigger, so wait."
+ },
+ "B:4f20d92f4e2558fee7e5": {
+  "action": "ABSTAIN",
+  "market_context": "4h downtrend from 1.12 highs; price below MA20/MA50, choppy range near 1.00 support with weak bounce",
+  "entry_zone": [
+   0.99,
+   1.01
+  ],
+  "trigger": "none - no confirmed reversal or breakdown signal",
+  "invalidation": "n/a",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Lower highs, price under key MAs, but sitting on 1.00 support with mixed candles. No clean edge either direction; wait for break of 0.98 or reclaim of 1.04."
+ },
+ "B:fb875e69aa6067c0b652": {
+  "action": "ABSTAIN",
+  "market_context": "Downtrend from 1.21 to 0.93, now basing near 0.98-1.00 below falling MA50; choppy range, no clear edge.",
+  "entry_zone": [
+   0.975,
+   1.0
+  ],
+  "trigger": "none",
+  "invalidation": "none",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Price below MA50 in a downtrend; recent bounce is weak and range-bound. No confirmed reversal or clean breakout, so no trade."
+ },
+ "B:0afc4b3bd0075e9a5961": {
+  "action": "ABSTAIN",
+  "card": "",
+  "market_context": "Downtrend below MA50, recent bounce off lows; price at 1.0 near resistance, mixed momentum",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "none",
+  "invalidation": "none",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Price rebounded from 0.92 lows but sits under MA50 (1.017) with choppy structure; no clean edge, wait for breakout or pullback confirmation."
+ },
+ "B:8739dd6ac3c4f71008e0": {
+  "action": "LONG",
+  "card": "",
+  "market_context": "Uptrend recovery: price above rising MA20/MA50, higher lows off 0.86 low, consolidating near 1.0 after reclaim",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Hold above 0.985 and break 1.015 with volume",
+  "invalidation": "4h close below 0.96 breaks higher-low structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "MA20>MA50 and price reclaimed 1.0 after basing; pullback into 0.985-1.0 offers long with tight invalidation below recent swing."
+ },
+ "B:2fe8b16c0644fab75e69": {
+  "action": "ABSTAIN",
+  "market_context": "Choppy recovery after sharp drop; price back near 1.0, above MA20 but below MA50, mixed momentum",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "none",
+  "invalidation": "n/a",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "V-shaped bounce off 0.87 into prior supply near 1.0; MA50 overhead and recent rejection at 1.02 make long risky, no clean short setup either."
+ },
+ "B:dc43014a04626d199a79": {
+  "action": "ABSTAIN",
+  "market_context": "Choppy range after sharp drop and V-recovery; price back near 1.0 pivot, mixed MAs, elevated volatility",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "none",
+  "invalidation": "none",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Price whipsawed from 1.08 to 0.91 and back to 1.0; no clean directional edge, MAs tangled, recent bar rejected 1.028. Wait for structure."
+ },
+ "B:977854ef1d1daf19a466": {
+  "action": "ABSTAIN",
+  "market_context": "4h chop after downtrend; price pinned near 1.0 with flat MAs, no directional edge",
+  "entry_zone": [
+   0.99,
+   1.01
+  ],
+  "trigger": "none",
+  "invalidation": "n/a",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.2,
+  "rationale": "MAs clustered flat, recent bars overlapping tightly around 1.0, no momentum or structure to trade; waiting for breakout."
+ },
+ "B:7d09795229073a05ffe3": {
+  "action": "ABSTAIN",
+  "market_context": "Downtrend below MA50, recent sharp drop then bounce; high volatility, mixed momentum",
+  "entry_zone": [
+   0.97,
+   1.0
+  ],
+  "trigger": "none",
+  "invalidation": "n/a",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Price below MA50 with choppy whipsaws and heavy-volume selloffs; bounce lacks confirmation. No clean edge, so abstain."
+ },
+ "B:61cae4f1f818c7c208c2": {
+  "action": "ABSTAIN",
+  "market_context": "4h downtrend with lower highs, price below flat MAs, choppy range near 1.0 after selloff",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "none - no clean setup",
+  "invalidation": "n/a",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Price consolidating below MAs with weak momentum and no clear reversal or breakdown trigger; risk/reward unclear, better to wait for structure."
+ },
+ "B:2158f1e65ff809b9917d": {
+  "action": "ABSTAIN",
+  "market_context": "Choppy range after early spike; price back near 1.0, MAs flat and compressed, low volatility, no clear trend.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "None; wait for breakout above 1.035 or reclaim of 1.01 with volume",
+  "invalidation": "Loss of 0.96 support would open downside but no clean setup now",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 10,
+  "confidence": 0.3,
+  "rationale": "Price consolidating around 1.0 with flat MAs and declining volume; no directional edge, so abstain until a clear breakout or breakdown."
+ },
+ "B:0ddd28ae02478c5c6f99": {
+  "action": "LONG",
+  "card": "",
+  "market_context": "Uptrend: price above rising MA10/20/50, higher lows, recent breakout to new highs on strong volume",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Pullback holds above 0.985 and reclaims 0.995 with bullish close",
+  "invalidation": "4h close below 0.965 breaks structure and MA20",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.6,
+  "rationale": "Strong uptrend with stacked MAs and volume-backed breakout; buying shallow pullback into 0.985-1.0 zone with structure-based stop."
+ },
+ "B:888ad5c254ac897e989a": {
+  "action": "ABSTAIN",
+  "market_context": "Strong uptrend (price>MA20>MA50) but last bar sharp rejection from highs, closing at 1.0; pullback in progress.",
+  "entry_zone": [
+   0.995,
+   1.005
+  ],
+  "trigger": "Bullish reclaim of 1.02 with volume after pullback holds above MA20",
+  "invalidation": "4h close below 0.99 breaks MA20 support",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.35,
+  "rationale": "Uptrend intact but recent bar shows rejection and momentum loss; waiting for pullback to stabilize near MA20 before committing."
+ },
+ "B:cad759d441132f601979": {
+  "action": "LONG",
+  "card": "",
+  "market_context": "Uptrend: price above rising MA10/20/50, higher highs, last bar closes at highs after pullback",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Break and hold above 1.001 with volume expansion",
+  "invalidation": "Close back below 0.972 (MA10 area)",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.6,
+  "rationale": "Strong uptrend with stacked MAs and bullish close at range high; buying shallow pullback into 0.985-1.0 with breakout confirmation."
+ },
+ "B:583bf668f3fad14c4770": {
+  "action": "ABSTAIN",
+  "market_context": "Uptrend intact (price>MA50) but stalling near 1.0 resistance; tight range, declining volume, no clear edge.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Break and close above 1.005 with rising volume",
+  "invalidation": "Loss of 0.975 support or rejection at 1.0",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Price consolidating just under 1.0 after uptrend; low volatility and fading volume give no decisive trigger, so wait for breakout confirmation."
+ },
+ "B:60e910c2849988be0608": {
+  "action": "ABSTAIN",
+  "market_context": "Strong downtrend from 1.16 to 0.98, now basing near 1.00 with lower highs; weak bounce, no confirmed reversal.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "None; wait for reclaim of 1.03 with volume",
+  "invalidation": "Break below 0.978 resumes downtrend",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Price collapsed ~15% and is chopping at lows below all MAs. No clear structure for a long; shorting into support is poor R:R. Stand aside."
+ },
+ "B:34d93dd1d4f11e9014d6": {
+  "action": "ABSTAIN",
+  "market_context": "Strong downtrend from 1.15 to 0.94, now basing near 1.0 below falling MA50; choppy low-vol consolidation, no clear edge.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "None; wait for breakout above 1.005 with volume or reclaim of MA50",
+  "invalidation": "Loss of 0.98 base support resumes downtrend",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 10,
+  "confidence": 0.3,
+  "rationale": "Price consolidating under MA50 after sharp selloff; mixed signals, weak momentum, no confirmed reversal or continuation trigger. Abstaining."
+ },
+ "B:d21ba43fcf0579502640": {
+  "action": "ABSTAIN",
+  "market_context": "Strong downtrend, sharp capitulation to 0.95 then bounce; high volatility, price below all MAs, no confirmed reversal structure.",
+  "entry_zone": [
+   0.99,
+   1.01
+  ],
+  "trigger": "None; wait for higher low and reclaim of 1.05 with volume",
+  "invalidation": "Break below 0.95 resumes downtrend",
+  "stop_atr": 2.0,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.2,
+  "rationale": "Post-crash bounce is choppy and unconfirmed; trend still down and volatility extreme. No edge for a forced entry."
+ },
+ "B:7ebd7ae12a00600353c8": {
+  "action": "ABSTAIN",
+  "market_context": "Strong downtrend, price far below MA20/MA50; recent bounce off capitulation low, high volatility, no confirmed reversal.",
+  "entry_zone": [
+   0.96,
+   1.0
+  ],
+  "trigger": "none",
+  "invalidation": "none",
+  "stop_atr": 2.0,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.2,
+  "rationale": "Downtrend intact with heavy sell volume; bounce is unconfirmed and counter-trend. No clean edge, so abstain."
+ },
+ "B:d687bcdcf80366145803": {
+  "action": "ABSTAIN",
+  "card": "",
+  "market_context": "Strong downtrend: price below MA20/MA50, lower highs, recent capitulation to 0.85 then weak bounce; bearish regime intact.",
+  "entry_zone": [
+   0.99,
+   1.01
+  ],
+  "trigger": "none",
+  "invalidation": "none",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Downtrend with heavy volume selloff; bounce is weak and below falling MAs. No clean edge for long or short at 1.0; wait for structure."
+ },
+ "B:4e8eb3ca1170465347ad": {
+  "action": "ABSTAIN",
+  "market_context": "4h uptrend stalled; sharp rejection from 1.09 highs, last bar heavy-volume flush to 1.0, momentum down",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "none - wait for reclaim of 1.02 with volume",
+  "invalidation": "close below 0.99 confirms breakdown",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Recent bars show distribution and a high-volume selloff; no clean setup either way. Long needs reclaim, short is late into support. Stand aside."
+ },
+ "B:42633ff85d64099f2cf8": {
+  "action": "ABSTAIN",
+  "card": "",
+  "market_context": "Choppy range; price recovered to 1.0 after pullback, MA20 below MA50, mixed momentum, no clean trend.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "none",
+  "invalidation": "none",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Price at range midpoint with conflicting MAs and recent high-volume rejection; no edge, waiting for breakout or pullback confirmation."
+ },
+ "B:94236c716d06c5ea5884": {
+  "action": "ABSTAIN",
+  "card": "",
+  "market_context": "Recovered from sharp drop to 0.875, now extended +14% into 1.0 resistance after strong rally; overbought, stalling at prior highs",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "none",
+  "invalidation": "none",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Price extended far above MA20/MA50 after vertical rally, now stalling at 1.0 supply with fading momentum. No clean pullback setup; chasing here is poor R:R. Wait for retest."
+ },
+ "B:f672e8450a729e637200": {
+  "action": "ABSTAIN",
+  "market_context": "Choppy recovery off deep low; price back near 1.0 after volatile swings, mixed momentum, no clean trend.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "none",
+  "invalidation": "none",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Price oscillates around 1.0 with large wicks both ways; no decisive breakout or pullback structure. Waiting for clearer setup."
+ },
+ "B:ab3809b51a59e930f3f0": {
+  "action": "ABSTAIN",
+  "card": "",
+  "market_context": "4h downtrend from 1.14 highs, price below MA20/MA50, choppy range 0.99-1.04, no clear momentum",
+  "entry_zone": [
+   0.99,
+   1.01
+  ],
+  "trigger": "none - wait for reclaim of MA20 with volume",
+  "invalidation": "n/a",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.25,
+  "rationale": "Price consolidating below declining MAs after a sharp drop; no confirmed reversal or breakdown edge. Low conviction, better to wait for structure."
+ },
+ "B:d5ed25089f46a3b78a0b": {
+  "action": "ABSTAIN",
+  "card": "",
+  "market_context": "4h uptrend (MA stack bullish) but last bar rejected 1.039 and closed flat at 1.0; choppy range, no clean pullback setup",
+  "entry_zone": [
+   0.965,
+   0.985
+  ],
+  "trigger": "Bullish reclaim of 1.01 with volume expansion",
+  "invalidation": "Close below 0.955 breaks higher-low structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.35,
+  "rationale": "Price extended after spike to 1.039 then rejected; mid-range chop offers poor R:R. Waiting for either deeper pullback to MA20 or confirmed breakout."
+ },
+ "B:51341501cd3591a4cdeb": {
+  "action": "ABSTAIN",
+  "market_context": "Strong uptrend but last bar sharp reversal -2.9% closing at lows, momentum fading",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Reclaim of 1.03 with volume after base forms",
+  "invalidation": "Break below 0.985 support",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.35,
+  "rationale": "Uptrend intact (ma50 rising) but final bar is a high-volume bearish rejection from highs; wait for stabilization before long."
+ },
+ "B:b85a670c6fa31a6f7511": {
+  "action": "ABSTAIN",
+  "market_context": "Choppy range after downtrend; recent high-volume bounce reclaimed 1.0 but sits below falling MA50, mixed structure",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "None; wait for 4h close above 1.02 with volume to confirm reversal",
+  "invalidation": "Close back below 0.96 breaks bounce structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Price whipsawed 1.06 to 0.95 then V-bounced to 1.0 on high volume; conflicting signals and overhead MA50 resistance make a forced entry low-quality."
+ },
+ "B:c041f48889aa4c450c58": {
+  "action": "ABSTAIN",
+  "market_context": "Downtrend: price below MA20/MA50, recent sharp drop to 0.98 then bounce to 1.0; weak recovery in downtrend.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "none",
+  "invalidation": "n/a",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Bounce off lows lacks confirmation; price under falling MAs and prior support now resistance near 1.03-1.05. No clear edge, avoid forcing a trade."
+ },
+ "B:32e00c1d37650ac1098d": {
+  "action": "ABSTAIN",
+  "market_context": "Strong downtrend: price below MA20/MA50, lower highs, recent capitulation to 0.97 then bounce to 1.0.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "None; wait for reclaim of MA20 or higher low confirmation",
+  "invalidation": "Break below 0.97 resumes downtrend",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Downtrend intact with heavy sell volume; bounce off 0.97 is weak and below all MAs. No clear reversal structure, so no edge for a long; shorting into oversold bounce is risky."
+ },
+ "B:5463d86ddc828d456c98": {
+  "action": "ABSTAIN",
+  "market_context": "Downtrend from 1.10 peak, choppy range 0.99-1.02, price below MA50, weak momentum",
+  "entry_zone": [
+   0.99,
+   1.01
+  ],
+  "trigger": "none",
+  "invalidation": "n/a",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "No clear edge: price consolidating below MA50 after sharp drop, mixed signals, low conviction. Waiting for breakout or reclaim of 1.02."
+ },
+ "B:ac9024aa376fda801543": {
+  "action": "ABSTAIN",
+  "market_context": "Uptrend stalled; price rejected 1.05 and fell back to 1.0, now below MA10/20, momentum negative.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Reclaim of 1.01 with volume expansion",
+  "invalidation": "Break below 0.96 support",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Recent sharp drop from 1.05 with rising volume and price under MA10/20 signals distribution; no clear setup, waiting for reclaim or deeper support."
+ },
+ "B:7385afb55d43984af862": {
+  "action": "LONG",
+  "card": "",
+  "market_context": "Strong uptrend: price above rising MA10/20/50, higher highs, breakout to new highs on rising volume",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Hold above 0.985 and reclaim 1.008 high on volume",
+  "invalidation": "Close below 0.972 breaks breakout structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.6,
+  "rationale": "Trend intact with MA stack aligned and breakout bar 59 on high volume; buying shallow pullback into 0.985-1.0 with stop under prior consolidation."
+ },
+ "B:30ad6ab0cd080f97f2e9": {
+  "action": "LONG",
+  "card": "",
+  "market_context": "Uptrend resuming: higher lows off 0.94, price reclaiming 1.0 above rising MAs, strong volume on breakout bar",
+  "entry_zone": [
+   0.995,
+   1.0
+  ],
+  "trigger": "Hold above 1.0 and break 1.0289 high on volume",
+  "invalidation": "Close back below 0.978 support",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Pullback from 1.0289 held above MA20/MA50 and reclaimed parity; trend structure intact for continuation toward prior high."
+ },
+ "B:830cf9737de00be5c81a": {
+  "action": "ABSTAIN",
+  "market_context": "Choppy range, failed breakout at 1.046 then sharp drop to 1.0; mixed MAs, elevated volatility, no clear edge.",
+  "entry_zone": [
+   0.99,
+   1.01
+  ],
+  "trigger": "Reclaim of 1.02 with volume on 4h close",
+  "invalidation": "Break below 0.985",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Recent spike high rejected hard, price back at range mid; momentum negative and structure unclear, so no forced trade."
+ },
+ "B:2b16dc5b16a4d926e123": {
+  "action": "ABSTAIN",
+  "card": "",
+  "market_context": "Downtrend from 1.05 to 0.97, now basing near 1.00 below falling MA50; weak chop, no clear edge",
+  "entry_zone": [
+   0.99,
+   1.0
+  ],
+  "trigger": "none",
+  "invalidation": "n/a",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Price consolidating under MA50 after downtrend; MA10/20 flat, no momentum or volume confirmation. Range-bound chop offers poor R:R, so stay flat."
+ },
+ "B:00306a569d999c47b4ae": {
+  "action": "LONG",
+  "card": "",
+  "market_context": "Strong uptrend: price above rising MA20/MA50, recent breakout to 1.02, now pulling back to 1.0 round number",
+  "entry_zone": [
+   0.99,
+   1.005
+  ],
+  "trigger": "Bullish rejection candle or reclaim of 1.005 after pullback holds",
+  "invalidation": "4h close below 0.985 breaks pullback structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Uptrend intact with higher lows; pullback into 1.0/MA10 zone offers continuation entry with defined risk below 0.985."
+ },
+ "B:9f771f4d5ee97f872e3b": {
+  "action": "ABSTAIN",
+  "market_context": "Strong uptrend (price>MA50) but extended; last bars show rejection at 1.048 and pullback to 1.0, momentum fading.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish reversal candle closing back above 1.02 with volume",
+  "invalidation": "4h close below 0.985 breaks structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.35,
+  "rationale": "Uptrend intact but recent 3-bar pullback and lower highs suggest consolidation; no clear trigger yet, so wait for reclaim of 1.02."
+ },
+ "B:e510ba099bf75e996dab": {
+  "action": "ABSTAIN",
+  "market_context": "Downtrend from 1.13 highs; price below MA20/MA50, now basing near 1.00 after capitulation.",
+  "entry_zone": [
+   0.99,
+   1.01
+  ],
+  "trigger": "None; no confirmed reversal or breakdown yet",
+  "invalidation": "N/A",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Sharp downtrend stalled into tight range at 1.00; no clear momentum edge either way. Waiting for breakout confirmation."
+ },
+ "B:0ff657b57a3ba1e68782": {
+  "action": "ABSTAIN",
+  "market_context": "Downtrend from 1.10 to 0.96, now choppy range 0.97-1.01 with price at mid-range, no clear edge",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "none",
+  "invalidation": "none",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Price sits mid-range between 0.96 support and 1.01 resistance after a downtrend; MA50 flat, momentum mixed. No high-probability setup, so abstain."
+ },
+ "B:8bd77d9643452c765112": {
+  "action": "ABSTAIN",
+  "market_context": "Choppy range, price below MA20/MA50, recent bounce off 0.965 low but momentum weak",
+  "entry_zone": [
+   0.99,
+   1.0
+  ],
+  "trigger": "none",
+  "invalidation": "none",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "No clear directional edge; price oscillating around 1.0 with mixed MAs and low volatility. Waiting for breakout confirmation."
+ },
+ "B:a2e3ae1d2496db75e89a": {
+  "action": "ABSTAIN",
+  "market_context": "Downtrend: price below MA20/MA50, lower highs, recent sharp drop to 1.0; weak bounce, bearish regime.",
+  "entry_zone": [
+   0.995,
+   1.005
+  ],
+  "trigger": "None; wait for reclaim of 1.03 with volume or clean breakdown retest",
+  "invalidation": "N/A for abstain",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Price in persistent downtrend under all MAs with heavy sell volume; no confirmed reversal or clean support retest. Risk/reward unclear, so stay flat."
+ },
+ "B:68661077fe63b7c51362": {
+  "action": "ABSTAIN",
+  "market_context": "Strong downtrend: price below MA20/MA50, lower highs, heavy sell volume; last bars basing near 1.0 after capitulation.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "None; no confirmed reversal or breakdown yet",
+  "invalidation": "N/A",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.2,
+  "rationale": "Persistent downtrend with no bullish structure; recent stabilization is weak and unconfirmed. Await a clear reclaim of MA10 or a fresh breakdown before acting."
+ },
+ "B:4441a71f5ebf8800852c": {
+  "action": "ABSTAIN",
+  "market_context": "Downtrend from 1.24 to 0.94, now basing 0.94-1.03; price at 1.0 below MA50, mixed momentum, no clear edge",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "none",
+  "invalidation": "none",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Choppy range after steep decline; price mid-range at 1.0 with conflicting MAs and no breakout confirmation. Waiting for clearer structure."
+ },
+ "B:ee4fd2995aa04ea1e114": {
+  "action": "ABSTAIN",
+  "market_context": "Strong uptrend (price>MA20>MA50) but last bar rejected from 1.03 high, closing at 1.0 with elevated volume",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish reclaim of 1.02 after holding 0.985 support",
+  "invalidation": "4h close below 0.985 breaks short-term structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.4,
+  "rationale": "Uptrend intact but current bar shows rejection wick and close at lows; waiting for support hold and reclaim rather than chasing."
+ },
+ "B:e7437cf9ed8dcb99ec34": {
+  "action": "LONG",
+  "card": "",
+  "market_context": "Uptrend: price above MA20/MA50, higher highs, pullback holding near 1.0 after strong impulse",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Reclaim of 1.0 with bullish close after holding MA10 support",
+  "invalidation": "Close below 0.965 breaks pullback structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Trend intact with price consolidating above rising MAs; buying dip near 1.0 offers favorable R:R toward prior highs."
+ },
+ "B:58eb79f5a5dcb8373c0b": {
+  "action": "LONG",
+  "card": "",
+  "market_context": "Downtrend then sharp V-recovery; last bar strong bullish engulfing reclaiming 1.0, price back above MA10/MA20, still below MA50",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Hold above 1.0 and break last bar high 1.0024 on follow-through",
+  "invalidation": "Close back below 0.95 losing recovery structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.55,
+  "rationale": "High-volume bullish reversal bar reclaiming parity after downtrend; momentum ret_1 +5%. Long on shallow pullback into 0.985-1.0 with stop under recovery low."
+ },
+ "B:89a8bfb10929015b9279": {
+  "action": "LONG",
+  "card": "",
+  "market_context": "Uptrend: price above MA20/MA50, higher lows since bar 23, breakout to new highs on rising volume",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Hold above 0.985 and reclaim 1.0 breakout high on volume",
+  "invalidation": "Close back below 0.955 (MA10 area)",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.6,
+  "rationale": "Strong impulse off 0.83 low, stacked MAs, breakout bar 59 on high volume; buy shallow pullback into breakout zone with tight invalidation."
+ },
+ "B:9f0c8ac9615bb62e3391": {
+  "action": "ABSTAIN",
+  "market_context": "Strong uptrend but price consolidating near highs, MA10 below MA20, choppy range with no clear edge",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "none",
+  "invalidation": "none",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Uptrend intact but recent bars show indecision and MA10<MA20; no clean pullback or breakout trigger, so wait for confirmation."
+ },
+ "B:b6c7a5544079286641ba": {
+  "action": "ABSTAIN",
+  "market_context": "Downtrend from 1.07 peak, now basing near 0.99-1.00 below falling MA50; low volatility chop, no clear edge.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "none",
+  "invalidation": "n/a",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Price consolidating under MA50 after decline; MA10/20 flat, no momentum or volume confirmation. Range-bound chop offers poor R:R; wait for breakout or reclaim of 1.02."
+ },
+ "B:dd9b7d85b70be21b6a03": {
+  "action": "ABSTAIN",
+  "market_context": "Choppy range; downtrend from 1.09 then base near 1.00, price back at mid-range with mixed MAs",
+  "entry_zone": [
+   0.99,
+   1.01
+  ],
+  "trigger": "none",
+  "invalidation": "none",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Price sits between MA10/MA20/MA50 with no clear trend; recent bounce off 0.98 lacks confirmation. No edge, staying flat."
+ },
+ "B:aaad57a4f13f521a9db7": {
+  "action": "LONG",
+  "card": "",
+  "market_context": "Uptrend: price above rising MA20/MA50, higher lows since bar 35, reclaiming 1.0 after pullback",
+  "entry_zone": [
+   0.995,
+   1.0
+  ],
+  "trigger": "Hold above 0.995 and break bar 57 high 1.0095",
+  "invalidation": "4h close below 0.985",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Constructive structure with MA stack bullish and recent higher-low sequence; buying shallow pullback into 1.0 with confirmation break."
+ },
+ "B:566f36139a34568c7d48": {
+  "action": "ABSTAIN",
+  "market_context": "Downtrend from 1.04 to 0.97, now bouncing; price below MA50, above MA10/20, momentum recovering but not confirmed.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "4h close above 1.0 with rising volume reclaiming MA50",
+  "invalidation": "Close back below 0.975 breaks the bounce structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Bounce off lows but still under MA50 and prior breakdown zone; no clean confirmation, so wait for reclaim of 1.0 rather than forcing a long."
+ },
+ "B:30439f4d82955fc943a4": {
+  "action": "ABSTAIN",
+  "market_context": "4h downtrend from 1.07 to 1.00, now basing near 1.00 with lower highs; weak bounce, no clear reversal",
+  "entry_zone": [
+   0.995,
+   1.0
+  ],
+  "trigger": "none",
+  "invalidation": "n/a",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Price below MA50, choppy range near 1.00 with no confirmed reversal or breakdown; edge unclear, staying flat."
+ },
+ "B:9bc418e9b2a3492f26ea": {
+  "action": "ABSTAIN",
+  "market_context": "Choppy range around 1.0, mild uptrend in MAs but recent bars fading from 1.01 highs; low conviction.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "none",
+  "invalidation": "n/a",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Price oscillates around 1.0 with no clear breakout; MA stack slightly bullish but momentum stalling. Range-bound chop, no edge."
+ },
+ "B:d870fb589b38110884a0": {
+  "action": "ABSTAIN",
+  "card": "",
+  "market_context": "Uptrend (price>MA20>MA50) but last bar sharp rejection from highs, closing at 1.0; momentum stalling",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Reclaim and hold above 1.005 with bullish close",
+  "invalidation": "Break below 0.985 or continued lower highs",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.35,
+  "rationale": "Strong prior uptrend but final bar shows rejection and close at round 1.0; no clean pullback support yet, so wait for confirmation rather than force entry."
+ },
+ "B:79fe7b9231bc7c2dc5dd": {
+  "action": "ABSTAIN",
+  "market_context": "Choppy range after uptrend; price pinned near 1.0 between MA20/MA50, low volatility, no clear directional edge.",
+  "entry_zone": [
+   0.995,
+   1.0
+  ],
+  "trigger": "none",
+  "invalidation": "n/a",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Price consolidating around MA20/MA50 with contracting range and mixed momentum; no clean breakout or pullback setup, so staying flat is preferred."
+ },
+ "B:585b6f4eb30dfb5fac7b": {
+  "action": "LONG",
+  "card": "",
+  "market_context": "Strong breakout: 4h uptrend with expanding volume, price extended ~13% over 10 bars, now consolidating near highs at 1.0",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Hold above 0.985 and reclaim 1.0 with bullish close",
+  "invalidation": "Close below 0.96 breaks breakout structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.55,
+  "rationale": "Parabolic breakout on huge volume; buying shallow pullback into 0.985-1.0 with tight stop under breakout base. Extended move raises risk, so moderate confidence."
+ },
+ "B:658262bc22fb2633431c": {
+  "action": "ABSTAIN",
+  "market_context": "Strong uptrend but last bar rejected 1.045 high and closed at 1.0, sharp reversal risk after parabolic run",
+  "entry_zone": [
+   0.975,
+   1.0
+  ],
+  "trigger": "Reclaim of 1.01 with volume after pullback holds above MA10",
+  "invalidation": "Close below 0.975 breaks short-term structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.35,
+  "rationale": "Parabolic extension with a large rejection wick at highs; chasing here is poor R:R. Prefer waiting for a pullback to MA10 support or a clean breakout reclaim before committing."
+ },
+ "B:03d7e5a4ece289918f50": {
+  "action": "LONG",
+  "card": "",
+  "market_context": "Uptrend on 4h: price above MA50, consolidating near 1.0 after pullback from 1.04 high; higher lows forming",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish close above 1.0 reclaiming prior swing high",
+  "invalidation": "Close below 0.972 breaks higher-low structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Strong uptrend (MA50 well below price), recent pullback held above 0.97, now basing near 1.0. Reclaim of 1.0 targets prior 1.04 high with defined risk."
+ },
+ "B:fee6030a9fd0a94c771f": {
+  "action": "ABSTAIN",
+  "market_context": "Choppy range; failed push above 1.05, sharp rejection to 1.00, mixed MAs, elevated volatility",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Reclaim of 1.01 with volume after holding 0.985 support",
+  "invalidation": "Break and close below 0.985",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.35,
+  "rationale": "Recent bar rejected from highs closing at 1.00; no clear directional edge, conflicting MAs and whipsaw risk favor waiting for confirmation."
+ },
+ "B:03d5deab5bb8705dd7c8": {
+  "action": "ABSTAIN",
+  "market_context": "Choppy range, price oscillating around 1.0 with no clear trend; recent rejection from 1.04 highs.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "none",
+  "invalidation": "none",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Mixed signals: MA20 above price, MA50 below, recent bars show indecision and failed breakout. No high-probability setup; staying flat."
+ },
+ "B:380b7b3aa0f12365115c": {
+  "action": "ABSTAIN",
+  "market_context": "Choppy range after downtrend; price near 1.0 between MA20 and MA50, low volatility, no clear edge",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "none",
+  "invalidation": "none",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Price consolidating around MA20/MA50 with mixed momentum; no decisive breakout or trend. Waiting for clearer structure."
+ },
+ "B:dc6b5f0f1d72db9f9e6a": {
+  "action": "ABSTAIN",
+  "market_context": "Strong uptrend (price>MA20>MA50) but extended after +10% run; last bars consolidating near highs with fading momentum.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "None: wait for pullback to MA10 and bullish reclaim",
+  "invalidation": "Break below 0.98 or loss of MA20 support",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Trend is up but price is stretched and stalling at highs; no clean pullback entry. Better to wait for a retest of 0.98-0.99 support with a bullish confirmation."
+ },
+ "B:3575f2dfa301fdfab388": {
+  "action": "ABSTAIN",
+  "market_context": "Strong uptrend extended, now choppy consolidation near highs; last bar sharp bounce but below MA20, momentum mixed.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Break and close above 1.005 with volume expansion",
+  "invalidation": "Close below 0.965 breaks consolidation support",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Uptrend intact but price stalled under MA20 after a sharp rejection; no clean edge. Waiting for breakout confirmation or deeper pullback."
+ },
+ "B:21a1e8025f10e4d13aa2": {
+  "action": "ABSTAIN",
+  "market_context": "4h uptrend stalling; price rejected from 1.05 highs, now chopping around MA50 with lower highs and rising volatility",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Reclaim and hold above 1.02 with volume expansion",
+  "invalidation": "Break below 0.98 support",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Recent bars show distribution after failed breakout; price below MA20 and last bar closed weak at 1.0. No clean edge either direction, so wait for confirmation."
+ },
+ "B:73d92f14928941bee82b": {
+  "action": "LONG",
+  "card": "",
+  "market_context": "Choppy range 0.96-1.01, price reclaiming mid-range with rising MAs and mild uptrend bias",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Hold above 0.985 and break 1.005 with volume",
+  "invalidation": "Close below 0.965 breaks range structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.45,
+  "rationale": "MAs stacked up, price near range top after pullback; modest long on breakout confirmation, but range chop keeps conviction low."
+ },
+ "B:7e57629727970e1dee7b": {
+  "action": "ABSTAIN",
+  "card": "",
+  "market_context": "Strong downtrend: price collapsed from ~1.11 to ~1.00, below all MAs; recent bars basing near 1.00 after capitulation.",
+  "entry_zone": [
+   0.99,
+   1.01
+  ],
+  "trigger": "None; wait for reclaim of 1.02 with volume or fresh breakdown below 0.985",
+  "invalidation": "Loss of 0.985 support opens further downside; no confirmed reversal yet",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Downtrend intact but price is oversold and chopping at round-number support; no clean edge either direction, so stand aside."
+ },
+ "B:c072b1201e5d1357ca35": {
+  "action": "ABSTAIN",
+  "market_context": "Strong downtrend: price below MA20/MA50, heavy sell volume, recent sharp drop to 1.0; no basing yet.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish reversal candle closing back above 1.02 with volume",
+  "invalidation": "Break and close below 0.97",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Downtrend intact with high-volume capitulation; no confirmed support or reversal structure. Waiting for a base before risking long."
+ },
+ "B:2cc0a4d9934122b199af": {
+  "action": "ABSTAIN",
+  "market_context": "Downtrend from 1.08 highs, choppy range 0.96-1.02, price at 1.0 near MA20, no clear edge",
+  "entry_zone": [
+   0.99,
+   1.01
+  ],
+  "trigger": "none",
+  "invalidation": "none",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Price consolidating around MA20 after downtrend; mixed signals, no clean breakout or reversal confirmation. Better to wait for structure."
+ },
+ "B:6ea3e0c9cfc13a3d5f3b": {
+  "action": "ABSTAIN",
+  "market_context": "4h downtrend: price below MA20/MA50, sharp -1.7% drop to 1.0, recent lower highs; weak bounce risk.",
+  "entry_zone": [
+   0.99,
+   1.01
+  ],
+  "trigger": "None; wait for reclaim of MA20 ~1.046 with volume",
+  "invalidation": "Break below 0.985 continues downtrend",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Price broke down through MA20/50 and closed at lows; no confirmed reversal or clean support. Shorting into oversold at 1.0 is poor R:R; long lacks confirmation."
+ },
+ "B:869325169d9dfc263a8e": {
+  "action": "LONG",
+  "card": "",
+  "market_context": "Downtrend from 1.06 to 0.96, now basing near 0.97-1.00 with higher lows and reclaim of 1.0",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Hold above 1.00 with follow-through close over 1.005",
+  "invalidation": "Close back below 0.965 breaks the base",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Price reclaimed 1.0 after double-bottom near 0.96-0.97; MA10>MA20 turning up, momentum recovering. Long on breakout confirmation."
+ },
+ "B:ddda9e46b195f5853b94": {
+  "action": "ABSTAIN",
+  "market_context": "Downtrend: price below MA20/MA50 after sharp drop from 1.10 to 0.98; recent bounce off lows, high volatility",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "none",
+  "invalidation": "n/a",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Sharp selloff then weak bounce; price below falling MAs, no clear reversal structure. Long risky, short into support after extended drop. Wait for confirmation."
+ },
+ "B:6c26701f02317545cbee": {
+  "action": "ABSTAIN",
+  "market_context": "Downtrend from 1.15 to ~1.0; now flat consolidation near 1.0 with low volatility, no clear directional edge.",
+  "entry_zone": [
+   0.99,
+   1.01
+  ],
+  "trigger": "none",
+  "invalidation": "none",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 10,
+  "confidence": 0.2,
+  "rationale": "Price stalled at round 1.0 after sharp selloff; MA50 above, weak momentum, no breakout or reversal confirmation. Waiting for structure."
+ },
+ "B:6e6e3ed81d2578b5017b": {
+  "action": "ABSTAIN",
+  "market_context": "Strong downtrend: price below MA20/MA50, lower highs, heavy sell volume; last bar bounced off lows to close at 1.0.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "None; wait for reclaim of 1.03 with volume or fresh breakdown",
+  "invalidation": "N/A",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Downtrend intact but price sits at round-number support after a sharp drop; no clean edge either way. Bounce or breakdown equally likely, so stay flat."
+ },
+ "B:d6a1aa467bb202ad5cce": {
+  "action": "ABSTAIN",
+  "market_context": "Downtrend from 1.22 to 0.92, now basing near 1.0; price below MA50, above MA20, choppy range.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "none",
+  "invalidation": "n/a",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Recovering off lows but still under MA50 with heavy overhead supply; no clean edge, range-bound chop favors waiting."
+ },
+ "B:4df8a48cb49ac8567ded": {
+  "action": "LONG",
+  "card": "",
+  "market_context": "Downtrend from 1.06 to 0.86, then base-building; last bar is a high-volume breakout reclaiming 1.0 above MA10/MA20.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Hold above 0.985 and break last bar high 1.037",
+  "invalidation": "Close back below 0.95 (MA50/base)",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Volume spike breakout off multi-week base, price reclaims 1.0 and MA10/20; pullback entry near breakout level with stop under base."
+ },
+ "C:0f869e36ccfcdcd1ab00": {
+  "action": "ABSTAIN",
+  "card": "S07",
+  "market_context": "Strong downtrend: price fell from 1.23 to 0.99, now bouncing weakly below falling MAs; high volatility, heavy volume.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Wait for sweep of 0.989 low then reclaim/close back above 1.0 with MSS",
+  "invalidation": "Close below 0.985 or bounce fails to reclaim 1.0",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Downtrend intact, no confirmed reversal structure yet; last bar is a sharp selloff. Prefer waiting for liquidity sweep plus MSS rather than forcing a long."
+ },
+ "C:fe73c14de82938d69161": {
+  "action": "ABSTAIN",
+  "card": "S07",
+  "market_context": "Strong downtrend from 1.26 to 1.06; recent bars basing near 1.00 with lower highs, no confirmed reversal structure.",
+  "entry_zone": [
+   0.985,
+   1.005
+  ],
+  "trigger": "4h close back above 1.01 with bullish MSS after sweep of 0.97 low",
+  "invalidation": "Close below 0.96 breaks the base and resumes downtrend",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.35,
+  "rationale": "Downtrend intact, price chopping at lows without confirmed CHoCH or reclaim; no clean edge, so abstain until structure confirms."
+ },
+ "C:2b7623619b6fbb85bc34": {
+  "action": "ABSTAIN",
+  "card": "S16",
+  "market_context": "4h downtrend from 1.12 high, lower highs; price basing near 1.00-1.02 with weak bounce, MA20/50 above",
+  "entry_zone": [
+   0.995,
+   1.02
+  ],
+  "trigger": "Reclaim and close above 1.035 with volume expansion",
+  "invalidation": "Close below 0.985 breaks the base",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Structure is bearish (lower highs, price under MA20/50); bounce is weak and no confirmed reversal or retest setup. Waiting for a clear reclaim or sweep is higher expectancy than forcing a trade."
+ },
+ "C:c5b99ff2fc95737476ac": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend from 1.23 to 0.93, now basing near 0.98-1.00 below falling MA50; recent bounce off lows, choppy range",
+  "entry_zone": [
+   0.965,
+   1.0
+  ],
+  "trigger": "Reclaim and hold above 1.00 with bullish close after retest of 0.97 support",
+  "invalidation": "Close below 0.96 breaks the base and resumes downtrend",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Downtrend intact, price below MA50, no confirmed CHoCH or spring test yet; bounce is unconfirmed so wait for structure rather than force a long."
+ },
+ "C:e7d9ecd115986495950b": {
+  "action": "LONG",
+  "card": "S10",
+  "market_context": "Downtrend from 1.15 to 0.92 base; recent higher lows and reclaim of 1.0 suggest range low spring/accumulation.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Hold above 1.0 and close above 1.002 after retest of breakout",
+  "invalidation": "Close back below 0.97 breaks the higher-low structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Spring at 0.92-0.93 with reclaim of 1.0 and rising MA10; pullback into 0.985-1.0 offers favorable R:R vs chasing the 2.4% bar."
+ },
+ "C:94344a30d17f0c208d36": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "Recovering uptrend: price above rising MA20/MA50 after deep pullback, now consolidating near 1.0 with higher lows.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish close reclaiming 1.005 after holding above MA20",
+  "invalidation": "4h close below 0.955 breaks structure and MA20",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Trend pullback to MA20/MA50 zone with higher lows; buying dip near 0.99 offers better R:R than chasing the 1.02 high."
+ },
+ "C:7df722d75b0f7a0f5c7e": {
+  "action": "ABSTAIN",
+  "card": "S22",
+  "market_context": "4h 宽幅震荡：先冲高至 1.02 后放量急跌至 0.87，随后 V 型收复至 1.0，当前在均线附近反复，方向不明。",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "回踩 0.985-0.99 区域出现看涨吞没或长下影收回",
+  "invalidation": "收盘跌破 0.96 结构支撑",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "急跌后 V 型收复但上方 1.02 阻力未破，MA 交织、波动率高，缺乏清晰结构确认，等待回踩确认再介入更优。"
+ },
+ "C:d1057287bedb7e283b1b": {
+  "action": "ABSTAIN",
+  "card": "S22",
+  "market_context": "4h 宽幅震荡：先冲高至1.08后急跌至0.91，随后V型反弹回1.04，均线走平，波动率高",
+  "entry_zone": [
+   1.02,
+   1.045
+  ],
+  "trigger": "回踩1.02-1.03支撑区并出现看涨吞没/长下影确认",
+  "invalidation": "收盘跌破1.00结构支撑",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "V型反弹后处于前高阻力下方，方向不明；等回踩确认再介入，当前不追高"
+ },
+ "C:0a26a845d6c4aa88e9f5": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h range-bound chop; price back at 1.0 after failed 1.087 push and 0.97 sweep, MAs flat, low conviction",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Reclaim 1.02 with strong close after holding 0.985 support",
+  "invalidation": "4h close below 0.97 sweep low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.3,
+  "rationale": "No clean structure; price mid-range at 1.0 with flat MAs and mixed momentum. Waiting for spring test or clear reclaim rather than forcing a trade."
+ },
+ "C:93d3f1d11ba24499e474": {
+  "action": "ABSTAIN",
+  "card": "S07",
+  "market_context": "Downtrend below MA50, recent sweep of lows then strong reclaim bar; possible liquidity-sweep reversal but unconfirmed.",
+  "entry_zone": [
+   0.99,
+   1.0
+  ],
+  "trigger": "Hold above 1.0 and break last bar high with volume",
+  "invalidation": "Close back below 0.96 sweep low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.35,
+  "rationale": "Price swept lows at 0.9526 then reclaimed 1.0 on high volume, but structure still bearish below MA50; reversal needs confirmation, so abstain."
+ },
+ "C:cbf0741281f441998a08": {
+  "action": "ABSTAIN",
+  "card": "S07",
+  "market_context": "4h downtrend with heavy-volume breakdowns; last bar sharp drop to 0.95 then weak bounce, price below all MAs, high volatility chop",
+  "entry_zone": [
+   0.995,
+   1.005
+  ],
+  "trigger": "none - no confirmed sweep-and-reclaim or MSS yet",
+  "invalidation": "close below 0.947 or failure to reclaim 1.01",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Recent bars show violent two-way swings and repeated failed bounces; no clean structure confirmation. Waiting for a liquidity sweep reclaim or CHoCH before committing."
+ },
+ "C:8a2d67c73362da083e45": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h range after early spike; price chopping 0.96-1.03, now mid-range near 1.0 with fading momentum",
+  "entry_zone": [
+   0.978,
+   0.992
+  ],
+  "trigger": "Reclaim of 0.995 with bullish close after sweep of 0.982 low",
+  "invalidation": "Close below 0.969 breaks range support",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "No clean structural edge; price mid-range, MA cluster flat, recent bars show lower highs. Waiting for spring/test at range low is better than forcing entry."
+ },
+ "C:8e8a5a3e7ac5aa690c1f": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "4h uptrend: higher lows, MA stack rising (ma10>ma20>ma50), price at highs after breakout bar 32",
+  "entry_zone": [
+   0.955,
+   0.972
+  ],
+  "trigger": "Pullback holds above 0.955 and bullish close reclaims 0.972",
+  "invalidation": "4h close below 0.948 breaks structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Trend intact with rising MAs; recent high-volume push to 1.0 favors buying shallow pullback into 0.955-0.972 rather than chasing."
+ },
+ "C:7846d6e5eda7a49e1354": {
+  "action": "ABSTAIN",
+  "card": "S22",
+  "market_context": "4h uptrend (MA stack bullish) but last bar sharp -1.6% rejection from highs; pullback into MA10/MA20 zone, momentum cooling.",
+  "entry_zone": [
+   0.995,
+   1.005
+  ],
+  "trigger": "Bullish reclaim candle closing back above 1.01 after holding MA20",
+  "invalidation": "4h close below 0.985 breaks MA20 structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.35,
+  "rationale": "Trend intact but current bar is a strong rejection with no confirmed support hold; waiting for pullback stabilization rather than forcing entry."
+ },
+ "C:e57af0f17e5e0d27c883": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "4h uptrend: higher highs/lows, price above MA10/20/50, pullback from 1.0128 high holding above rising MAs",
+  "entry_zone": [
+   0.945,
+   0.958
+  ],
+  "trigger": "Bullish rejection candle or reclaim of 0.958 after retest of MA20 zone",
+  "invalidation": "4h close below 0.938 breaks structure and MA20 support",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.58,
+  "rationale": "Trend intact with stacked MAs; recent pullback into 0.945-0.958 support offers favorable R:R continuation entry rather than chasing the 1.0 breakout."
+ },
+ "C:a1cd53a065f260352983": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "4h uptrend: higher lows, price above rising MA50, consolidating near highs after impulse to 1.03",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish close reclaiming 1.0 after holding above MA20/MA50",
+  "invalidation": "4h close below 0.975 breaks structure and MA20",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Trend intact with pullback into MA cluster; buying dip near 0.99 with stop under recent swing low offers decent R:R vs chasing breakout."
+ },
+ "C:0ea197796fbf38e11305": {
+  "action": "ABSTAIN",
+  "card": "S07",
+  "market_context": "4h downtrend: lower highs since 1.16, sharp selloff to 0.98, weak bounce stalling under MA20 ~1.02",
+  "entry_zone": [
+   0.995,
+   1.005
+  ],
+  "trigger": "Reclaim 1.005 with bullish close after sweep of 0.98 low",
+  "invalidation": "Close below 0.978 breaks the sweep low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Downtrend intact, bounce lacks strength and volume; no confirmed CHoCH or reclaim yet, so wait rather than force a long."
+ },
+ "C:e1cd7f5030bb359cb09b": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend from 1.15 to 0.94, now basing 0.94-1.00 below falling MA50; weak bounce, no confirmed reversal",
+  "entry_zone": [
+   0.975,
+   1.0
+  ],
+  "trigger": "Reclaim and close above 1.00 with volume, then hold retest",
+  "invalidation": "Close back below 0.985 after reclaim",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 10,
+  "confidence": 0.35,
+  "rationale": "Deep downtrend, price under MA50, bounce lacks structure confirmation; Spring/CHoCH not yet validated, so wait for reclaim of 1.00 rather than force a long."
+ },
+ "C:5ee363c64bdb6b517ccc": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "Strong downtrend, price far below MA20/50; recent capitulation low then weak bounce, high volatility, no confirmed structure shift.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "None: no confirmed spring/test or CHoCH; wait for reclaim of 1.04 with higher low",
+  "invalidation": "Close below 0.9479 capitulation low resumes downtrend",
+  "stop_atr": 2.0,
+  "target_r": 1.5,
+  "valid_bars": 10,
+  "confidence": 0.2,
+  "rationale": "Downtrend intact, price below all MAs; bounce is corrective. No valid reversal confirmation or clean retest, so no edge forcing a trade."
+ },
+ "C:d945f695918f0b2d8b1e": {
+  "action": "ABSTAIN",
+  "card": "S07",
+  "market_context": "Strong downtrend (ma10<ma20<ma50), heavy-volume capitulation at bar 56 then sharp V-recovery; high volatility, no confirmed structure shift yet.",
+  "entry_zone": [
+   0.96,
+   1.0
+  ],
+  "trigger": "Bullish CHoCH above 1.01 with retest holding",
+  "invalidation": "Close back below 0.90 after sweep",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Downtrend intact; bounce is unconfirmed reversal. Waiting for CHoCH/MSS confirmation rather than chasing the V-recovery."
+ },
+ "C:08074464533bb814d164": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend from 1.31 to 0.85, sharp V-recovery to 1.0; price below falling MAs, high volatility, mixed structure",
+  "entry_zone": [
+   0.98,
+   1.0
+  ],
+  "trigger": "none - wait for spring retest hold or reclaim of MA20",
+  "invalidation": "close below 0.95 breaks recovery structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Deep selloff then sharp bounce; price under MA10/20/50 with wide bars. No clean confirmed structure or retest yet, so no edge forcing a trade."
+ },
+ "C:ff221a0ba2fba7711a0f": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend from 1.09 highs; recent bars basing near 0.95-1.00 with a sharp drop to 1.0, weak bounce, no confirmed reversal.",
+  "entry_zone": [
+   0.94,
+   1.0
+  ],
+  "trigger": "Reclaim and close above 1.0 with volume, then hold retest",
+  "invalidation": "Close below 0.937 swing low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Downtrend intact, last bar closed at 1.0 after heavy selloff; no confirmed CHoCH or spring test yet, so wait for structure confirmation rather than force a long."
+ },
+ "C:7333deadf1d87eaf22df": {
+  "action": "ABSTAIN",
+  "card": "S22",
+  "market_context": "4h uptrend from 0.90 to 1.05, now choppy pullback; price back at 1.0 after a sharp drop to 0.93, mixed structure",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "none: no clean pullback confirmation or BOS retest yet",
+  "invalidation": "close below 0.95 breaks the higher-low structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Trend is up but recent action is a volatile range with a failed 1.05 push and a sharp 0.93 sweep; no clean retest or confirmation, so wait rather than force a trade."
+ },
+ "C:0037197cedaa77eb85c6": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "4h uptrend: higher lows off 0.89, price reclaimed 1.0 after strong impulse to 1.064; now consolidating near highs",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish rejection/close back above 1.0 after pullback holds MA10 ~0.993",
+  "invalidation": "4h close below 0.978 breaks structure and MA10 support",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Trend intact with rising MA20/50; pullback into prior breakout zone offers better R:R than chasing. Await confirmation candle."
+ },
+ "C:0985460ca11fc9f559c9": {
+  "action": "ABSTAIN",
+  "card": "S22",
+  "market_context": "4h 宽幅震荡，先急跌至0.89后V型反弹，现于1.00-1.05区间反复，均线纠缠",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "回踩MA20附近出现看涨吞没或pin bar确认",
+  "invalidation": "收盘跌破0.97结构支撑",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "价格在区间中部，方向不明，回踩未确认，追多风险高；等待结构位确认再入场更优"
+ },
+ "C:e30ad3e52a8f15a267f3": {
+  "action": "ABSTAIN",
+  "card": "S22",
+  "market_context": "4h downtrend from 1.14 highs, price below MA20/MA50, recent bounce stalling near 1.03-1.04; weak momentum, no clear structure.",
+  "entry_zone": [
+   1.0,
+   1.04
+  ],
+  "trigger": "none",
+  "invalidation": "n/a",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Price below MA20/MA50 with lower highs; bounce lacks confirmation and sits mid-range. No clean pullback or reversal signal, so no edge."
+ },
+ "C:ef4c1bf00e5ed964b6e2": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "4h uptrend (MA10>MA20>MA50), pullback from 1.04 high now stabilizing near 0.96-0.97 support",
+  "entry_zone": [
+   0.955,
+   0.975
+  ],
+  "trigger": "Bullish close reclaiming 0.975 after holding above MA20",
+  "invalidation": "Close below 0.945 breaks structure and MA20 support",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Higher lows off 0.91 base, price retraced to MA20/MA50 zone; trend pullback continuation favored if 0.975 reclaimed."
+ },
+ "C:d27a8ba8b9f88ab37e24": {
+  "action": "ABSTAIN",
+  "card": "S22",
+  "market_context": "4h uptrend (higher highs, price above MA50) but last bar sharp -2.9% drop from 1.05 to 1.0, momentum fading",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish reclaim candle closing back above 1.01 after holding MA20 ~1.039 area",
+  "invalidation": "4h close below 0.985 breaks structure and MA20 support",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.35,
+  "rationale": "Uptrend intact but current bar is a strong rejection with elevated volume; no confirmed pullback support yet, so wait for reclaim rather than catch falling knife."
+ },
+ "C:d8392b0342c41663744c": {
+  "action": "LONG",
+  "card": "S07",
+  "market_context": "Downtrend into range low; bar 58-59 swept lows and reclaimed with high volume, potential liquidity sweep reversal.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Hold above 0.985 and reclaim 1.0 with follow-through",
+  "invalidation": "Close back below 0.958 sweep low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.5,
+  "rationale": "Sweep of prior lows at 0.946-0.958 then strong reclaim close near 1.0 on elevated volume suggests failed breakdown; long on retest with stop under sweep low."
+ },
+ "C:b098f3e3b6953ae6f290": {
+  "action": "LONG",
+  "card": "S07",
+  "market_context": "Downtrend into capitulation low, then high-volume sweep and reclaim; reversal attempt off range low.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Hold above 1.0 after sweep of 0.976 low; bullish close confirms MSS",
+  "invalidation": "Close back below 0.976 sweep low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Bars 52-56 swept prior lows on high volume then reclaimed 1.0; liquidity sweep plus reclaim favors reversal toward MA20 near 1.03."
+ },
+ "C:a01e1083cf64af1a2c3b": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend, price below MA20/MA50, recent low sweep to 0.97 then reclaim of 1.0; possible spring but unconfirmed",
+  "entry_zone": [
+   0.985,
+   1.005
+  ],
+  "trigger": "Bullish 4h close back above 1.01 with follow-through off the 0.97 sweep",
+  "invalidation": "4h close below 0.97 spring low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.35,
+  "rationale": "Downtrend intact and reclaim is only one bar; spring needs a higher-low test before entry. Waiting for confirmation avoids catching a falling knife."
+ },
+ "C:53bcfa8a34f6a7722108": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend from 1.10 high, now basing near 1.00 after capitulation; low vol compression, no confirmed reversal",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Reclaim 1.012 close with volume, confirming spring off 0.97 low",
+  "invalidation": "Close below 0.97 breaks the base and resumes downtrend",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Price chopped in tight 0.99-1.02 range after selloff; no clear BOS or CHoCH yet. Waiting for spring confirmation rather than forcing a long into weak structure."
+ },
+ "C:65dbb91b3264a774298a": {
+  "action": "ABSTAIN",
+  "card": "S22",
+  "market_context": "4h uptrend after impulse to 1.066, now sharp pullback below MA10/20, momentum fading; mixed.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish reclaim of 1.0 with strong close after pullback holds",
+  "invalidation": "Close below 0.96 breaks structure and trend",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Pullback into prior breakout zone but no confirmation yet; ret_10 negative and price under MAs, so wait for reclaim rather than force entry."
+ },
+ "C:c8e4673c268b4229d1b9": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "Strong uptrend: higher highs/lows, price above rising MA10/20/50, last bar pushed to 1.0 on high volume.",
+  "entry_zone": [
+   0.975,
+   0.995
+  ],
+  "trigger": "Pullback holds above 0.975 and reclaims 0.99 with bullish close",
+  "invalidation": "4h close below 0.965 breaks trend structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Trend continuation via pullback to prior breakout zone; buying shallow retrace rather than chasing the high-volume push into 1.0."
+ },
+ "C:475f5f9f01d1bd66194a": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "4h uptrend: higher lows, price above MA10/20/50, recent push to 1.02 then shallow pullback holding ~1.00",
+  "entry_zone": [
+   0.995,
+   1.005
+  ],
+  "trigger": "Bullish 4h close reclaiming 1.005 after holding above MA10",
+  "invalidation": "4h close below 0.978 breaks structure and MA support",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Trend pullback into MA cluster/prior breakout zone; buying the retest with defined invalidation beats chasing the 1.02 high."
+ },
+ "C:4d75b40fa914b587016b": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h range 1.00-1.06, recent sharp drop from 1.046 to 1.00, price at range low, no confirmed reversal",
+  "entry_zone": [
+   0.99,
+   1.005
+  ],
+  "trigger": "Bullish reclaim of 1.005 with strong close after sweep of 0.993 low",
+  "invalidation": "Close below 0.985 breaks range support",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.35,
+  "rationale": "Price swept range low but no confirmed spring/test yet; last bar closed weak at 1.00. Waiting for reclaim confirmation rather than forcing a long into falling momentum."
+ },
+ "C:02b69c213d10553d7b8c": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend from 1.05 to 0.99, now basing near 1.00 below ma50; range-bound chop, no clear structure break.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Reclaim and close above 1.01 with volume expansion",
+  "invalidation": "Close below 0.985 spring low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Price consolidating under ma50 after decline; no confirmed spring/test or BOS. Waiting for reclaim confirmation rather than forcing a long."
+ },
+ "C:53869389f48fffd3d6c9": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "Strong uptrend: price above rising MA10/20/50, recent breakout to 1.02, now pulling back to MA10 area.",
+  "entry_zone": [
+   0.995,
+   1.005
+  ],
+  "trigger": "Bullish rejection candle closing back above 1.005 after holding MA10",
+  "invalidation": "4h close below 0.985 breaks MA20 and structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Trend pullback into MA10/prior breakout zone; buying the dip with tight invalidation offers better R:R than chasing the 1.02 high."
+ },
+ "C:1cd9b428e5a638ba3da9": {
+  "action": "ABSTAIN",
+  "card": "S22",
+  "market_context": "4h uptrend (MA10>MA20>MA50) but last bars pull back from 1.048 high to 1.0, momentum fading",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish rejection candle closing back above 1.0 with volume",
+  "invalidation": "4h close below 0.985 breaks structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.35,
+  "rationale": "Trend intact but ret_10 negative and price sitting on MA20; no confirmed reversal candle yet, so wait for trigger rather than force entry."
+ },
+ "C:4a9ce795ff92c49872eb": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend from 1.14 to 0.99, now basing near 1.00 with lower highs; weak bounce, no confirmed reversal",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Reclaim 1.01 with strong close after spring test holds above 0.99",
+  "invalidation": "Close below 0.985 breaks the base",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Downtrend intact, price stalling at lows without clear spring/test confirmation or bullish structure shift; waiting for reclaim to avoid catching a falling knife."
+ },
+ "C:33807db95329f41575d0": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend from 1.10 to 0.96, now basing 0.96-1.01; price mid-range at 1.0, no clear edge",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Reclaim 1.005 with volume, or spring below 0.962 then close back above",
+  "invalidation": "4h close below 0.962 breaks range floor",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.3,
+  "rationale": "Range-bound chop between 0.96-1.01; price at mid-range offers poor R:R. Waiting for spring at range low or breakout reclaim is higher expectancy than forcing here."
+ },
+ "C:751be87194d032df5eaf": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h range-bound chop; price oscillates around 1.0 with no clear trend, recent bars show failed upside push and weak close.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Reclaim of 1.0 with bullish close after sweep of 0.982 low",
+  "invalidation": "Close below 0.978 breaks range support",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 8,
+  "confidence": 0.3,
+  "rationale": "No confirmed structure; price mid-range with mixed MAs and weak momentum. Waiting for spring/test at range low is higher quality than forcing entry now."
+ },
+ "C:5d183f262aaf123737d4": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend: lower highs, price below MA20/MA50, last bar heavy-volume selloff to new lows near 1.0",
+  "entry_zone": [
+   0.995,
+   1.005
+  ],
+  "trigger": "Bullish reclaim of 1.005 with volume, forming spring/test above prior low",
+  "invalidation": "Close below 0.99 breaks the spring low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Downtrend intact and last bar is a strong bearish close; no confirmed reversal structure yet. Waiting for a spring/test reclaim rather than forcing a long into weakness."
+ },
+ "C:46d5b3d1561db080bdb6": {
+  "action": "ABSTAIN",
+  "card": "S07",
+  "market_context": "Strong downtrend: price down ~30% over 60 bars, MA10<MA20<MA50, last bar closed at session low near 1.0 with elevated volume.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "None; no confirmed sweep-and-reclaim or bullish CHoCH yet",
+  "invalidation": "A close below 0.97 confirms continuation lower",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.2,
+  "rationale": "Persistent downtrend with heavy sell volume and no reversal structure; shorting into a fresh low is late, longing lacks confirmation. Wait for sweep+reclaim."
+ },
+ "C:5480adfb7d190b3f0d58": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend from 1.24 to 0.94, now basing near 0.95-1.00; price back at 1.0, MA20 flat, low vol.",
+  "entry_zone": [
+   0.96,
+   1.0
+  ],
+  "trigger": "Reclaim and hold above 1.01 with volume, confirming spring off 0.94 low",
+  "invalidation": "Close below 0.935 breaks the base and resumes downtrend",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 10,
+  "confidence": 0.35,
+  "rationale": "Downtrend still dominant (MA50 above price); base is unconfirmed and price sits at resistance 1.0. No clean trigger yet, so wait."
+ },
+ "C:88d31dfc6661e30b1b70": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "Strong uptrend: higher highs/lows, price above rising MA10/20/50; last bar sharp pullback into prior breakout zone.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish rejection/close back above 1.0 after holding 0.985 support",
+  "invalidation": "4h close below 0.975 breaks structure and pullback thesis",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.55,
+  "rationale": "Trend pullback into prior breakout/MA support; buying the dip with confirmation beats chasing the extended move."
+ },
+ "C:f9b78b3d5e7d7f4f3535": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "4h uptrend: higher highs/lows, price above MA10/20/50, recent pullback to 0.97-0.99 holding above rising MAs",
+  "entry_zone": [
+   0.978,
+   0.996
+  ],
+  "trigger": "Bullish close reclaiming 1.00 after holding MA10 support",
+  "invalidation": "4h close below 0.965 breaks structure and MA support",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.58,
+  "rationale": "Trend intact with pullback into MA10/prior breakout zone; buying the dip with defined invalidation beats chasing the 1.02 high."
+ },
+ "C:f8a0d87e6cd8ab8985cb": {
+  "action": "LONG",
+  "card": "S12",
+  "market_context": "4h downtrend basing; last bar strong bullish SOS reclaiming MAs, vol expanding",
+  "entry_zone": [
+   0.99,
+   1.0
+  ],
+  "trigger": "Hold above 0.99 and break 1.036 local high",
+  "invalidation": "Close back below 0.945 base low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Price reclaimed MA10/20 after deep selloff; last bar +5% SOS on high volume suggests accumulation; buy shallow LPS retest rather than chase."
+ },
+ "C:95d2a3297a04ce44df64": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "Uptrend: higher lows, price above rising MA20/MA50, fresh breakout to new highs on strong volume.",
+  "entry_zone": [
+   0.955,
+   0.985
+  ],
+  "trigger": "Pullback holds above 0.955 and reclaims 0.975 with bullish close",
+  "invalidation": "4h close below 0.945 breaks structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Strong impulse to 1.0 on high volume; buying shallow pullback into prior breakout zone aligns with trend continuation, better R:R than chasing."
+ },
+ "C:d871d3e973da01e6b37a": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "Uptrend: higher lows, price above rising MA50, consolidating near highs after impulse to 1.01",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish rejection/close back above 1.0 after pullback holds above MA20",
+  "invalidation": "4h close below 0.972 (recent swing low)",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Trend intact with MA50 rising; pullback into 0.985-1.0 support zone offers better R:R than chasing the 1.01 high. Wait for confirmation candle."
+ },
+ "C:94b169cec02e9c4cbedc": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend from 1.07 to 0.98, now basing near 0.99-1.00 below falling MA50; range/consolidation, low vol.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Reclaim and close above 1.01 with volume expansion",
+  "invalidation": "Close below 0.978 breaks the base low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 10,
+  "confidence": 0.35,
+  "rationale": "Price is chopping under MA50 with no confirmed spring or BOS; structure unclear, so no edge. Wait for a reclaim of 1.01 or a sweep of 0.978."
+ },
+ "C:60f6e840b8fd1203d5b1": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend from 1.09 to 0.97, now basing 0.98-1.03; price mid-range at 1.00, MA20 flat, low vol",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Reclaim of 1.005 with volume after spring test of 0.98",
+  "invalidation": "Close below 0.972 range low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 10,
+  "confidence": 0.35,
+  "rationale": "Range-bound chop, price mid-range not at edge; no clean spring or BOS confirmation yet, so no edge forcing a trade."
+ },
+ "C:5d726899131b8bd3e8d3": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "4h uptrend: higher lows off 0.94, price reclaimed 1.0 after pullback; MA10>MA20>MA50, mild consolidation near highs",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish rejection/close back above 0.995 after shallow pullback holds MA10",
+  "invalidation": "4h close below 0.965 breaks higher-low structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Trend intact with stacked MAs and higher lows; buying pullback into 0.985-1.0 offers better R:R than chasing the 1.01 high."
+ },
+ "C:d4d9809d7a6a98599972": {
+  "action": "ABSTAIN",
+  "card": "S22",
+  "market_context": "4h downtrend (price below ma50), recent bounce off lows into ma20/ma50 resistance; momentum up but at supply.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Wait for pullback to 0.985-1.0 holding above ma10 then bullish reclaim",
+  "invalidation": "Close below 0.972 recent swing low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 10,
+  "confidence": 0.35,
+  "rationale": "Bounce is counter-trend into ma50 resistance; no clean BOS or retest confirmation. Long only on pullback hold, otherwise stay flat."
+ },
+ "C:6966a47fe71eb84201da": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend from 1.07 to 0.99, now basing near 1.00-1.03 below falling MA50; weak bounce, no confirmed reversal.",
+  "entry_zone": [
+   0.995,
+   1.005
+  ],
+  "trigger": "Reclaim 1.01 with strong close after holding 0.99 spring low",
+  "invalidation": "Close below 0.989 breaks the base",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Price is chopping at range lows under MA50 with no CHoCH or MSS confirmation; long is premature and short into support is poor R:R. Wait for structure."
+ },
+ "C:2486682266b8eebe97cc": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h 宽幅震荡，价格自 0.955 低点反弹后于 0.98-1.01 区间反复，均线走平，无明确趋势",
+  "entry_zone": [
+   0.978,
+   0.99
+  ],
+  "trigger": "区间下沿假跌破收回并出现看涨确认K线",
+  "invalidation": "收盘跌破0.977前低",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "结构为区间震荡，无BOS/CHoCH确认，反弹力度弱且量能一般，缺乏高胜率入场信号，选择观望"
+ },
+ "C:c1f29f041849eac75d02": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "Uptrend: higher lows, price above MA20/MA50, recent push to 1.02 then pullback to 1.00",
+  "entry_zone": [
+   0.995,
+   1.002
+  ],
+  "trigger": "Bullish rejection/close back above 1.005 after holding 1.00 support",
+  "invalidation": "4h close below 0.985 breaks structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Trend intact with MA stack up; pullback into prior breakout zone ~1.00 offers favorable R:R if support holds."
+ },
+ "C:d344ce5c54018776e586": {
+  "action": "ABSTAIN",
+  "card": "S16",
+  "market_context": "4h uptrend stalled into tight range near 1.00-1.02; lower highs, MA20/50 flat, low vol compression",
+  "entry_zone": [
+   0.995,
+   1.0
+  ],
+  "trigger": "none - no confirmed rejection or breakout",
+  "invalidation": "range resolves with close beyond 0.99 or 1.03",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Price chopping between 0.99-1.03 with declining momentum and no clean structural signal; both breakout and reversal unconfirmed, so wait."
+ },
+ "C:1a699a27f1054093938f": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "Strong impulsive uptrend (ret_10 +13%, MA stack bullish) after breakout; now consolidating near highs, slight pullback risk.",
+  "entry_zone": [
+   0.965,
+   0.985
+  ],
+  "trigger": "Bullish 4h close reclaiming 0.985 after shallow pullback holds above 0.96",
+  "invalidation": "4h close below 0.955 breaks structure and momentum",
+  "stop_atr": 1.5,
+  "target_r": 2.5,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Trend continuation via pullback into prior breakout zone; MA10/20 stacked bullish, volume expansion on breakout supports upside continuation."
+ },
+ "C:764e30d50d6f71c4248f": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "Strong uptrend: price above rising MA10/20/50, higher highs; last bar pulled back to 1.0 after spike to 1.045.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish rejection/close back above 1.0 after holding MA10 ~0.99",
+  "invalidation": "4h close below 0.975 breaks MA10 and structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.55,
+  "rationale": "Trend pullback into MA10/prior breakout zone after strong impulse; buying the dip with defined invalidation offers better R:R than chasing highs."
+ },
+ "C:90effb1f32994f8546c9": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "Uptrend: higher highs/lows, price above MA50, pullback to MA10/MA20 after peak near 1.03",
+  "entry_zone": [
+   0.975,
+   0.995
+  ],
+  "trigger": "Bullish close reclaiming 0.99 after holding MA20 support",
+  "invalidation": "4h close below 0.962",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Trend intact above MA50; pullback into MA10/MA20 zone offers better R:R than chasing; wait for reclaim confirmation."
+ },
+ "C:a3543ffac3e24554ccd3": {
+  "action": "ABSTAIN",
+  "card": "S22",
+  "market_context": "4h uptrend then pullback; last bar sharp drop -2.5% closing at 1.0, below MA10/MA50, momentum weakening",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish reclaim of 1.02 with strong close after holding 0.985 support",
+  "invalidation": "4h close below 0.985 breaks structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.35,
+  "rationale": "Trend pullback setup possible but last bar is a strong bearish impulse closing at lows; no confirmation yet, so wait for reclaim rather than force entry."
+ },
+ "C:181abd3aca0923adc44e": {
+  "action": "ABSTAIN",
+  "card": "S16",
+  "market_context": "4h range-bound chop between 0.95-1.04; last bar sharp rejection from 1.013 back to 0.984, momentum fading",
+  "entry_zone": [
+   0.978,
+   0.992
+  ],
+  "trigger": "Reclaim 0.995 close with volume, confirming range-low support holds",
+  "invalidation": "Close below 0.972 breaks the recent higher-low structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Price rejected 1.013 and dumped to 0.984; no clean BOS or CHoCH, mid-range chop. Waiting for support confirmation rather than forcing a trade."
+ },
+ "C:ef8093f98c5fbb18366f": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h range after downtrend; price near 1.0 mid-range, MA50 above, choppy chop with no clear edge",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "none - no confirmed spring/test or BOS; wait for reclaim of 1.005 with volume",
+  "invalidation": "close below 0.966 breaks range low",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 10,
+  "confidence": 0.3,
+  "rationale": "Price oscillates around 1.0 between 0.966-1.05; MA50 above price, mixed momentum. No clean structural trigger, so abstain rather than force a trade."
+ },
+ "C:61858343f9032582b5ba": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "Strong uptrend: price up ~10% over 10 bars, MA10>MA20>MA50 stacked, now consolidating near highs after impulse.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish rejection/engulfing off 0.99-1.00 support with hold above MA10",
+  "invalidation": "4h close below 0.975 breaks structure and MA10 support",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Trend pullback into prior breakout zone (~0.99) after strong impulse; stacked MAs favor continuation, but momentum stalling so wait for confirmation."
+ },
+ "C:09d020b6fd9a3fdb395f": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "4h uptrend: higher lows since b6, strong impulse b40-43, now consolidating near highs above rising MA50",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish close reclaiming 1.0 after holding above 0.97 pullback low",
+  "invalidation": "4h close below 0.965 breaks structure and MA10 support",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Trend intact with MA50 rising and price holding above prior breakout zone; pullback to 0.97-1.0 offers trend-continuation entry with defined invalidation."
+ },
+ "C:8f6a491187e06eae0322": {
+  "action": "ABSTAIN",
+  "card": "S22",
+  "market_context": "4h uptrend cooling: price rejected 1.05, fell to 0.96, now rebounding near 1.0 below MA20; choppy range, no clean setup.",
+  "entry_zone": [
+   0.975,
+   1.0
+  ],
+  "trigger": "Reclaim and close above 1.02 with volume expansion",
+  "invalidation": "Close below 0.955 breaks the higher-low structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Pullback into MA50 zone but momentum weak and price under MA20; no confirmed reversal or BOS, so wait for reclaim rather than force a long."
+ },
+ "C:bf68ea588d7b79d3e299": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "4h uptrend: higher lows off 0.96, price reclaiming 1.0 after pullback; MA10>MA20, low vol compression near highs",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish close reclaiming 1.0 after holding 0.985 support",
+  "invalidation": "4h close below 0.965 breaks higher-low structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Trend pullback to MA cluster with higher-low structure intact; buying retest of 1.0 with tight stop under 0.965 gives favorable R:R."
+ },
+ "C:7dc87b5405f283baa523": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend from 1.13 to 0.96, now basing near 1.00 below falling MAs; weak bounce, no confirmed reversal",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Reclaim and hold above 1.015 with higher low",
+  "invalidation": "Close below 0.985 spring low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Downtrend intact, price under MA20/50; base near 1.00 unconfirmed. No clean CHoCH or spring test yet, so wait rather than force a long."
+ },
+ "C:2bcb987f930fc029487f": {
+  "action": "ABSTAIN",
+  "card": "S07",
+  "market_context": "Strong downtrend: lower highs/lows, price below MA20/MA50, heavy sell volume; last bar sharp drop to 1.0.",
+  "entry_zone": [
+   0.995,
+   1.005
+  ],
+  "trigger": "None: no confirmed sweep-and-reclaim or MSS yet",
+  "invalidation": "A close below 0.99 extends downtrend; no reclaim of 1.02",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Downtrend intact with high-volume breakdown; no bullish CHoCH or liquidity sweep reclaim. Chasing short into support at 1.0 is poor R:R, so wait for confirmation."
+ },
+ "C:fe6acd45b06cd8797aaf": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend below MA50, recent sweep of lows at 0.966 then recovery; price back at 1.0 pivot, choppy range",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Reclaim 1.005 with strong close after holding 0.985 support",
+  "invalidation": "Close below 0.966 spring low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Spring low 0.966 swept and reclaimed but price stalled at 1.0 with MA50 overhead; no confirmed MSS, so wait for structure confirmation rather than force entry."
+ },
+ "C:c9f7507581529bd180b2": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend: lower highs, price below MA20/MA50, last bar heavy-volume flush to 0.988 then close back at 1.0",
+  "entry_zone": [
+   0.995,
+   1.005
+  ],
+  "trigger": "Reclaim 1.01 with bullish close and hold above swept low",
+  "invalidation": "Close below 0.988 swept low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.35,
+  "rationale": "Possible spring at range low but no confirmed reclaim/test yet; downtrend intact and momentum negative, so wait for structure confirmation rather than catching the knife."
+ },
+ "C:2fcbb82ee0b78cbb2fb1": {
+  "action": "LONG",
+  "card": "S10",
+  "market_context": "4h downtrend into range low; bar29 swept lows then reclaimed, now strong close back above 1.0",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Hold above 0.985 and reclaim 1.0 with follow-through",
+  "invalidation": "Close back below 0.96 spring low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Spring below range low (b29) followed by reclaim and strong momentum close; MA10/20 turning up, targeting range mid/upper."
+ },
+ "C:4a7c31d366b2b4fb380e": {
+  "action": "ABSTAIN",
+  "card": "S07",
+  "market_context": "4h downtrend after sharp selloff; price basing near 0.98-1.00 below falling MAs, high-volume capitulation bar.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Reclaim and close above 1.00 with follow-through",
+  "invalidation": "Close below 0.969 sweep low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Downtrend intact, price below MA20/50; bounce off lows lacks confirmed CHoCH/MSS. Waiting for structure shift rather than forcing a long."
+ },
+ "C:43fb930668a27207df5b": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "Downtrend from 1.15 to ~1.0, now basing near 1.0 with tight compression and declining volume; no confirmed reversal yet.",
+  "entry_zone": [
+   0.985,
+   1.005
+  ],
+  "trigger": "Reclaim and close above 1.01 with rising volume after holding 0.99",
+  "invalidation": "Close below 0.985 breaks the base and resumes downtrend",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 10,
+  "confidence": 0.35,
+  "rationale": "Price is compressed at lows after a sharp drop; no CHoCH or spring confirmation yet, so waiting for a reclaim rather than forcing a long."
+ },
+ "C:8e10b0c4fd5429f578a8": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend: lower highs/lows, price below MA20/MA50, recent high-volume selloff; last bars basing near 1.00-1.02",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Reclaim 1.02 with strong close after spring test holds above 0.97",
+  "invalidation": "Close below 0.97 breaks the base and resumes downtrend",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Downtrend intact and no confirmed CHoCH or spring test yet; base is unproven, so wait for reclaim rather than force a long."
+ },
+ "C:7b50e6b159ea7b2c2486": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend from 1.22 to 0.92, now basing 0.95-1.03; last bar rejected 1.02, momentum fading",
+  "entry_zone": [
+   0.975,
+   0.995
+  ],
+  "trigger": "Bullish reclaim of 1.00 with strong close after holding 0.97 support",
+  "invalidation": "4h close below 0.955 breaks the base",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Downtrend still dominant (ma50 1.047 above price); range base unconfirmed, no clean spring test yet. Waiting for structure confirmation rather than forcing a long."
+ },
+ "C:2163fb9f57218238ae8b": {
+  "action": "LONG",
+  "card": "S14",
+  "market_context": "4h downtrend bottomed near 0.86-0.88, then strong reclaim; last bar +4.3% breaks above 0.95-0.96 supply, momentum turning up.",
+  "entry_zone": [
+   0.955,
+   0.985
+  ],
+  "trigger": "Hold above 0.95 breakout level and reclaim 0.97-0.98 on retest",
+  "invalidation": "Close back below 0.945 (breakout fails, back in range)",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Breakout retest of 0.95-0.96 supply after basing; MA10>MA20 turning up. Wait for shallow pullback confirmation rather than chasing the +4.3% bar."
+ },
+ "D:e78c2f5c084d84b0efc8": {
+  "action": "ABSTAIN",
+  "card": "S07",
+  "market_context": "Strong downtrend: price fell from 1.23 to 0.99, now bouncing weakly near 1.0; MA stack bearish, high volatility.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Wait for sweep of 0.989 low then reclaim with bullish MSS",
+  "invalidation": "Close below 0.985 without reclaim",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Downtrend intact and last bar is a sharp selloff; no confirmed reversal structure yet. A liquidity sweep plus MSS is needed before long; otherwise stay flat."
+ },
+ "D:01cd6e781b3bd1867ac4": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "Strong downtrend from 1.26 to 1.06; recent bars basing near 1.00 with lower highs, no confirmed reversal.",
+  "entry_zone": [
+   0.98,
+   1.01
+  ],
+  "trigger": "Reclaim and close above 1.02 with volume expansion",
+  "invalidation": "Close below 0.97 breaks the base",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.3,
+  "rationale": "Downtrend intact, price chopping at lows without a confirmed spring or CHoCH; waiting for structure shift rather than forcing a long."
+ },
+ "D:e244c1372e52754db3f5": {
+  "action": "ABSTAIN",
+  "card": "S16",
+  "market_context": "4h downtrend from 1.12 high, price basing near 1.00-1.02 after selloff; lower highs, MA20/50 above price, weak bounce.",
+  "entry_zone": [
+   0.995,
+   1.005
+  ],
+  "trigger": "Reclaim 1.02 with strong close after sweep of 0.99 low",
+  "invalidation": "Close below 0.985 breaks the base",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Downtrend intact, price mid-range with no clear CHoCH or confirmed sweep; bounce lacks volume confirmation. Waiting for structure shift rather than forcing a long."
+ },
+ "D:78ad914a15cc36b2517f": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend from 1.23 to 0.93, now basing 0.96-1.02; last bar strong bounce to 1.0, still below ma50 1.057",
+  "entry_zone": [
+   0.965,
+   1.0
+  ],
+  "trigger": "Reclaim and hold above 1.005 with higher low above 0.96",
+  "invalidation": "Close below 0.955 breaks the base low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Downtrend intact, no confirmed CHoCH or spring test yet; bounce is unconfirmed, so wait for structure rather than force a long."
+ },
+ "D:f3ed802ef0410d760a3b": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend (price below ma50), recent low sweep at 0.92 then recovery; now testing 1.0 resistance, choppy range",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "none - no confirmed spring test or breakout retest yet",
+  "invalidation": "close back below 0.96 breaks recovery structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Price rebounded off 0.92 sweep but sits at 1.0 resistance under falling ma50; no clean confirmation of spring test or breakout retest, so wait."
+ },
+ "D:7c4cc8e3506a0dcf9eed": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "4h uptrend: price above rising MA20/MA50, pullback from 1.02 high holding above MA20, higher lows forming",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish close reclaiming 1.0 after holding above MA20",
+  "invalidation": "4h close below 0.965 breaks structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Trend intact (MA20>MA50), recent pullback to MA20 zone with higher lows; buying retest of 1.0 with tight stop under structure gives favorable R:R."
+ },
+ "D:ea1808117ca5226372d9": {
+  "action": "ABSTAIN",
+  "card": "S22",
+  "market_context": "4h 宽幅震荡：从 0.87 低点强势反弹至 1.02 后回落，价格在 0.97-1.00 区间盘整，均线走平，方向不明。",
+  "entry_zone": [
+   0.96,
+   0.98
+  ],
+  "trigger": "等待回踩 0.96 支撑并出现看涨吞没或 pin bar 确认",
+  "invalidation": "4h 收盘跌破 0.945 结构支撑",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "反弹后动能减弱，价格在均线附近震荡，无清晰 BOS 或回抽确认，追多风险高，等待回踩确认更优。"
+ },
+ "D:382cf0ea6ac243ea5210": {
+  "action": "ABSTAIN",
+  "card": "S22",
+  "market_context": "4h chop: sharp drop to 0.91 then V-recovery to 1.06, now rejected back to 1.0; range-bound, no clean trend",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish reclaim of 1.0 with close above prior bar high",
+  "invalidation": "Close below 0.96 breaks recovery structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Price sits mid-range after failed 1.06 push; MA50 flat and momentum mixed, so no edge. Waiting for a clean pullback hold or reclaim before committing."
+ },
+ "D:e0d0d53b5a16f84c9a0c": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h range chop 0.97-1.09, price mid-range near flat MAs, no clear trend or edge",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "none - wait for spring at range low with reclaim",
+  "invalidation": "range breaks down below 0.97",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 10,
+  "confidence": 0.2,
+  "rationale": "Price sits mid-range with flat MAs and no directional structure; no high-probability setup, abstain."
+ },
+ "D:daac51a9e80cef169482": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "Downtrend below MA50, recent capitulation low then strong reclaim bar; possible spring but unconfirmed, high volatility.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Hold above 1.0 and reclaim prior bar high with volume",
+  "invalidation": "Close back below 0.96 spring low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.35,
+  "rationale": "Price swept lows at 0.952 then reclaimed 1.0, hinting spring, but trend still down and structure unconfirmed; wait for retest confirmation."
+ },
+ "D:a06622209bd56d70747f": {
+  "action": "ABSTAIN",
+  "card": "S07",
+  "market_context": "4h downtrend with heavy-volume breakdowns; price basing near 1.00 after a sweep of lows, but no confirmed reversal structure yet.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish MSS close above 1.035 with follow-through",
+  "invalidation": "Close below 0.95 sweep low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Recent bars show a liquidity sweep near 0.95 then recovery, but structure remains lower-highs and MA cluster overhead; no confirmed CHoCH/MSS, so wait rather than force a long."
+ },
+ "D:54255df0d2acb3d1a14f": {
+  "action": "ABSTAIN",
+  "card": "S22",
+  "market_context": "4h range-bound chop after early drop; price oscillating around 1.0 with flat MAs, no clear trend",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "none - no confirmed structure break or clean pullback setup",
+  "invalidation": "n/a",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 10,
+  "confidence": 0.3,
+  "rationale": "Price sits mid-range near MA cluster with contracting volatility and no BOS/CHoCH; neither trend continuation nor reversal is confirmed, so no edge."
+ },
+ "D:0e6b371cc5e07cc53e14": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "4h uptrend: higher lows, price above rising MA10/20/50, recent push to 1.0 after consolidation",
+  "entry_zone": [
+   0.958,
+   0.972
+  ],
+  "trigger": "Pullback holds above MA10/0.96 and prints bullish reclaim candle",
+  "invalidation": "4h close below 0.948 breaks structure and MA20",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Trend intact with stacked MAs and higher lows; buying shallow pullback into 0.96-0.97 support offers better R:R than chasing the 1.0 high."
+ },
+ "D:e5c39b63bea19eb403d8": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "4h uptrend (MA10>MA20>MA50), price pulled back from 1.03 high to 1.00 near MA20; last bar weak but trend intact",
+  "entry_zone": [
+   0.995,
+   1.005
+  ],
+  "trigger": "Bullish reclaim candle closing back above 1.01 after holding MA20",
+  "invalidation": "4h close below 0.985 breaks MA20 and structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Higher highs/lows with rising MAs; pullback into MA20/round 1.00 offers trend-continuation entry with defined invalidation below structure."
+ },
+ "D:f397189d9725ed24e9ea": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "4h uptrend: higher highs/lows, price above MA10/20/50, recent pullback from 1.0 high holding above MA20",
+  "entry_zone": [
+   0.945,
+   0.958
+  ],
+  "trigger": "Bullish rejection/engulfing off 0.95 support with close back above 0.958",
+  "invalidation": "4h close below 0.938 breaks structure and MA20",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Trend intact with pullback into MA20/structure zone; buying the dip offers better R:R than chasing the 1.0 breakout high."
+ },
+ "D:2289b4c0be86a9f37645": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "4h uptrend: higher highs/lows, price above MA50, consolidating near highs after impulse",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish close reclaiming 1.0 after pullback holds above MA20",
+  "invalidation": "4h close below 0.975 breaks structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Trend intact above rising MA50; recent pullback to 0.96-0.98 held, retest of breakout zone offers favorable R:R vs chasing highs."
+ },
+ "D:09b2337cf7e91415b659": {
+  "action": "ABSTAIN",
+  "card": "S07",
+  "market_context": "4h downtrend from 1.16 to 0.98, now basing near 1.00-1.03 below falling MAs; weak bounce, no confirmed reversal.",
+  "entry_zone": [
+   0.995,
+   1.005
+  ],
+  "trigger": "Reclaim 1.005 with bullish close and higher low",
+  "invalidation": "Close below 0.985 breaks the base",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Downtrend intact, price below MA20/MA50; bounce lacks structure confirmation. Waiting for a clear sweep-and-reclaim or CHoCH before committing."
+ },
+ "D:b74c33cb81c3fca93c53": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend after capitulation bar 48; price basing near 1.00-1.05, MA50 above, low vol chop",
+  "entry_zone": [
+   0.985,
+   1.005
+  ],
+  "trigger": "Reclaim 1.005 with strong close after spring test of 0.94 low",
+  "invalidation": "Close below 0.937 spring low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Heavy selloff then range; no confirmed CHoCH or spring test yet. Structure still bearish (MA50>price), so wait for reclaim confirmation rather than force entry."
+ },
+ "D:22a3400177d87d1ee69d": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "Strong downtrend, price collapsed from 1.25 to 1.00; last bars basing near 1.03-1.04 with high volume capitulation.",
+  "entry_zone": [
+   0.99,
+   1.01
+  ],
+  "trigger": "Reclaim and hold above 1.04 with bullish confirmation bar",
+  "invalidation": "Close below 0.985 breaks the base",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Downtrend intact, MA stack bearish; only a nascent base. No confirmed CHoCH or spring test yet, so wait for structure rather than force a long."
+ },
+ "D:40895c3029d069000924": {
+  "action": "ABSTAIN",
+  "market_context": "Strong downtrend: price fell from ~1.5 to ~0.9, now bouncing off lows near 1.0; high volatility, bearish MA stack.",
+  "entry_zone": [
+   0.96,
+   1.0
+  ],
+  "trigger": "none",
+  "invalidation": "none",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.2,
+  "rationale": "Deep downtrend with violent volatility; bounce is unconfirmed and no clean structure retest. Risk of continuation too high to force a long or short."
+ },
+ "D:d42867ea5c58edc9f793": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend from 1.33 to 0.85, now basing 0.96-1.11 below falling MAs; recent bounce stalling at 1.06-1.11",
+  "entry_zone": [
+   1.02,
+   1.06
+  ],
+  "trigger": "Reclaim 1.07 with strong close after higher low holds above 1.00",
+  "invalidation": "Close below 0.985 breaks the base and resumes downtrend",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Downtrend intact, price below MA20/50; bounce is corrective. No confirmed CHoCH or spring test yet, so wait for structure rather than force a long."
+ },
+ "D:fa4654ee4bd1076132b9": {
+  "action": "ABSTAIN",
+  "card": "S07",
+  "market_context": "4h downtrend from 1.09 highs; last bar sharp -2.7% selloff to 1.00, below MA10/20, weak bounce structure",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Reclaim of 1.00 with bullish close and higher low above 0.958",
+  "invalidation": "Close below 0.9378 sweep low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.32,
+  "rationale": "Selloff into prior support 0.958-1.00 but no confirmed sweep/reclaim yet; momentum still down, so wait for structure rather than force a long."
+ },
+ "D:032e63b9fe2502a70913": {
+  "action": "ABSTAIN",
+  "card": "S22",
+  "market_context": "4h uptrend (higher lows, price above MA20) but last bar rejected 1.0 and closed weak; pullback in progress, no confirmed support yet.",
+  "entry_zone": [
+   0.955,
+   0.975
+  ],
+  "trigger": "Bullish rejection candle closing back above 0.975 after retest of 0.96 support",
+  "invalidation": "4h close below 0.95 breaks the higher-low structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Trend intact but current bar shows rejection from 1.0 with heavy volume; waiting for pullback support confirmation rather than forcing entry."
+ },
+ "D:c76f280af8c44fbf2d70": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "4h uptrend: higher lows off 0.89, price reclaimed 1.0 after pullback; ma20<ma50 but rising, momentum up.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Hold above 0.985 and reclaim 1.0 with bullish close",
+  "invalidation": "4h close below 0.975 breaks pullback structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Trend pullback into prior breakout zone near 0.985-1.0; higher-low structure intact, targeting retest of 1.035 swing high."
+ },
+ "D:eab5c48134fbeab239c4": {
+  "action": "ABSTAIN",
+  "card": "S22",
+  "market_context": "4h 宽幅震荡，先急跌至 0.89 后 V 型收复，现价回到 1.0 附近，均线纠缠、方向不明",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "回踩 0.99 附近企稳并出现看涨吞没或 pin bar 再考虑做多",
+  "invalidation": "收盘跌破 0.97 则多头结构失效",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "价格在 0.89-1.08 区间反复，无清晰 BOS 或回抽确认，追多追空风险回报均不佳，等待回踩确认更优。"
+ },
+ "D:270482d61e1e8ffd8f66": {
+  "action": "ABSTAIN",
+  "card": "S22",
+  "market_context": "4h uptrend stalled; price rolled over from 1.14 highs into a lower-high downtrend, now sitting on 1.00 support with MA10 below MA20/50.",
+  "entry_zone": [
+   0.99,
+   1.01
+  ],
+  "trigger": "Bullish reclaim of 1.02 with strong close above MA10",
+  "invalidation": "4h close below 0.985 breaks the range floor",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Downtrend from highs, price at support but no confirmed reversal signal; waiting for reclaim confirmation rather than forcing a long into falling structure."
+ },
+ "D:e2ddcbc1b9fa97941203": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "4h uptrend (MA10>MA20>MA50), pullback from 1.04 high now stabilizing near 0.92-0.97 support; last bar strong recovery to 1.0",
+  "entry_zone": [
+   0.955,
+   0.995
+  ],
+  "trigger": "Hold above 0.95 and reclaim 1.00 with bullish close",
+  "invalidation": "4h close below 0.92 breaks structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Higher lows off 0.90 sweep, price back above MA20; pullback into prior breakout zone offers favorable R:R continuation."
+ },
+ "D:931dbae31128b03ec705": {
+  "action": "ABSTAIN",
+  "card": "S22",
+  "market_context": "4h uptrend (MA10>MA20>MA50) but last bar sharp -2.9% drop to 1.0, momentum fading after 1.09 high",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish reclaim of 1.0 with close above MA20 1.039",
+  "invalidation": "4h close below 0.985 breaks structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.35,
+  "rationale": "Uptrend intact but current bar is a strong rejection from highs; no confirmed pullback support yet. Wait for reclaim confirmation rather than catching falling knife."
+ },
+ "D:2a88c0464610c8acddfb": {
+  "action": "LONG",
+  "card": "S10",
+  "market_context": "4h downtrend into range low; bar 58-59 spring sweep of 0.947 low with strong reclaim and volume, potential accumulation",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Hold above 0.985 and reclaim 1.0 with follow-through candle",
+  "invalidation": "Close back below 0.947 spring low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Spring below range low at 0.947 swept then reclaimed with high volume; retest of 0.985-1.0 offers low-risk long toward prior range mid."
+ },
+ "D:0c32f796c42557378a56": {
+  "action": "ABSTAIN",
+  "market_context": "4h downtrend (price below MA20/MA50), recent sharp selloff to 0.976 then V-recovery to 1.0; high volatility, mixed structure",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "none",
+  "invalidation": "n/a",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Downtrend intact but last bars show strong bounce off lows with elevated volume; no clean retest or confirmed reversal structure, so no edge either way."
+ },
+ "D:aa11454b8c5b54d4182a": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend, price below MA20/MA50, recent low 0.97 swept then reclaimed; possible spring but no confirmed reversal structure yet",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish close back above 1.01 with higher low holding above 0.97",
+  "invalidation": "Close below 0.97 sweep low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Downtrend intact and no CHoCH/MSS confirmation; spring at 0.97 unverified. Waiting for structure shift rather than forcing a long."
+ },
+ "D:9f547db822582ab53f9a": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend from 1.10 high, now basing near 1.00 after capitulation; low vol compression, no confirmed reversal",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Reclaim 1.012 close with volume, confirming spring off 0.97 low",
+  "invalidation": "Close below 0.97 sweep low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Price swept 0.97 then recovered but structure still bearish (MA50 above, lower highs). No confirmed CHoCH or spring test; waiting for reclaim confirmation rather than forcing entry."
+ },
+ "D:6dd53e88d728de7ddca5": {
+  "action": "ABSTAIN",
+  "card": "S22",
+  "market_context": "4h uptrend after impulse to 1.066, now pulling back below MA10/20 into 1.00-1.01 support; momentum fading, mixed.",
+  "entry_zone": [
+   0.995,
+   1.005
+  ],
+  "trigger": "Bullish rejection candle closing back above 1.01 with volume",
+  "invalidation": "4h close below 0.99 breaks structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Pullback to prior breakout zone but no confirmed reversal signal yet; ret_10 negative and price under MAs, so wait for confirmation rather than force entry."
+ },
+ "D:cc2352ac7f70e207d4c8": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "Strong uptrend: higher highs/lows, price above MA10/20/50, recent breakout to 1.0 with pullback holding above MAs",
+  "entry_zone": [
+   0.965,
+   0.985
+  ],
+  "trigger": "Bullish rejection/engulfing off MA10 zone with volume, reclaim of 0.99",
+  "invalidation": "4h close below 0.955 (MA20) breaks structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.58,
+  "rationale": "Trend pullback into MA10/prior breakout zone after impulse to 1.0; buying dip aligns with S22 with defined invalidation below MA20."
+ },
+ "D:e15ce7656117030de128": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "4h uptrend: higher lows, price above MA10/20/50, recent push to 1.02 then shallow pullback holding ~1.0",
+  "entry_zone": [
+   0.995,
+   1.005
+  ],
+  "trigger": "Bullish 4h close reclaiming 1.005 after holding above MA10",
+  "invalidation": "4h close below 0.978 breaks structure and MA support",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Trend pullback into MA cluster/prior breakout zone; buying dip with structure stop gives favorable R:R versus chasing the 1.02 high."
+ },
+ "D:a373681c7dca4f92b15b": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h range 0.99-1.06, price mid-range near MAs, last bar sharp drop to 1.00 support",
+  "entry_zone": [
+   0.995,
+   1.005
+  ],
+  "trigger": "Reclaim of 1.005 with bullish close after spring test of 0.993",
+  "invalidation": "Close below 0.990 breaks range low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.35,
+  "rationale": "Price at range low but no confirmed spring/test yet; heavy sell volume on last bar argues for waiting rather than forcing a long."
+ },
+ "D:f25e59e575dcb97cb6a2": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend from 1.05 to 0.99, now basing near 1.00 below falling MA50; range/compression, no clear trend.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Reclaim and close above 1.01 with volume, confirming spring off 0.99 low",
+  "invalidation": "Close below 0.985 breaks the base and resumes downtrend",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Price basing at range low after selloff but still under MA50 with weak momentum; no confirmed spring or CHoCH yet, so wait for reclaim rather than force a long."
+ },
+ "D:098a1f3519ddd60c9eb8": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "4h uptrend: higher highs/lows, price above rising MA20/MA50; last bar pulled back to 1.0 after 1.02 high.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish rejection/engulfing off 0.99-1.00 with MA10 reclaim",
+  "invalidation": "4h close below 0.975 breaks structure and MA20",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Trend pullback into prior breakout zone and MA10; buying dip with tight stop below structure offers favorable R:R vs chasing highs."
+ },
+ "D:2ec8e2cc8b30d5fc0dd9": {
+  "action": "ABSTAIN",
+  "card": "S22",
+  "market_context": "Strong uptrend (MA stack bullish) but last bars show sharp rejection from 1.048 high, closing at 1.0 below MA10; pullback in progress, no confirmed support yet.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish rejection candle or reclaim of 1.012 with volume",
+  "invalidation": "4h close below 0.978 breaks structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.35,
+  "rationale": "Trend up but momentum fading (ret_10 -2.7%, close under MA10). Pullback lacks confirmed support; waiting for reaction near 0.99-1.0 rather than forcing entry."
+ },
+ "D:5058583d75ce8100982d": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend from 1.14 to 0.99, now basing near 1.00 with lower highs; weak bounce, no confirmed reversal",
+  "entry_zone": [
+   0.985,
+   1.005
+  ],
+  "trigger": "Reclaim and close above 1.01 with volume, then hold retest",
+  "invalidation": "Close below 0.985 breaks the base low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Downtrend intact, price stalling at base low; no CHoCH or spring confirmation yet. Waiting for reclaim to avoid catching a falling knife."
+ },
+ "D:6cb40053cf8256cc82f7": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend from 1.10 to 0.96, now basing near 1.00 with tight range and low vol; no clear structure break.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Reclaim and close above 1.005 with volume expansion",
+  "invalidation": "Close below 0.962 spring low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 10,
+  "confidence": 0.35,
+  "rationale": "Range-bound chop after downtrend; no confirmed CHoCH or BOS. Spring test unconfirmed, so no forced trade."
+ },
+ "D:d2d7b9f4fcc21abccd75": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h range chop 0.965-1.042, price mid-range near 1.0, MAs flat/declining, no clear trend",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "none - no confirmed spring/test or BOS",
+  "invalidation": "n/a",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.2,
+  "rationale": "Price sits mid-range with flat MAs and mixed momentum; no clean structural edge. Waiting for spring at range low or BOS continuation."
+ },
+ "D:f84158f14a5af11a7be0": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend: lower highs, price below MA20/MA50, last bar heavy-volume selloff to new lows near 1.0",
+  "entry_zone": [
+   0.995,
+   1.005
+  ],
+  "trigger": "Bullish reclaim of 1.005 with volume, forming spring/test above prior low",
+  "invalidation": "Close below 0.99 breaks the spring low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Downtrend intact and last bar is a strong bearish close with high volume; no confirmed reversal structure yet. Waiting for a spring/test reclaim rather than forcing a long into weakness."
+ },
+ "D:a4b84a1b638ce5f551c0": {
+  "action": "ABSTAIN",
+  "card": "S07",
+  "market_context": "Strong downtrend: price down ~30% over 60 bars, below all MAs, last bars basing near 1.0 after capitulation.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Reclaim and hold above 1.0 with bullish MSS on volume",
+  "invalidation": "Close below 0.97 breaks the base",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.3,
+  "rationale": "Downtrend intact, no confirmed reversal structure or sweep-and-reclaim yet; basing is unproven, so wait for MSS confirmation rather than force a long."
+ },
+ "D:4a0159fd165bacbb6134": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend from 1.24 to 0.94, now basing near 0.95-1.00 with lower highs; weak bounce, no confirmed reversal",
+  "entry_zone": [
+   0.955,
+   1.0
+  ],
+  "trigger": "Reclaim and close above 1.01 with volume expansion",
+  "invalidation": "Close below 0.935 breaks the base",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Downtrend intact, price chopping under MA50; no clean spring test or CHoCH confirmation yet, so no edge forcing a trade."
+ },
+ "D:23c830a1d7443ada55df": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "Strong uptrend: higher highs/lows, price above rising MA10/20/50; last bar sharp pullback into MA10 zone.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish rejection candle or reclaim of 1.0 after pullback holds",
+  "invalidation": "4h close below 0.965 breaks MA20 and structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.55,
+  "rationale": "Trend pullback to MA10/prior breakout zone; buying dip with defined invalidation below MA20 offers favorable R:R."
+ },
+ "D:e3926c2f7df2446618b6": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "Uptrend: higher highs/lows, price above MA10/20/50, recent pullback holding above 0.97 support",
+  "entry_zone": [
+   0.978,
+   0.996
+  ],
+  "trigger": "Bullish 4h close reclaiming 1.00 after holding pullback low",
+  "invalidation": "4h close below 0.965 breaks structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Trend intact with MA stack aligned; pullback into prior breakout zone offers better R:R than chasing; wait for reclaim confirmation."
+ },
+ "D:948c25c1f8e71bd53213": {
+  "action": "LONG",
+  "card": "S12",
+  "market_context": "4h downtrend basing: price swept lows near 0.89-0.92 then reclaimed 0.95-1.00 with strong close at 1.0, MA10/20 flattening.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Hold above 0.985 and reclaim 1.005 on close",
+  "invalidation": "Close back below 0.965 breaks the reclaimed base",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "SOS off swept lows with volume; LPS retest near 0.99 offers better R:R than chasing the 1.0 close."
+ },
+ "D:68b5aa0accfb5e0456c4": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "Uptrend: higher lows, price above MA20/MA50, fresh breakout to 1.0 on strong volume; pullback likely.",
+  "entry_zone": [
+   0.955,
+   0.975
+  ],
+  "trigger": "Bullish rejection/engulfing in zone holding above MA10 (~0.962)",
+  "invalidation": "4h close below 0.945 breaks structure and MA20",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Strong impulse to new high with volume; buying pullback into prior breakout/MA10 zone offers better R:R than chasing. Trend intact above MA20."
+ },
+ "D:4b3c2034ece5ef598124": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "Uptrend: higher lows, price above rising MA50, pullback to MA10/MA20 zone after impulse to 1.015",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish close reclaiming 1.0 after holding MA20 support",
+  "invalidation": "4h close below 0.972 (recent swing low)",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Trend intact with MA50 rising; last bar swept 0.972 and closed at 1.0, suggesting pullback ending. Enter on reclaim, stop under sweep low."
+ },
+ "D:fdd989787f8ccf312977": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend from 1.07 to 0.98, now basing near 0.99-1.00 below falling MA50; range/compression, no clear trend resumption.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Reclaim and close above 1.01 with volume expansion confirms spring off range low",
+  "invalidation": "Close below 0.978 breaks the base and resumes downtrend",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Price is below MA50 in a downtrend but stabilizing above 0.98 support; no confirmed reversal or breakout yet, so wait for a reclaim trigger rather than forcing a trade."
+ },
+ "D:960ba16b1c0c8d2001f4": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend from 1.09 to 0.97, now basing 0.98-1.03; price mid-range near MA20, no clear edge",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Reclaim of 1.005 with volume after spring test of 0.98",
+  "invalidation": "Close below 0.972 breaks the base",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 10,
+  "confidence": 0.35,
+  "rationale": "Range-bound chop between 0.98-1.03 with no confirmed spring or BOS; mid-range entry offers poor R:R, so wait for a clear sweep-and-reclaim."
+ },
+ "D:8f4e8b7c0386b046297b": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "4h uptrend: higher lows off 0.94, price above rising MA10/20/50, consolidating near 1.00 after impulse",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish rejection candle in zone, reclaim of 0.995 with volume",
+  "invalidation": "4h close below 0.978 breaks structure and MA20",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Trend intact with MA stack aligned; pullback into 0.985-1.00 support offers better R:R than chasing highs. Weak momentum and chop cap confidence."
+ },
+ "D:9e3b84ec1a4a37192578": {
+  "action": "ABSTAIN",
+  "card": "S22",
+  "market_context": "4h downtrend (price below ma50) with recent bounce off lows; now stalling near 1.03-1.04 resistance, momentum fading.",
+  "entry_zone": [
+   1.0,
+   1.02
+  ],
+  "trigger": "Wait for pullback to 1.00-1.02 holding above ma20 with bullish reclaim candle",
+  "invalidation": "Close below 0.99 breaks the bounce structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 10,
+  "confidence": 0.35,
+  "rationale": "Bounce is counter-trend under ma50; no clean BOS or retest confirmation yet. Prefer pullback entry rather than chasing into resistance."
+ },
+ "D:9d333a7370715bb30c3a": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend from 1.078 highs, now basing near 1.00 after selloff; price coiling at MA10/MA20, MA50 above = weak bounce in downtrend",
+  "entry_zone": [
+   0.995,
+   1.005
+  ],
+  "trigger": "Reclaim 1.005 with bullish close after spring test of 0.99",
+  "invalidation": "Close below 0.989 spring low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Range low test near 0.99-1.00 but no confirmed spring/reclaim yet; downtrend overhead and weak momentum argue for waiting rather than forcing a long."
+ },
+ "D:243dcd60abeaa9701d80": {
+  "action": "ABSTAIN",
+  "card": "S22",
+  "market_context": "4h 震荡偏弱：价格在 0.98-1.01 区间反复，均线走平，无明确趋势",
+  "entry_zone": [
+   0.982,
+   0.99
+  ],
+  "trigger": "回踩 0.985 附近出现看涨吞没或长下影收回",
+  "invalidation": "收盘跌破 0.978 结构低点",
+  "stop_atr": 1.2,
+  "target_r": 1.5,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "区间中部震荡，无 BOS/CHoCH 确认，趋势不明；等待区间下沿拒绝形态再考虑，当前不强行入场"
+ },
+ "D:02d0afef8af0c479b722": {
+  "action": "ABSTAIN",
+  "card": "S14",
+  "market_context": "Uptrend (MA stack bullish) but last 4h bar is a sharp rejection from 1.0247 high, closing at 1.0; momentum stalling.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Reclaim of 1.005 with bullish close after holding above 0.985 support",
+  "invalidation": "4h close below 0.98 breaks structure and MA20",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.35,
+  "rationale": "Trend intact but current bar shows strong rejection and ret_1 negative; no clean retest confirmation yet, so wait rather than chase."
+ },
+ "D:9f70798f6fb55f3efdbf": {
+  "action": "ABSTAIN",
+  "card": "S22",
+  "market_context": "4h uptrend stalled; price chopping around MA20/MA50 after failing 1.03, now mid-range with no clear structure.",
+  "entry_zone": [
+   0.995,
+   1.0
+  ],
+  "trigger": "None; wait for reclaim of 1.02 or sweep of 0.988 with MSS",
+  "invalidation": "Close below 0.988 breaks range support",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 12,
+  "confidence": 0.3,
+  "rationale": "Trend momentum faded, price pinned between MAs with overlapping bars and no clean BOS or retest. Edge unclear, so stay flat."
+ },
+ "D:cf08f8ffa5c542805d87": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "Strong uptrend: impulse from 0.88 to 1.0 on heavy volume, price above all MAs; now consolidating near highs.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Hold above 0.985 and reclaim 1.0 with bullish close",
+  "invalidation": "4h close below 0.965 breaks the pullback structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Trend pullback after high-volume breakout; shallow retest of breakout zone offers better R:R than chasing. Momentum strong but extended, so modest confidence."
+ },
+ "D:cec73c391530d211e6f8": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "Strong uptrend: price above rising MA10/20/50, higher highs; last bar pulled back to 1.0 after spike to 1.045.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish rejection/close back above 1.0 after holding MA10 support",
+  "invalidation": "4h close below 0.975 breaks MA10 and structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.55,
+  "rationale": "Trend pullback into MA10/round 1.0 after strong impulse; buying dip with defined invalidation beats chasing the extended breakout."
+ },
+ "D:6f4f32b86aef7a9e134d": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "Uptrend: higher highs/lows, price above MA50, pullback to MA10/MA20 zone after push to 1.03",
+  "entry_zone": [
+   0.975,
+   1.0
+  ],
+  "trigger": "Bullish 4h close reclaiming MA10 (~0.986) after holding 0.97 support",
+  "invalidation": "4h close below 0.962 (prior swing low)",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Trend intact above MA50; pullback into MA10/MA20 with prior demand near 0.97 offers favorable R:R vs chasing highs."
+ },
+ "D:da845e02c8267514dd35": {
+  "action": "ABSTAIN",
+  "card": "S22",
+  "market_context": "4h uptrend stalled; last bar sharp rejection from 1.056 back to 1.00, momentum down, mixed MAs",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish reclaim of 1.01 with strong close after holding 0.985 support",
+  "invalidation": "4h close below 0.985 breaks structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.35,
+  "rationale": "Recent 2.5% rejection bar and MA50 overhead create chop; no clean retest confirmation yet, so wait rather than force a long."
+ },
+ "D:f5c866c3be7cff4f7aed": {
+  "action": "ABSTAIN",
+  "card": "S16",
+  "market_context": "4h range-bound chop around 1.0; recent high-volume drop from 1.03 to 0.984, price back near mid-range, no clear trend",
+  "entry_zone": [
+   0.978,
+   0.992
+  ],
+  "trigger": "Reclaim 0.995 close with volume, or sweep 0.972 low and reverse",
+  "invalidation": "4h close below 0.972 or above 1.02 without retest",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 8,
+  "confidence": 0.3,
+  "rationale": "Price mid-range after volatile rejection; no confirmed BOS or clean level retest. Structure ambiguous, so wait for a sweep-and-reclaim or breakout retest rather than forcing a trade."
+ },
+ "D:5c4f9236e879f2001391": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h range after downtrend; price chopping around 1.0, MA50 above, low vol compression, no clear structure break",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Reclaim and hold above 1.0 with bullish close after spring test of 0.966",
+  "invalidation": "Close below 0.966 spring low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.3,
+  "rationale": "Price sits mid-range near MA20/MA50 with no confirmed BOS or spring test; edge unclear, waiting for structure confirmation rather than forcing a trade."
+ },
+ "D:350a6ee9cecf22f15dd9": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "Strong uptrend: price up ~10% over 10 bars, MA10>MA20>MA50 stacked, breakout to new highs then tight consolidation near 1.0",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Hold above 0.985 and reclaim 1.005 on a 4h close",
+  "invalidation": "4h close below 0.975 breaks the consolidation and MA10",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Trend pullback into prior breakout zone with stacked MAs; shallow consolidation above 0.99 favors continuation, but momentum is cooling so size modestly."
+ },
+ "D:d856d77fc462b827d0d7": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "Uptrend: higher lows off 0.83 base, strong impulse to 1.03, now pulling back to MA10/MA20 zone.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish rejection candle or reclaim of 1.0 after pullback holds",
+  "invalidation": "4h close below 0.965 breaks structure and MA support",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Trend intact with MA50 rising; pullback into MA10/MA20 offers favorable R:R vs chasing the 1.03 high. Wait for confirmation candle."
+ },
+ "D:5493dcde4e795659f658": {
+  "action": "ABSTAIN",
+  "card": "S22",
+  "market_context": "4h uptrend stalling: price rejected 1.05 high, now chopping around MA10/MA50 with lower highs and weak momentum.",
+  "entry_zone": [
+   0.975,
+   0.995
+  ],
+  "trigger": "Bullish reclaim of 1.0 with strong close above MA10",
+  "invalidation": "Close below 0.955 breaks recent swing low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Trend intact but last bar closed weak at 1.0 after rejection; no clean pullback confirmation yet, so wait for structure rather than force entry."
+ },
+ "D:49490052de304589b4e0": {
+  "action": "LONG",
+  "card": "S22",
+  "market_context": "4h mild uptrend: higher lows off 0.96, price reclaiming MA cluster near 0.985, low vol compression",
+  "entry_zone": [
+   0.968,
+   0.978
+  ],
+  "trigger": "Bullish close back above 0.985 after holding 0.965-0.97 support",
+  "invalidation": "4h close below 0.960 breaks structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Pullback into MA/structure support within intact uptrend; buying retest with tight invalidation below swing low gives favorable R:R."
+ },
+ "D:8108efd9da400770a6ea": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "Downtrend from 1.13 to 0.99, now basing near 1.00-1.01 below falling MAs; possible spring but unconfirmed.",
+  "entry_zone": [
+   0.995,
+   1.01
+  ],
+  "trigger": "Reclaim and close above 1.015 with volume, then hold retest",
+  "invalidation": "Close below 0.985 spring low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Sharp selloff stalled near 0.99; no confirmed CHoCH or MSS yet. Waiting for structure shift rather than forcing a long into downtrend."
+ },
+ "D:995f2b1a76365187d57e": {
+  "action": "ABSTAIN",
+  "card": "S07",
+  "market_context": "4h downtrend, lower highs/lows; last bar heavy-volume flush to 1.0, oversold bounce risk high",
+  "entry_zone": [
+   0.995,
+   1.005
+  ],
+  "trigger": "none - no confirmed sweep-and-reclaim or MSS yet",
+  "invalidation": "close below 0.99 continues downtrend",
+  "stop_atr": 1.5,
+  "target_r": 1.5,
+  "valid_bars": 6,
+  "confidence": 0.3,
+  "rationale": "Downtrend intact (price below MA20/50), fresh high-volume breakdown; no reversal confirmation. Chasing short into oversold or buying knife both poor R:R."
+ },
+ "D:b87b13c3fdeaa4b2cc64": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend from 1.088 high, now basing 0.96-1.02; last bar rejected 1.014 and closed at 1.0, MA50 above price",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Reclaim 1.005 with strong close after holding 0.985 support",
+  "invalidation": "4h close below 0.965 breaks the base",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Range low test but no confirmed spring/reclaim; MA50 overhead and heavy sell volume argue for waiting rather than forcing a long."
+ },
+ "D:e32edd30ebc31ad451ae": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend from 1.09 high; last bar sharp selloff to 0.988 then close back at 1.0, possible spring but unconfirmed",
+  "entry_zone": [
+   0.995,
+   1.005
+  ],
+  "trigger": "Reclaim and hold above 1.01 with bullish close",
+  "invalidation": "Close below 0.985 spring low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 6,
+  "confidence": 0.35,
+  "rationale": "Sharp drop into 0.988 with recovery close hints at liquidity sweep, but no confirmed MSS or test yet; MA structure still bearish, so wait for confirmation."
+ },
+ "D:13dd35981347725f531c": {
+  "action": "LONG",
+  "card": "S10",
+  "market_context": "4h downtrend into range low; bar29 swept 0.96 low and reclaimed, now reclaiming MA10/20 with strong close",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Hold above 0.985 and break bar59 high 1.0003 with volume",
+  "invalidation": "Close back below 0.968 (spring low)",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "Spring below range low at bar29 reclaimed; higher lows since, price back above MA10/20. Long on retest of 0.985-1.0 with confirmation."
+ },
+ "D:8a8565b5309b2988a4be": {
+  "action": "ABSTAIN",
+  "card": "S07",
+  "market_context": "4h downtrend after sharp selloff; price basing near 0.98-1.00, last bar strong bounce to 1.0, below MA20/50",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Reclaim and hold above 1.00 with higher low, or sweep of 0.969 low then MSS up",
+  "invalidation": "Close below 0.969 sweep low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Downtrend intact, MA20/50 above; bounce is unconfirmed. No clean BOS or CHoCH yet, so wait for structure confirmation rather than force a long."
+ },
+ "D:46b09c546eb8441017a0": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend from 1.15 to 0.99, now basing near 1.00 with flat MA10/MA20 and compressed volatility; no confirmed reversal yet",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Reclaim and close above 1.01 with volume expansion off the base",
+  "invalidation": "Close below 0.984 breaks the base low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 10,
+  "confidence": 0.35,
+  "rationale": "Price stabilized after sharp selloff but structure still lower-highs; no CHoCH or spring confirmation. Waiting for reclaim of 1.01 before committing."
+ },
+ "D:e12ad22f4e8b3e4d053e": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend: lower highs/lows, price below MA20/MA50, recent sharp selloff to 0.97 then weak bounce near 1.0",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Bullish reclaim of 1.01 with strong close after spring test holds",
+  "invalidation": "Close below 0.973 spring low",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Downtrend intact, bounce is weak and below MA20; no confirmed CHoCH or spring test yet, so wait rather than force a long."
+ },
+ "D:be1bbef230e16d4aa13e": {
+  "action": "ABSTAIN",
+  "card": "S10",
+  "market_context": "4h downtrend from 1.22 to 0.92, now basing 0.95-1.03; last bar rejected 1.03, price back at 1.0, mixed momentum.",
+  "entry_zone": [
+   0.985,
+   1.0
+  ],
+  "trigger": "Reclaim and close above 1.03 with volume expansion",
+  "invalidation": "Close below 0.95 breaks the base",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.35,
+  "rationale": "Range base after downtrend, but no confirmed spring or MSS; last bar rejected 1.03. Waiting for breakout confirmation rather than forcing a trade."
+ },
+ "D:923aba796acdd5837767": {
+  "action": "LONG",
+  "card": "S14",
+  "market_context": "4h downtrend into capitulation low, then strong reclaim; last bar is a high-volume breakout above range, now retesting.",
+  "entry_zone": [
+   0.96,
+   1.0
+  ],
+  "trigger": "Hold above 0.96 and reclaim 1.0 on a closing basis",
+  "invalidation": "Close back below 0.94 breaks the reclaimed structure",
+  "stop_atr": 1.5,
+  "target_r": 2.0,
+  "valid_bars": 8,
+  "confidence": 0.55,
+  "rationale": "BOS breakout on 3x volume after basing; pullback into breakout zone offers favorable R:R vs chasing the spike."
+ }
+}

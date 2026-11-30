@@ -1,0 +1,3059 @@
+{
+ "symbol": "SOLUSDT",
+ "timeframe": "4h",
+ "n_bars": 2400,
+ "decision_points": 78,
+ "lookback": 60,
+ "decision_every": 30,
+ "arms": {
+  "A": {
+   "n_trades": 29,
+   "net_expectancy": 0.656471,
+   "win_rate": 37.931,
+   "profit_factor": 1.4276,
+   "max_dd_pct": 17.453,
+   "net_pcts": [
+    -4.727362,
+    8.731491,
+    -3.171701,
+    -3.327051,
+    5.955369,
+    7.193296,
+    -1.834013,
+    3.727634,
+    -2.233916,
+    5.407006,
+    9.159061,
+    -1.439686,
+    3.923221,
+    -3.622689,
+    -2.522585,
+    3.811959,
+    -2.320097,
+    -1.453432,
+    -1.942881,
+    -1.788408,
+    -1.36434,
+    -2.52955,
+    -3.179471,
+    -1.912353,
+    5.6417,
+    -2.691272,
+    -2.462962,
+    3.036748,
+    6.973948
+   ],
+   "net_pcts_ts": [
+    1762689600000,
+    1763697600000,
+    1764360000000,
+    1765296000000,
+    1765814400000,
+    1766088000000,
+    1766966400000,
+    1768233600000,
+    1768766400000,
+    1769688000000,
+    1772625600000,
+    1777852800000,
+    1779926400000,
+    1781265600000,
+    1783468800000,
+    1783944000000,
+    1784563200000,
+    1785096000000,
+    1786032000000,
+    1786449600000,
+    1787054400000,
+    1788120000000,
+    1788652800000,
+    1789416000000,
+    1790481600000,
+    1792497600000,
+    1793793600000,
+    1794168000000,
+    1795176000000
+   ],
+   "plans": [
+    {
+     "i": 59,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 89,
+     "status": "RULE",
+     "action": "SHORT",
+     "card": "MECH_MA",
+     "reason": "",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 119,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 149,
+     "status": "RULE",
+     "action": "SHORT",
+     "card": "MECH_MA",
+     "reason": "",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 179,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 209,
+     "status": "RULE",
+     "action": "LONG",
+     "card": "MECH_MA",
+     "reason": "",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 239,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 269,
+     "status": "RULE",
+     "action": "SHORT",
+     "card": "MECH_MA",
+     "reason": "",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 299,
+     "status": "RULE",
+     "action": "SHORT",
+     "card": "MECH_MA",
+     "reason": "",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 329,
+     "status": "RULE",
+     "action": "SHORT",
+     "card": "MECH_MA",
+     "reason": "",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 359,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 389,
+     "status": "RULE",
+     "action": "SHORT",
+     "card": "MECH_MA",
+     "reason": "",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 419,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 449,
+     "status": "RULE",
+     "action": "LONG",
+     "card": "MECH_MA",
+     "reason": "",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 479,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 509,
+     "status": "RULE",
+     "action": "LONG",
+     "card": "MECH_MA",
+     "reason": "",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 539,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 569,
+     "status": "RULE",
+     "action": "SHORT",
+     "card": "MECH_MA",
+     "reason": "",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 599,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 629,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 659,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 689,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 719,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 749,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 779,
+     "status": "RULE",
+     "action": "LONG",
+     "card": "MECH_MA",
+     "reason": "",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 809,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 839,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 869,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 899,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 929,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 959,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 989,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1019,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1049,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1079,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1109,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1139,
+     "status": "RULE",
+     "action": "SHORT",
+     "card": "MECH_MA",
+     "reason": "",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1169,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1199,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1229,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1259,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1289,
+     "status": "RULE",
+     "action": "SHORT",
+     "card": "MECH_MA",
+     "reason": "",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1319,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1349,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1379,
+     "status": "RULE",
+     "action": "SHORT",
+     "card": "MECH_MA",
+     "reason": "",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1409,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1439,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1469,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1499,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1529,
+     "status": "RULE",
+     "action": "LONG",
+     "card": "MECH_MA",
+     "reason": "",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1559,
+     "status": "RULE",
+     "action": "SHORT",
+     "card": "MECH_MA",
+     "reason": "",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1589,
+     "status": "RULE",
+     "action": "SHORT",
+     "card": "MECH_MA",
+     "reason": "",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1619,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1649,
+     "status": "RULE",
+     "action": "SHORT",
+     "card": "MECH_MA",
+     "reason": "",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1679,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1709,
+     "status": "RULE",
+     "action": "LONG",
+     "card": "MECH_MA",
+     "reason": "",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1739,
+     "status": "RULE",
+     "action": "LONG",
+     "card": "MECH_MA",
+     "reason": "",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1769,
+     "status": "RULE",
+     "action": "SHORT",
+     "card": "MECH_MA",
+     "reason": "",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1799,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1829,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1859,
+     "status": "RULE",
+     "action": "LONG",
+     "card": "MECH_MA",
+     "reason": "",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1889,
+     "status": "RULE",
+     "action": "SHORT",
+     "card": "MECH_MA",
+     "reason": "",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1919,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1949,
+     "status": "RULE",
+     "action": "SHORT",
+     "card": "MECH_MA",
+     "reason": "",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 1979,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 2009,
+     "status": "RULE",
+     "action": "LONG",
+     "card": "MECH_MA",
+     "reason": "",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 2039,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 2069,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 2099,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 2129,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 2159,
+     "status": "RULE",
+     "action": "SHORT",
+     "card": "MECH_MA",
+     "reason": "",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 2189,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 2219,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 2249,
+     "status": "RULE",
+     "action": "SHORT",
+     "card": "MECH_MA",
+     "reason": "",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 2279,
+     "status": "RULE",
+     "action": "SHORT",
+     "card": "MECH_MA",
+     "reason": "",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 2309,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 2339,
+     "status": "RULE",
+     "action": "SHORT",
+     "card": "MECH_MA",
+     "reason": "",
+     "confidence": null,
+     "zone_ok": null
+    },
+    {
+     "i": 2369,
+     "status": "RULE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "价格未回抽到均线",
+     "confidence": null,
+     "zone_ok": null
+    }
+   ]
+  },
+  "B": {
+   "n_trades": 14,
+   "net_expectancy": -0.385361,
+   "win_rate": 28.571,
+   "profit_factor": 0.8023,
+   "max_dd_pct": 10.863,
+   "net_pcts": [
+    -3.171701,
+    4.867868,
+    -2.205628,
+    -3.156005,
+    -2.438272,
+    4.933768,
+    -2.902156,
+    6.636736,
+    -2.090953,
+    5.455813,
+    -2.52955,
+    -1.913204,
+    -2.936683,
+    -3.945081
+   ],
+   "net_pcts_ts": [
+    1764360000000,
+    1767542400000,
+    1768248000000,
+    1776499200000,
+    1776902400000,
+    1778284800000,
+    1782158400000,
+    1782921600000,
+    1784808000000,
+    1787299200000,
+    1788120000000,
+    1791201600000,
+    1793304000000,
+    1795464000000
+   ],
+   "plans": [
+    {
+     "i": 59,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.25,
+     "zone_ok": true
+    },
+    {
+     "i": 89,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 119,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 149,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 179,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "",
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 209,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 239,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 269,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 299,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.2,
+     "zone_ok": true
+    },
+    {
+     "i": 329,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 359,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 389,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 419,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "",
+     "reason": "",
+     "confidence": 0.6,
+     "zone_ok": true
+    },
+    {
+     "i": 449,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 479,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "",
+     "reason": "",
+     "confidence": 0.6,
+     "zone_ok": true
+    },
+    {
+     "i": 509,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 539,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 569,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 599,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.2,
+     "zone_ok": true
+    },
+    {
+     "i": 629,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.2,
+     "zone_ok": true
+    },
+    {
+     "i": 659,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "",
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 689,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 719,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "",
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 749,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "",
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 779,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 809,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "",
+     "reason": "",
+     "confidence": 0.25,
+     "zone_ok": true
+    },
+    {
+     "i": 839,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": false
+    },
+    {
+     "i": 869,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 899,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 929,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 959,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 989,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 1019,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 1049,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "",
+     "reason": "",
+     "confidence": 0.6,
+     "zone_ok": true
+    },
+    {
+     "i": 1079,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 1109,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 1139,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "",
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 1169,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 1199,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 1229,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 1259,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 1289,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 1319,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 1349,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.2,
+     "zone_ok": true
+    },
+    {
+     "i": 1379,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 1409,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.4,
+     "zone_ok": true
+    },
+    {
+     "i": 1439,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 1469,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 1499,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "",
+     "reason": "",
+     "confidence": 0.6,
+     "zone_ok": true
+    },
+    {
+     "i": 1529,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 1559,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 1589,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 1619,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 1649,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 1679,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 1709,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 1739,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 1769,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 1799,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 1829,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 1859,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 1889,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 1919,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 1949,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 1979,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 2009,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 2039,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 2069,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "",
+     "reason": "",
+     "confidence": 0.45,
+     "zone_ok": true
+    },
+    {
+     "i": 2099,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "",
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 2129,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 2159,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 2189,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 2219,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 2249,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 2279,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.2,
+     "zone_ok": true
+    },
+    {
+     "i": 2309,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 2339,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 2369,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    }
+   ]
+  },
+  "C": {
+   "n_trades": 25,
+   "net_expectancy": -0.038712,
+   "win_rate": 32.0,
+   "profit_factor": 0.9799,
+   "max_dd_pct": 14.98,
+   "net_pcts": [
+    3.290179,
+    4.867868,
+    -2.205628,
+    -2.233916,
+    -4.270797,
+    7.011563,
+    -3.561651,
+    -2.979427,
+    -3.156005,
+    -2.438272,
+    4.933768,
+    -3.582069,
+    -2.902156,
+    6.636736,
+    -2.522585,
+    -2.090953,
+    -1.788408,
+    6.858469,
+    7.84302,
+    -2.52955,
+    -2.994704,
+    5.6417,
+    -1.913204,
+    -2.936683,
+    -3.945081
+   ],
+   "net_pcts_ts": [
+    1764345600000,
+    1767542400000,
+    1768248000000,
+    1768766400000,
+    1772193600000,
+    1773691200000,
+    1774526400000,
+    1774785600000,
+    1776499200000,
+    1776902400000,
+    1778284800000,
+    1781755200000,
+    1782158400000,
+    1782921600000,
+    1783468800000,
+    1784808000000,
+    1786449600000,
+    1787342400000,
+    1787832000000,
+    1788120000000,
+    1789862400000,
+    1790481600000,
+    1791201600000,
+    1793304000000,
+    1795464000000
+   ],
+   "plans": [
+    {
+     "i": 59,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S07",
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 89,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S07",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 119,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S16",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 149,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 179,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 209,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 239,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 269,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": false
+    },
+    {
+     "i": 299,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 329,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S07",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 359,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S07",
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 389,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": false
+    },
+    {
+     "i": 419,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": false
+    },
+    {
+     "i": 449,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 479,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.58,
+     "zone_ok": false
+    },
+    {
+     "i": 509,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 539,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S07",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 569,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 599,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.2,
+     "zone_ok": true
+    },
+    {
+     "i": 629,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S07",
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 659,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 689,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 719,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 749,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 779,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 809,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 839,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": false
+    },
+    {
+     "i": 869,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 899,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S07",
+     "reason": "",
+     "confidence": 0.5,
+     "zone_ok": true
+    },
+    {
+     "i": 929,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S07",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 959,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 989,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 1019,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 1049,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": false
+    },
+    {
+     "i": 1079,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 1109,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 1139,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 1169,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 1199,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 1229,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 1259,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 1289,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 1319,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 1349,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S07",
+     "reason": "",
+     "confidence": 0.2,
+     "zone_ok": true
+    },
+    {
+     "i": 1379,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 1409,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 1439,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.58,
+     "zone_ok": false
+    },
+    {
+     "i": 1469,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S12",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 1499,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": false
+    },
+    {
+     "i": 1529,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 1559,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 1589,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 1619,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 1649,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 1679,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 1709,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": false
+    },
+    {
+     "i": 1739,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 1769,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S16",
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 1799,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": false
+    },
+    {
+     "i": 1829,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 1859,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": false
+    },
+    {
+     "i": 1889,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 1919,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S16",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": false
+    },
+    {
+     "i": 1949,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 1979,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 2009,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 2039,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 2069,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 2099,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 2129,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S07",
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 2159,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 2189,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 2219,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 2249,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S07",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 2279,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 2309,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 2339,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": false
+    },
+    {
+     "i": 2369,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S14",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": false
+    }
+   ]
+  },
+  "D": {
+   "n_trades": 23,
+   "net_expectancy": 0.081251,
+   "win_rate": 34.783,
+   "profit_factor": 1.0422,
+   "max_dd_pct": 10.487,
+   "net_pcts": [
+    -3.171701,
+    4.867868,
+    3.727634,
+    -2.233916,
+    -4.270797,
+    7.011563,
+    -3.561651,
+    -3.156005,
+    -2.438272,
+    4.933768,
+    -3.582069,
+    -2.902156,
+    6.636736,
+    -2.522585,
+    -2.090953,
+    5.455813,
+    7.84302,
+    -2.52955,
+    -2.994704,
+    5.6417,
+    -1.913204,
+    -2.936683,
+    -3.945081
+   ],
+   "net_pcts_ts": [
+    1764360000000,
+    1767542400000,
+    1768233600000,
+    1768766400000,
+    1772193600000,
+    1773691200000,
+    1774526400000,
+    1776499200000,
+    1776902400000,
+    1778284800000,
+    1781755200000,
+    1782158400000,
+    1782921600000,
+    1783468800000,
+    1784808000000,
+    1787299200000,
+    1787832000000,
+    1788120000000,
+    1789862400000,
+    1790481600000,
+    1791201600000,
+    1793304000000,
+    1795464000000
+   ],
+   "plans": [
+    {
+     "i": 59,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S07",
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 89,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 119,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S16",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 149,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 179,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 209,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 239,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": false
+    },
+    {
+     "i": 269,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 299,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.2,
+     "zone_ok": true
+    },
+    {
+     "i": 329,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 359,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S07",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 389,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 419,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": false
+    },
+    {
+     "i": 449,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 479,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": false
+    },
+    {
+     "i": 509,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 539,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S07",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 569,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 599,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 629,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.2,
+     "zone_ok": true
+    },
+    {
+     "i": 659,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": false
+    },
+    {
+     "i": 689,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S07",
+     "reason": "",
+     "confidence": 0.32,
+     "zone_ok": true
+    },
+    {
+     "i": 719,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": false
+    },
+    {
+     "i": 749,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 779,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 809,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 839,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": false
+    },
+    {
+     "i": 869,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 899,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 929,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": null,
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 959,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 989,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 1019,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 1049,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.58,
+     "zone_ok": false
+    },
+    {
+     "i": 1079,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 1109,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 1139,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 1169,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 1199,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 1229,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 1259,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 1289,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.2,
+     "zone_ok": true
+    },
+    {
+     "i": 1319,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 1349,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S07",
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 1379,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 1409,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 1439,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": false
+    },
+    {
+     "i": 1469,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S12",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 1499,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": false
+    },
+    {
+     "i": 1529,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 1559,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 1589,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 1619,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 1649,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 1679,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 1709,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": false
+    },
+    {
+     "i": 1739,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S14",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 1769,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 1799,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 1829,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 1859,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 1889,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 1919,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S16",
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": false
+    },
+    {
+     "i": 1949,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 1979,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 2009,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 2039,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": false
+    },
+    {
+     "i": 2069,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S22",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": false
+    },
+    {
+     "i": 2099,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 2129,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S07",
+     "reason": "",
+     "confidence": 0.3,
+     "zone_ok": true
+    },
+    {
+     "i": 2159,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 2189,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 2219,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    },
+    {
+     "i": 2249,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S07",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 2279,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 2309,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 2339,
+     "status": "CACHE",
+     "action": "ABSTAIN",
+     "card": "S10",
+     "reason": "",
+     "confidence": 0.35,
+     "zone_ok": true
+    },
+    {
+     "i": 2369,
+     "status": "CACHE",
+     "action": "LONG",
+     "card": "S14",
+     "reason": "",
+     "confidence": 0.55,
+     "zone_ok": true
+    }
+   ]
+  }
+ },
+ "api_usage": {
+  "calls": 234,
+  "tokens_in": 877686,
+  "tokens_out": 35453,
+  "errors": 0,
+  "note": "首次真实运行（2026-11-30）的用量；后续缓存重跑不再计费"
+ }
+}
