@@ -200,6 +200,11 @@ def _one_trade(candles, i, side, rule: Exit, *, symbol, fee_rate, funding, worst
     trail_armed = False
     funding_paid = 0.0
     last_funding_t = entry_t
+    # **单调指针**：funding 序列已排序，`last_funding_t` 只增不减，
+    # 所以「已处理到哪一行」可以一直往前推。原实现对**每根 bar 都全量
+    # 扫一遍 funding**，BTC 7907 行 × 1150 bar × 107 笔 ≈ 9.7 亿次迭代，
+    # 单配置从 0.35s 涨到 2.7s（7.7 倍）。改成指针后是 O(rows)。
+    fund_pos = 0
 
     for k in range(j, len(candles)):
         bar = candles[k]
@@ -210,18 +215,23 @@ def _one_trade(candles, i, side, rule: Exit, *, symbol, fee_rate, funding, worst
         xi = k
 
         # --- funding at every 8h boundary crossed ---
+        # 语义与原实现逐位相同：只处理 (last_funding_t, bar_t] 的行，
+        # 按时间顺序累加。区别只是用指针跳过了已经消费过的前缀。
         if funding:
-            for f in funding:
+            while fund_pos < len(funding) and funding[fund_pos]["t"] <= last_funding_t:
+                fund_pos += 1
+            while fund_pos < len(funding) and funding[fund_pos]["t"] <= bar["t"]:
+                f = funding[fund_pos]
                 ft = f["t"]
-                if last_funding_t < ft <= bar["t"]:
-                    covered = min(ft, bar["t"]) - last_funding_t
-                    span = max(bar["t"] - last_funding_t, 1)
-                    # Positive funding: longs PAY, shorts COLLECT. funding_pct
-                    # is signed as net received, so a long flips it negative.
-                    funding_paid += f["rate"] * (covered / span) * (
-                        -1 if side == "long" else 1
-                    )
-                    last_funding_t = ft
+                covered = min(ft, bar["t"]) - last_funding_t
+                span = max(bar["t"] - last_funding_t, 1)
+                # Positive funding: longs PAY, shorts COLLECT. funding_pct
+                # is signed as net received, so a long flips it negative.
+                funding_paid += f["rate"] * (covered / span) * (
+                    -1 if side == "long" else 1
+                )
+                last_funding_t = ft
+                fund_pos += 1
         last_funding_t = max(last_funding_t, entry_t)
 
         # --- where would each exit fire inside this bar? ---
@@ -300,15 +310,20 @@ def _one_trade(candles, i, side, rule: Exit, *, symbol, fee_rate, funding, worst
                 # Funding keeps accruing through the real fill bar, including
                 # an 8h boundary at its timestamp (same window as replay.py).
                 if funding:
-                    for f in funding:
+                    # 同一个指针继续往前推：主循环已经消费到 bar k 的时间戳，
+                    # 这里只需补到真正的成交 bar（k+1）。
+                    while fund_pos < len(funding) and funding[fund_pos]["t"] <= last_funding_t:
+                        fund_pos += 1
+                    while fund_pos < len(funding) and funding[fund_pos]["t"] <= bar["t"]:
+                        f = funding[fund_pos]
                         ft = f["t"]
-                        if last_funding_t < ft <= bar["t"]:
-                            covered = min(ft, bar["t"]) - last_funding_t
-                            span = max(bar["t"] - last_funding_t, 1)
-                            funding_paid += f["rate"] * (covered / span) * (
-                                -1 if side == "long" else 1
-                            )
-                            last_funding_t = ft
+                        covered = min(ft, bar["t"]) - last_funding_t
+                        span = max(bar["t"] - last_funding_t, 1)
+                        funding_paid += f["rate"] * (covered / span) * (
+                            -1 if side == "long" else 1
+                        )
+                        last_funding_t = ft
+                        fund_pos += 1
             else:
                 # Legacy same-close fill, kept behind the switch for A/B runs.
                 price = bar["c"]

@@ -158,14 +158,18 @@ def write_csv(path: Path, rows: list[dict], fields: list[str]) -> None:
 
 
 def build(symbol: str, variant: str, lookback: int, thr: float = 1.0, ma: int = 200,
-          offset_start: str | None = None, offset_end: str | None = None) -> dict:
+          offset_start: str | None = None, offset_end: str | None = None,
+          data_dir: Path | None = None) -> dict:
     """生成一个 (symbol, variant, lookback) 的信号对，返回元数据。
 
     offset_start / offset_end 用于把窗口截到所有币的共同区间。不做这一步的话
     跨币比较是假的：BTC 有 2017 年至今，SOL 只有 2020 年之后，两者的「年化
     收益」根本不是同一段历史。
     """
-    candles = read_candles(DATA_DIR / f"{symbol}.csv")
+    # data_dir 可指向另一套价格（例如永续），用于资金费实验。
+    # **不能混用**：信号与成交必须来自同一条价格序列，否则又是
+    # 「现货 K 线 + 永续资金费」那种不存在的标的。
+    candles = read_candles((data_dir or DATA_DIR) / f"{symbol}.csv")
     if offset_start:
         candles = [c for c in candles if _fmt(c["t"]) >= offset_start]
     if offset_end:

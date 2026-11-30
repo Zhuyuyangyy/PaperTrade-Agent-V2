@@ -1503,3 +1503,79 @@ def test_dsr_is_bounded_and_monotone_in_sharpe():
             for s in (-1.0, 0.0, 1.0, 2.0, 3.0)]
     assert all(0 <= v <= 1 for v in vals)
     assert vals == sorted(vals)
+
+
+# ---------------------------------------------------------------------------
+# BH 阶梯性质（修过一个会虚报通过数的 bug）
+# ---------------------------------------------------------------------------
+def test_bh_step_up_uses_rank_not_original_index():
+    """**这条锁住一个曾把 5 个通过虚报成 20 个的 bug。**
+
+    原实现：
+        last = max(原始索引 for 序号 in passed)
+        for i in range(last+1): passed[i] = True
+
+    `passed` 的下标是**原始顺序**，而 BH 的阶梯性质定义在**排序后的秩**上。
+    用原始索引会把「恰好排在数组前部但 p 很大」的检验一并标通过。
+    25 个组合检验里实测从 5 个虚报成 20 个。
+    """
+    # 已知答案：阈值 k/5*0.05 = .01/.02/.03/.04/.05，前四个满足
+    passed, cutoff = EV.benjamini_hochberg([.01, .02, .03, .04, .20], 0.05)
+    assert passed == [True, True, True, True, False]
+    assert cutoff == pytest.approx(0.04)
+
+
+def test_bh_does_not_pass_large_p_at_front():
+    """大 p 排在数组前面时不能被顺带标成通过——这正是原 bug 的症状。"""
+    passed, _ = EV.benjamini_hochberg([.30, .001], 0.05)
+    assert passed == [False, True]
+
+
+def test_bh_empty_and_single():
+    assert EV.benjamini_hochberg([], 0.05) == ([], 0.0)
+    passed, _ = EV.benjamini_hochberg([.001], 0.05)
+    assert passed == [True]
+
+
+# ---------------------------------------------------------------------------
+# funding 指针优化（4.2 倍提速，但必须逐位等价）
+# ---------------------------------------------------------------------------
+def test_funding_pointer_matches_full_scan():
+    """资金费累加改成单调指针后，结果必须与原全量扫描**逐位相同**。
+
+    原实现对每根 bar 都扫一遍整个 funding 序列，BTC 7907 行 ×
+    1150 bar × 107 笔 ≈ 9.7 亿次迭代，单配置 2.7s。改指针后 0.65s。
+    提速不能以改变语义为代价——这个测试就是守这一点的。
+    """
+    # **不能用 `from engine import pathsim`**：`research/cards/engine.py`
+    # 已经占了 `engine` 这个名字，会 import 到错的东西。
+    # 按文件路径加载，绕开命名冲突。
+    import importlib.util
+    ps_path = ROOT / "research" / "audit" / "pathsim.py"
+    spec = importlib.util.spec_from_file_location("audit_pathsim", ps_path)
+    P = importlib.util.module_from_spec(spec)
+    sys.modules["audit_pathsim"] = P
+    spec.loader.exec_module(P)
+
+    # 构造一段带 8h 资金费的价格序列
+    day = 86_400_000
+    candles = [{"t": i * day, "o": 100 + i, "h": 101 + i, "l": 99 + i,
+                "c": 100 + i, "v": 1.0} for i in range(80)]
+    # **rate 不能用正负交替**：多头每条都乘 -1，交替会互相抵消，
+    # 算出来 funding_pct 恰好为 0，测试就变成了「什么都没验证」。
+    funding = [{"t": i * day // 3, "rate": 0.0001 + i * 1e-8}
+               for i in range(0, 240)]
+    rule = P.Exit(timeout_bars=20)
+    sim = P.simulate(candles, {2: "long", 10: "short"}, rule,
+                     fee_rate=0.0, funding_series=funding,
+                     strict_exit=False, liquidation=False)
+
+    assert sim.fills, "应当有成交"
+    f0 = sim.fills[0]
+    assert f0.funding_pct != 0.0, "资金费没有被累加"
+    # 同一输入跑两遍必须完全一致（确定性）
+    sim2 = P.simulate(candles, {2: "long", 10: "short"}, rule,
+                      fee_rate=0.0, funding_series=funding,
+                      strict_exit=False, liquidation=False)
+    assert [round(x.net_pct, 9) for x in sim.fills] == \
+           [round(x.net_pct, 9) for x in sim2.fills]

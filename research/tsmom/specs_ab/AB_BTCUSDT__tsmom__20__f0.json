@@ -1,0 +1,32 @@
+{
+  "name": "AB_BTCUSDT__tsmom__20__f0",
+  "hypothesis": "BTCUSDT 永续日线 tsmom 回看20 · funding=False",
+  "source": "币安 USDT 永续日线 + 资金费历史 · 本仓库自建样本",
+  "symbol": "BTCUSDT",
+  "interval": "1d",
+  "venue": "futures",
+  "fee_rate": 0.0004,
+  "fill_model": "taker",
+  "funding": false,
+  "funding_path": null,
+  "exit": {
+    "timeout_bars": 100000,
+    "exit_signals_path": "../signals/BTCUSDT_tsmom_20_exits.csv"
+  },
+  "signals": {
+    "kind": "csv",
+    "path": "../signals/BTCUSDT_tsmom_20_entries.csv"
+  },
+  "control": {
+    "enabled": false
+  },
+  "param_grid": {
+    "enabled": false
+  },
+  "walk_forward": {
+    "enabled": false
+  },
+  "falsify_if": {
+    "min_fills": 10
+  }
+}

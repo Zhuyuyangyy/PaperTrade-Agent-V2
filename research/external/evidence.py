@@ -499,18 +499,26 @@ def benjamini_hochberg(p_values: list[float],
     if m == 0:
         return [], 0.0
     order = sorted(range(m), key=lambda i: p_values[i])
-    passed = [False] * m
+    # 第一步：找出满足 p_(k) <= k/m * fdr 的**最大秩** k。
+    max_rank = 0
     cutoff = 0.0
     for rank, idx in enumerate(order, start=1):
         thr = fdr * rank / m
         if p_values[idx] <= thr:
-            passed[idx] = True
+            max_rank = rank
             cutoff = thr
-    # BH 的阶梯性质：最大的那个通过后，所有更小的 p 都应通过
-    if any(passed):
-        last = max(i for i in range(m) if passed[i])
-        for i in range(last + 1):
-            passed[i] = True
+    # 第二步：阶梯性质——秩 <= max_rank 的**全部**通过。
+    #
+    # **这里曾经写成 `last = max(原始索引); for i in range(last+1): passed[i]=True`，
+    # 是错的**：`passed` 的索引是原始顺序，而阶梯性质定义在**排序后的秩**上。
+    # 用原始索引会把「刚好在数组前部但 p 很大」的检验一起标成通过——
+    # 实测把 25 个组合检验的通过数从 5 个虚报成 20 个。
+    # 这个 bug 在所有早期报告里都存在，只是当时通过数为 0，
+    # `any(passed)` 为假所以没暴露。
+    passed = [False] * m
+    for rank, idx in enumerate(order, start=1):
+        if rank <= max_rank:
+            passed[idx] = True
     return passed, cutoff
 
 
@@ -710,9 +718,15 @@ def multi_asset_block_ci(by_asset: dict[str, list[float]],
     hi = float(np.quantile(combined, (1 + ci) / 2))
     lo1, hi1 = bootstrap_ci([x for v in by_asset.values() for x in v])
     verdict = "PASS" if lo > 0 else ("FAIL" if hi < 0 else "UNPROVEN")
+    # 单边 p 值：bootstrap 均值里 <= 0 的比例。
+    # BH 需要 p 值而不是区间——用区间位置反推 p 会引入不必要的近似。
+    # 加 1 平滑，避免 p=0（5000 次重抽下 0 不代表真概率为 0）。
+    p_one_sided = float((combined <= 0).mean())
+    p_one_sided = (p_one_sided * iters + 1) / (iters + 1)
     return {
         "mean": round(float(combined.mean()), 4),
         "ci": [round(lo, 4), round(hi, 4)],
+        "p_value": round(p_one_sided, 6),
         "iid_ci": [round(lo1, 4), round(hi1, 4)],
         "block_width": round(hi - lo, 4),
         "iid_width": round(hi1 - lo1, 4),
