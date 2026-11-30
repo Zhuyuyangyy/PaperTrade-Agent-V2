@@ -288,3 +288,89 @@ d5803f7 research(p1a):      出场机制五组消融，四个机制全部无效
 
 **安全**：API key 只通过环境变量传入，未写入任何文件（测试锁住源码无 `sk-`）。
 但该 key 是在对话中发出的，建议轮换。
+
+---
+
+# 附录 A：下一阶段（Wave 0 / Wave 1a）
+
+日期：2026-11-30
+依据：外部项目调研建议 + 本仓库实际核查
+
+## A.1 采纳的判断
+
+外部建议的核心与我们的五轮结论一致：
+
+> 停止做「更聪明的总 Agent」，不再堆策略卡、人格投票和 Prompt 变体。
+> 转向：可复现流水线、策略族隔离、统一执行语义、Agent 受限于研究/证据/候选生成。
+
+**本轮只做 Wave 0（冻结协议）与 Wave 1 的只读核查**。
+没有写新策略，没有改执行语义，没有重跑任何结果。
+理由：修执行语义必须同时重跑全部数字，是一个独立且完整的边界。
+
+## A.2 本轮交付
+
+| 交付 | 路径 | 内容 |
+|---|---|---|
+| 试验登记簿 | `research/trial_ledger/__init__.py` | 追加式 JSONL；预算硬上限；FAIL/INVALID 留档；config/data/code 哈希 |
+| 运行清单 | `research/run_manifest/__init__.py` | 封条式定义；时间窗口不重叠校验；成本/评估配置哈希 |
+| DSR | `research/external/evidence.py` | 搜索调整 Sharpe；`n_trials` 无默认值 |
+| 错误语义 | `research/decision/compare.py` | consensus 增加 `status_counts` / `coverage` / `degraded` |
+| TSMOM 核查 | `research/tsmom/GAPS_AUDIT.md` | 六缺口逐条证据；确认退出前视 |
+| 测试 | 3 个测试文件 | +19 条，全量 1277 passed |
+
+### 两个关键设计决定
+
+**① `n_trials` 没有默认值。**
+DSR 的全部意义是「如实报告试了几次」。允许省略就等于允许事后少报。
+`trial_ledger` 提供真实试验次数，`RunManifest` 提供预注册预算。
+
+**② API 错误不能伪装成 HOLD。**
+`Decision.actionable` 早已要求 `status == "OK"`，但 `consensus()` 之前
+只返回过滤后的 votes——三个 provider 里两个 401、一个 LONG，
+报告会显示「100% 一致看多」。现在返回 `status_counts` 和 `coverage`。
+这正是 P0-C v1 那 576 次错误的同类风险。
+
+## A.3 TSMOM 核查的关键发现（只读，未修）
+
+| # | 缺口 | 判定 |
+|---|---|---|
+| 1 | 退出成交时点 | **主结果路径有前视**：`verify.py:332-335` 退出信号在 bar k 收盘确认却按同一根收盘成交 |
+| 2 | 强平逻辑 | 主路径缺失；空头可到 −334%/笔 |
+| 3 | 现货/永续语义 | **声明错误**：现货 K 线 + 永续资金费 + `venue="futures"` |
+| 4 | 资金费计入 | 主扫描写死 `funding=False` |
+| 5 | 组合层检验 | 缺失 |
+| 6 | 随机对照 | 部分实现，且对照组带同一前视 |
+
+**修复已存在于回放器**（`replay.py:125-131` 的 `strict` 模式），
+但从未回灌主扫描 `scan.py:80-87` 与对照组 `fair_control.py:95-100`。
+单配置影响约 0.08 个百分点，方向是系统性高估。
+
+## A.4 下一 Wave 的明确边界
+
+**先做（按顺序，必须一起做）**：
+
+1. 修 `verify.py:332-335`：退出改 `exit_i + 1` 开盘成交；
+2. 同步修对照组 `verify.py:1010-1015`，否则比较仍失真；
+3. 强平逻辑上移到主引擎；
+4. 现货/永续二选一，不能继续混合声明；
+5. 主扫描打开资金费；
+6. **全量重跑 300+48 配置**——只改代码不改数字等于没做。
+
+**暂不做**：均值回归 / Carry / 事件策略、横截面 Top-K、RL、
+任何形式的「策略卡扩充」或 Agent 投票。
+
+**恢复条件**：TSMOM 以 strict 口径重跑完成，且登记簿记录全部试验次数。
+
+## A.5 路径更正
+
+外部建议里的路径都少写了 `research/` 前缀。本仓库实际结构是：
+
+| 建议里的路径 | 实际路径 |
+|---|---|
+| `strategy/contracts` | `research/strategy/contracts.py`（平铺文件） |
+| `risk/engine` | `research/risk/` |
+| `paper/broker` | `research/paper/` |
+| `verify/audit` | `research/verify/` + `research/audit/` |
+| `runtime/shadow` | `research/runtime/` |
+
+后续任务卡必须按真实路径下发，否则会改错地方。

@@ -4,7 +4,10 @@ from __future__ import annotations
 from decimal import Decimal
 from pathlib import Path
 
+import pytest
+
 from research.decision import (
+    Decision,
     DeepSeekProvider,
     JevProvider,
     LinearProvider,
@@ -128,3 +131,21 @@ def test_compare_logs_without_side_effects(tmp_path: Path) -> None:
     c = consensus(decisions)
     assert c["votes"]["LONG"] == 1 and c["votes"]["HOLD"] == 0
     assert any(d.status == "UNAVAILABLE" for d in decisions)
+
+
+def test_consensus_does_not_report_failed_providers_as_agreement():
+    """一个 ERROR 不能算成一票 HOLD，更不能让剩下的 LONG 变成 100% 一致。
+
+    P0-C v1 里 576 次 API 错误被静默转成 ABSTAIN，报告差点把
+    「网络故障」读成「模型谨慎」。consensus 必须把覆盖率报出来。
+    """
+    from research.decision.compare import consensus
+    ok = Decision("rules", "v1", "OK", "LONG")
+    failed = Decision("llm", "v1", "ERROR", "HOLD")
+    holding = Decision("rules2", "v1", "OK", "HOLD")
+    r = consensus([ok, failed, holding])
+    assert r["votes"] == {"LONG": 1, "SHORT": 0, "HOLD": 1}
+    assert r["status_counts"]["ERROR"] == 1
+    assert r["responded"] == 2 and r["total"] == 3
+    assert r["degraded"] is True
+    assert r["agreement"] == pytest.approx(0.5)

@@ -1461,3 +1461,45 @@ def test_bootstrap_center_matches_sample_mean():
                                                           for v in by.values())
     assert abs(r["mean"] - pooled) < 0.05, \
         f"多资产块均值 {r['mean']:.3f} 偏离 pooled {pooled:.3f}"
+
+
+# ---------------------------------------------------------------------------
+# DSR：搜索调整后的 Sharpe（下一阶段审计层需要）
+# ---------------------------------------------------------------------------
+def test_dsr_decreases_with_more_trials():
+    """试的次数越多，同样的 Sharpe 越不可信。
+
+    132 次配置里挑出最高 Sharpe，和事先只测 1 个策略得到同样 Sharpe，
+    证据强度完全不同。允许少报试验次数就等于允许作弊。
+    """
+    few = EV.deflated_sharpe_ratio(1.5, 5)["dsr"]
+    many = EV.deflated_sharpe_ratio(1.5, 132)["dsr"]
+    huge = EV.deflated_sharpe_ratio(1.5, 1000)["dsr"]
+    assert few > many > huge
+
+
+def test_dsr_requires_explicit_trial_count():
+    """**n_trials 不许有默认值。** 试了几次必须来自 trial_ledger。"""
+    with pytest.raises(TypeError):
+        EV.deflated_sharpe_ratio(1.5)
+    with pytest.raises(ValueError):
+        EV.deflated_sharpe_ratio(1.5, 0)
+    with pytest.raises(ValueError):
+        EV.deflated_sharpe_ratio(1.5, 10, n_returns=1)
+
+
+def test_dsr_flags_default_moments():
+    """单笔收益是厚尾的，用正态矩会高估 DSR——必须在结果里标出来。"""
+    r = EV.deflated_sharpe_ratio(1.5, 132)
+    assert r["used_default_moments"] is True
+    assert "厚尾" in r["note"]
+    r2 = EV.deflated_sharpe_ratio(1.5, 132, skew=-0.8, kurtosis=9.0)
+    assert r2["used_default_moments"] is False
+    assert r2["dsr"] != r["dsr"]
+
+
+def test_dsr_is_bounded_and_monotone_in_sharpe():
+    vals = [EV.deflated_sharpe_ratio(s, 50)["dsr"]
+            for s in (-1.0, 0.0, 1.0, 2.0, 3.0)]
+    assert all(0 <= v <= 1 for v in vals)
+    assert vals == sorted(vals)

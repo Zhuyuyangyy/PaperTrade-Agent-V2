@@ -763,3 +763,77 @@ def _multi_asset_block_ci_pure(by_asset, block_size, ci, iters, seed):
             "iid_ci": [0.0, 0.0], "block_width": round(hi - lo, 4),
             "iid_width": 0.0, "width_ratio": None,
             "verdict": verdict, "per_asset": per_asset}
+
+
+# ---------------------------------------------------------------------------
+# Deflated Sharpe Ratio：搜索调整后的夏普
+# ---------------------------------------------------------------------------
+
+def deflated_sharpe_ratio(observed_sharpe: float, n_trials: int,
+                          skew: float = 0.0, kurtosis: float = 3.0,
+                          n_returns: int = 100) -> dict:
+    """DSR：在「试过 N 次」之后，观察到的 Sharpe 还有多少可信度。
+
+    **为什么必须有这个指标**
+
+    我们 30 卡回测跑了 132 个配置，BH 校正前 2 个 PASS，
+    但纯随机预期假阳性就有 4.7 个。BH 解决了「显著性」，
+    但 Sharpe 本身也会被搜索抬高——挑最高的那个 Sharpe，
+    即使全部策略真实 Sharpe 都是 0，最大值也显著大于 0。
+
+    DSR 就是对这个选择偏差的调整。公式（Bailey & López de Prado）：
+
+        期望最大 Sharpe ≈ sqrt(2 * ln(N)) 的修正项
+        DSR = Φ( (SR_obs − SR_0) / sqrt(1 − skew·SR_obs + (kurt−1)/4·SR_obs²) )
+        SR_0 = 在 N 次独立试验下、纯噪音能达到的最大 Sharpe 期望
+
+    **参数不可省略**：`n_trials` 没有默认值。
+    这是因为「试了几次」必须来自 `trial_ledger`，不能凭印象填。
+    允许省略就等于允许事后少报试验次数，那 DSR 就失去了意义。
+
+    `skew` / `kurtosis` 默认正态（0 / 3），但单笔收益厚尾，
+    实际应用应传真实值。传错会让 DSR 偏高，所以返回值里带
+    `used_default_moments` 标记，提醒读者这不是硬结论。
+
+    返回 `dsr`（0–1，越大越可信）与 `significant`（dsr > 0.95）。
+    """
+    import math
+
+    if n_trials < 1:
+        raise ValueError("n_trials 必须 >= 1；试了几次必须如实填写")
+    if n_returns < 2:
+        raise ValueError("n_returns 必须 >= 2")
+
+    # Euler-Mascheroni 常数。纯噪音下 N 次试验的期望最大 Sharpe：
+    #     SR_0 ≈ sqrt(2 ln N) · (1 − (γ+1) / (2 ln N))
+    # 这是 Bailey & López de Prado 的一阶近似。N 小时可能给出负值，
+    # 截到 0——「纯噪音的期望最好成绩」不可能是负的。
+    euler = 0.5772156649015329
+    ln_n = math.log(max(2, n_trials))
+    sr0 = math.sqrt(2 * ln_n) * (1 - (euler + 1) / (2 * ln_n)) \
+        if ln_n > 1 else 0.0
+    sr0 = max(0.0, sr0)
+
+    denom_var = 1.0 - skew * observed_sharpe \
+        + (kurtosis - 1) / 4.0 * observed_sharpe ** 2
+    if denom_var <= 0:
+        denom_var = 1e-12
+    z = (observed_sharpe - sr0) / math.sqrt(denom_var)
+    # 标准正态 CDF，用 erf 实现（不依赖 scipy）
+    dsr = 0.5 * (1 + math.erf(z / math.sqrt(2)))
+
+    return {
+        "observed_sharpe": round(observed_sharpe, 4),
+        "n_trials": n_trials,
+        "n_returns": n_returns,
+        "expected_max_sharpe_under_null": round(sr0, 4),
+        "dsr": round(dsr, 6),
+        "significant": dsr > 0.95,
+        "used_default_moments": skew == 0.0 and kurtosis == 3.0,
+        "note": (
+            f"试了 {n_trials} 次后，纯噪音的期望最大 Sharpe 约 {sr0:.3f}；"
+            f"观测 {observed_sharpe:.3f} 的 DSR={dsr:.3f}。"
+            + ("**用的是正态矩，厚尾收益应传真实 skew/kurtosis。**"
+               if skew == 0.0 and kurtosis == 3.0 else "")
+        ),
+    }
