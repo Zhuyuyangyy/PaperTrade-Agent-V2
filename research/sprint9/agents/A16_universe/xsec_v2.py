@@ -85,6 +85,13 @@ def funded_returns(dates, syms, close, qv) -> np.ndarray:
     have = np.zeros(n_s, dtype=bool)
     fdir = CACHE / "funding"
     fdir.mkdir(exist_ok=True)
+    # 日期→**天数序号**只算一次；放在 1080 次循环里是纯浪费。
+    # 注意必须与 ts//86_400_000 同量纲：一个是毫秒时间戳 1577836800000，
+    # 另一个是天数 18262，直接比较永远匹配不上（valid 恒为 0，
+    # 实测资金费 283 个标的全部贡献 +0.00bp）。
+    day_idx = np.array(
+        [int(np.datetime64(x).astype("datetime64[D]").astype(np.int64))
+         for x in dates])
     for j, s in enumerate(syms):
         p = fdir / f"{s}.npz"
         if not p.is_file():
@@ -96,14 +103,19 @@ def funded_returns(dates, syms, close, qv) -> np.ndarray:
             continue
         if ts.size == 0:
             continue
-        # 8h 一次 → 累计到日
+        # 8h 一次 → 按天累计；ts 是毫秒，除 86400000 得天数序号，
+# 与 day_idx 同量纲
         days = (ts // 86_400_000).astype(np.int64)
-        day_ms = np.array([int(np.datetime64(x).astype("datetime64[ms]").astype(np.int64))
-                           for x in dates])
-        pos = np.searchsorted(day_ms, days)
+        pos = np.searchsorted(day_idx, days)
         pos = np.clip(pos, 0, n_d - 1)
-        valid = day_ms[pos] == days
-        np.add.at(f[:, j], pos[valid], rate[valid])
+        valid = day_idx[pos] == days
+        # **不能对 f[:, j] 直接 np.add.at**：列切片是视图，但 fancy-index
+        # 写入落在临时副本上，原矩阵恒为 0（实测 283 个标的全零，
+        # 导致资金费贡献显示 +0.00bp 却"覆盖率 283"）。
+        # 先在一维数组上累加，再整体赋值回列。
+        col = np.zeros(n_d, dtype=np.float64)
+        np.add.at(col, pos[valid], rate[valid].astype(np.float64))
+        f[:, j] = col
         have[j] = True
     return f, have
 

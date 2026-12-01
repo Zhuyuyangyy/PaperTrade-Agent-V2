@@ -1,0 +1,122 @@
+{
+ "funding_coverage": {
+  "symbols_with_funding": 283,
+  "symbols_total": 1080,
+  "download": {
+   "ok": 0,
+   "fail": 17,
+   "cached": 283,
+   "months": 82
+  }
+ },
+ "variants": [
+  {
+   "n_days": 2222,
+   "gross_mean_bp": -4.326,
+   "funding_mean_bp": -0.141,
+   "avg_turnover": 1.4054,
+   "avg_gross_exposure": 2.0,
+   "variant": "rev1",
+   "min_qv": 1000000.0,
+   "status": "OK",
+   "net_mean_bp": -4.466,
+   "net_t_nw": -1.25,
+   "net_ci95_bp": [
+    -10.561,
+    2.435
+   ],
+   "net_ann_pct": -16.3,
+   "hit_rate": 0.4986
+  },
+  {
+   "n_days": 2136,
+   "gross_mean_bp": -8.298,
+   "funding_mean_bp": -0.167,
+   "avg_turnover": 1.4476,
+   "avg_gross_exposure": 2.0,
+   "variant": "rev1",
+   "min_qv": 10000000.0,
+   "status": "OK",
+   "net_mean_bp": -8.465,
+   "net_t_nw": -1.9,
+   "net_ci95_bp": [
+    -16.357,
+    -0.51
+   ],
+   "net_ann_pct": -30.9,
+   "hit_rate": 0.4953
+  },
+  {
+   "n_days": 2201,
+   "gross_mean_bp": -1.076,
+   "funding_mean_bp": 0.575,
+   "avg_turnover": 0.3588,
+   "avg_gross_exposure": 2.0,
+   "variant": "mom20",
+   "min_qv": 1000000.0,
+   "status": "OK",
+   "net_mean_bp": -0.501,
+   "net_t_nw": -0.11,
+   "net_ci95_bp": [
+    -8.669,
+    7.34
+   ],
+   "net_ann_pct": -1.83,
+   "hit_rate": 0.497
+  },
+  {
+   "n_days": 2135,
+   "gross_mean_bp": -2.572,
+   "funding_mean_bp": 1.023,
+   "avg_turnover": 0.5216,
+   "avg_gross_exposure": 2.0,
+   "variant": "mom20",
+   "min_qv": 10000000.0,
+   "status": "OK",
+   "net_mean_bp": -1.549,
+   "net_t_nw": -0.3,
+   "net_ci95_bp": [
+    -10.822,
+    8.404
+   ],
+   "net_ann_pct": -5.65,
+   "hit_rate": 0.4876
+  },
+  {
+   "n_days": 2218,
+   "gross_mean_bp": -1.607,
+   "funding_mean_bp": -0.301,
+   "avg_turnover": 0.647,
+   "avg_gross_exposure": 2.0,
+   "variant": "rev5",
+   "min_qv": 1000000.0,
+   "status": "OK",
+   "net_mean_bp": -1.908,
+   "net_t_nw": -0.5,
+   "net_ci95_bp": [
+    -8.817,
+    5.025
+   ],
+   "net_ann_pct": -6.97,
+   "hit_rate": 0.5077
+  },
+  {
+   "n_days": 2135,
+   "gross_mean_bp": -4.503,
+   "funding_mean_bp": -0.581,
+   "avg_turnover": 0.7684,
+   "avg_gross_exposure": 2.0,
+   "variant": "rev5",
+   "min_qv": 10000000.0,
+   "status": "OK",
+   "net_mean_bp": -5.084,
+   "net_t_nw": -1.1,
+   "net_ci95_bp": [
+    -13.206,
+    3.01
+   ],
+   "net_ann_pct": -18.56,
+   "hit_rate": 0.5077
+  }
+ ]
+}

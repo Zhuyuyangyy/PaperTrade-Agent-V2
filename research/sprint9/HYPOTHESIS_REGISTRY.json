@@ -320,6 +320,17 @@
     "mirror_max_abs_sum_bp": 0.0,
     "n_days": 2136,
     "passed": true
+   },
+   "funding_check": {
+    "coverage": "283/1080 symbols（近2年中位成交额前300）",
+    "btc_annualized_pct": 11.6,
+    "eth_annualized_pct": 13.7,
+    "finding": "资金费符号与动量同向：反转族净再降0.14-0.58bp，动量族少亏0.57-1.02bp",
+    "verdict": "mom20 含费仍未转正（-0.50bp, t=-0.11），判定不变",
+    "bugs_fixed": [
+     "np.add.at 对列视图 fancy 写入落临时副本，矩阵恒 0",
+     "ts//86400000 得天数序号 vs day_ms 毫秒时间戳，量纲错导致 valid 恒为 0"
+    ]
    }
   }
  ]
