@@ -1,0 +1,1098 @@
+{
+ "panel": {
+  "days": 91,
+  "symbols": 508,
+  "first": "2026-09-01",
+  "last": "2026-11-30"
+ },
+ "oos_window": {
+  "start": "2026-11-01",
+  "end": "2026-11-30",
+  "days": 30
+ },
+ "settings": {
+  "cost_one_way": 0.0005,
+  "min_qv": 1000000.0,
+  "layers": 3,
+  "within_frac": 0.3,
+  "warm": 21
+ },
+ "caveat": "样本外约 30 个交易日，块自助 CI 极宽。本表只用于判断方向与成本结构，不能作为显著性结论。",
+ "table": [
+  {
+   "策略": "rev1",
+   "净收益 bp/日": -24.495,
+   "t(NW)": -1.71,
+   "95%CI": "[-51.89, 12.193]",
+   "毛收益": -17.495,
+   "成本": 7.0,
+   "换手": 1.4,
+   "窗口累计%": -7.103,
+   "A16 参照": -4.35
+  },
+  {
+   "策略": "rev5",
+   "净收益 bp/日": 33.255,
+   "t(NW)": 1.35,
+   "95%CI": "[-18.398, 81.235]",
+   "毛收益": 36.966,
+   "成本": 3.711,
+   "换手": 0.7422,
+   "窗口累计%": 9.644,
+   "A16 参照": -2.31
+  },
+  {
+   "策略": "mom20",
+   "净收益 bp/日": 34.513,
+   "t(NW)": 1.5,
+   "95%CI": "[-25.501, 84.105]",
+   "毛收益": 36.837,
+   "成本": 2.324,
+   "换手": 0.4649,
+   "窗口累计%": 10.009,
+   "A16 参照": -0.56
+  },
+  {
+   "策略": "liq_tilt",
+   "净收益 bp/日": 23.615,
+   "t(NW)": 1.29,
+   "95%CI": "[-21.059, 62.578]",
+   "毛收益": 25.712,
+   "成本": 2.097,
+   "换手": 0.4194,
+   "窗口累计%": 6.848,
+   "A16 参照": 11.04
+  },
+  {
+   "策略": "rev1_f",
+   "净收益 bp/日": "—",
+   "t(NW)": "—",
+   "95%CI": "—",
+   "毛收益": "—",
+   "成本": "—",
+   "换手": "—",
+   "窗口累计%": "—",
+   "A16 参照": "-0.14 ~ -0.58 相对 rev1"
+  }
+ ],
+ "strategies": [
+  {
+   "name": "rev1",
+   "status": "OK",
+   "signal": "1 日反转：层内取昨日跌最多做多、涨最多做空",
+   "n_eval_days": 29,
+   "gross_bp": -17.495,
+   "cost_bp": 7.0,
+   "net_bp": -24.495,
+   "net_t_nw": -1.71,
+   "net_ci95_bp": [
+    -51.89,
+    12.193
+   ],
+   "avg_turnover": 1.4,
+   "hit_rate": 0.4483,
+   "avg_legs": 243.2,
+   "window_return_pct": -7.103,
+   "backtest_ref_bp": -4.35,
+   "daily": [
+    {
+     "date": "2026-11-01",
+     "gross_bp": -99.323,
+     "turnover": 1.4561,
+     "cost_bp": 7.281,
+     "net_bp": -106.604,
+     "legs": 216
+    },
+    {
+     "date": "2026-11-02",
+     "gross_bp": 7.06,
+     "turnover": 1.4472,
+     "cost_bp": 7.236,
+     "net_bp": -0.176,
+     "legs": 246
+    },
+    {
+     "date": "2026-11-03",
+     "gross_bp": -38.197,
+     "turnover": 1.3659,
+     "cost_bp": 6.829,
+     "net_bp": -45.027,
+     "legs": 216
+    },
+    {
+     "date": "2026-11-04",
+     "gross_bp": -17.398,
+     "turnover": 1.447,
+     "cost_bp": 7.235,
+     "net_bp": -24.632,
+     "legs": 264
+    },
+    {
+     "date": "2026-11-05",
+     "gross_bp": 81.487,
+     "turnover": 1.4043,
+     "cost_bp": 7.021,
+     "net_bp": 74.466,
+     "legs": 282
+    },
+    {
+     "date": "2026-11-06",
+     "gross_bp": -61.252,
+     "turnover": 1.3688,
+     "cost_bp": 6.844,
+     "net_bp": -68.096,
+     "legs": 240
+    },
+    {
+     "date": "2026-11-07",
+     "gross_bp": -116.968,
+     "turnover": 1.6583,
+     "cost_bp": 8.292,
+     "net_bp": -125.26,
+     "legs": 204
+    },
+    {
+     "date": "2026-11-08",
+     "gross_bp": -11.691,
+     "turnover": 1.4309,
+     "cost_bp": 7.154,
+     "net_bp": -18.846,
+     "legs": 246
+    },
+    {
+     "date": "2026-11-09",
+     "gross_bp": 122.44,
+     "turnover": 1.187,
+     "cost_bp": 5.935,
+     "net_bp": 116.505,
+     "legs": 246
+    },
+    {
+     "date": "2026-11-10",
+     "gross_bp": 67.449,
+     "turnover": 1.3415,
+     "cost_bp": 6.707,
+     "net_bp": 60.742,
+     "legs": 240
+    },
+    {
+     "date": "2026-11-11",
+     "gross_bp": 9.227,
+     "turnover": 1.3167,
+     "cost_bp": 6.583,
+     "net_bp": 2.644,
+     "legs": 222
+    },
+    {
+     "date": "2026-11-12",
+     "gross_bp": 216.288,
+     "turnover": 1.4035,
+     "cost_bp": 7.018,
+     "net_bp": 209.27,
+     "legs": 228
+    },
+    {
+     "date": "2026-11-13",
+     "gross_bp": -211.011,
+     "turnover": 1.3488,
+     "cost_bp": 6.744,
+     "net_bp": -217.755,
+     "legs": 258
+    },
+    {
+     "date": "2026-11-14",
+     "gross_bp": 41.033,
+     "turnover": 1.3129,
+     "cost_bp": 6.565,
+     "net_bp": 34.469,
+     "legs": 294
+    },
+    {
+     "date": "2026-11-15",
+     "gross_bp": 8.684,
+     "turnover": 1.4966,
+     "cost_bp": 7.483,
+     "net_bp": 1.201,
+     "legs": 252
+    },
+    {
+     "date": "2026-11-16",
+     "gross_bp": -41.499,
+     "turnover": 1.4206,
+     "cost_bp": 7.103,
+     "net_bp": -48.602,
+     "legs": 234
+    },
+    {
+     "date": "2026-11-17",
+     "gross_bp": -134.267,
+     "turnover": 1.4146,
+     "cost_bp": 7.073,
+     "net_bp": -141.34,
+     "legs": 246
+    },
+    {
+     "date": "2026-11-18",
+     "gross_bp": 13.525,
+     "turnover": 1.5285,
+     "cost_bp": 7.642,
+     "net_bp": 5.882,
+     "legs": 234
+    },
+    {
+     "date": "2026-11-19",
+     "gross_bp": -152.872,
+     "turnover": 1.2833,
+     "cost_bp": 6.417,
+     "net_bp": -159.288,
+     "legs": 240
+    },
+    {
+     "date": "2026-11-20",
+     "gross_bp": -41.377,
+     "turnover": 1.3221,
+     "cost_bp": 6.611,
+     "net_bp": -47.987,
+     "legs": 286
+    },
+    {
+     "date": "2026-11-21",
+     "gross_bp": 20.743,
+     "turnover": 1.3001,
+     "cost_bp": 6.5,
+     "net_bp": 14.243,
+     "legs": 274
+    },
+    {
+     "date": "2026-11-22",
+     "gross_bp": 121.428,
+     "turnover": 1.466,
+     "cost_bp": 7.33,
+     "net_bp": 114.098,
+     "legs": 210
+    },
+    {
+     "date": "2026-11-23",
+     "gross_bp": -100.222,
+     "turnover": 1.4651,
+     "cost_bp": 7.326,
+     "net_bp": -107.548,
+     "legs": 258
+    },
+    {
+     "date": "2026-11-24",
+     "gross_bp": 177.38,
+     "turnover": 1.3411,
+     "cost_bp": 6.705,
+     "net_bp": 170.675,
+     "legs": 240
+    },
+    {
+     "date": "2026-11-25",
+     "gross_bp": -136.474,
+     "turnover": 1.4109,
+     "cost_bp": 7.054,
+     "net_bp": -143.528,
+     "legs": 258
+    },
+    {
+     "date": "2026-11-26",
+     "gross_bp": -260.176,
+     "turnover": 1.4264,
+     "cost_bp": 7.132,
+     "net_bp": -267.307,
+     "legs": 222
+    },
+    {
+     "date": "2026-11-27",
+     "gross_bp": -112.234,
+     "turnover": 1.4309,
+     "cost_bp": 7.154,
+     "net_bp": -119.389,
+     "legs": 246
+    },
+    {
+     "date": "2026-11-28",
+     "gross_bp": 55.06,
+     "turnover": 1.4309,
+     "cost_bp": 7.154,
+     "net_bp": 47.906,
+     "legs": 222
+    },
+    {
+     "date": "2026-11-29",
+     "gross_bp": 85.814,
+     "turnover": 1.3747,
+     "cost_bp": 6.874,
+     "net_bp": 78.941,
+     "legs": 230
+    }
+   ]
+  },
+  {
+   "name": "rev5",
+   "status": "OK",
+   "signal": "5 日反转：层内取 5 日最弱做多、最强做空",
+   "n_eval_days": 29,
+   "gross_bp": 36.966,
+   "cost_bp": 3.711,
+   "net_bp": 33.255,
+   "net_t_nw": 1.35,
+   "net_ci95_bp": [
+    -18.398,
+    81.235
+   ],
+   "avg_turnover": 0.7422,
+   "hit_rate": 0.5862,
+   "avg_legs": 243.2,
+   "window_return_pct": 9.644,
+   "backtest_ref_bp": -2.31,
+   "daily": [
+    {
+     "date": "2026-11-01",
+     "gross_bp": -156.031,
+     "turnover": 0.6579,
+     "cost_bp": 3.289,
+     "net_bp": -159.321,
+     "legs": 216
+    },
+    {
+     "date": "2026-11-02",
+     "gross_bp": 56.03,
+     "turnover": 0.7561,
+     "cost_bp": 3.78,
+     "net_bp": 52.25,
+     "legs": 246
+    },
+    {
+     "date": "2026-11-03",
+     "gross_bp": 123.88,
+     "turnover": 0.8699,
+     "cost_bp": 4.35,
+     "net_bp": 119.53,
+     "legs": 216
+    },
+    {
+     "date": "2026-11-04",
+     "gross_bp": -132.224,
+     "turnover": 0.9924,
+     "cost_bp": 4.962,
+     "net_bp": -137.186,
+     "legs": 264
+    },
+    {
+     "date": "2026-11-05",
+     "gross_bp": 219.469,
+     "turnover": 0.7589,
+     "cost_bp": 3.794,
+     "net_bp": 215.674,
+     "legs": 282
+    },
+    {
+     "date": "2026-11-06",
+     "gross_bp": -79.124,
+     "turnover": 0.766,
+     "cost_bp": 3.83,
+     "net_bp": -82.954,
+     "legs": 240
+    },
+    {
+     "date": "2026-11-07",
+     "gross_bp": 215.178,
+     "turnover": 0.775,
+     "cost_bp": 3.875,
+     "net_bp": 211.303,
+     "legs": 204
+    },
+    {
+     "date": "2026-11-08",
+     "gross_bp": -23.884,
+     "turnover": 0.7967,
+     "cost_bp": 3.984,
+     "net_bp": -27.867,
+     "legs": 246
+    },
+    {
+     "date": "2026-11-09",
+     "gross_bp": 63.519,
+     "turnover": 0.5772,
+     "cost_bp": 2.886,
+     "net_bp": 60.633,
+     "legs": 246
+    },
+    {
+     "date": "2026-11-10",
+     "gross_bp": 207.908,
+     "turnover": 0.7073,
+     "cost_bp": 3.537,
+     "net_bp": 204.371,
+     "legs": 240
+    },
+    {
+     "date": "2026-11-11",
+     "gross_bp": 146.864,
+     "turnover": 0.7667,
+     "cost_bp": 3.833,
+     "net_bp": 143.031,
+     "legs": 222
+    },
+    {
+     "date": "2026-11-12",
+     "gross_bp": 235.138,
+     "turnover": 0.6053,
+     "cost_bp": 3.026,
+     "net_bp": 232.112,
+     "legs": 228
+    },
+    {
+     "date": "2026-11-13",
+     "gross_bp": -79.062,
+     "turnover": 0.8217,
+     "cost_bp": 4.109,
+     "net_bp": -83.17,
+     "legs": 258
+    },
+    {
+     "date": "2026-11-14",
+     "gross_bp": 84.464,
+     "turnover": 0.8435,
+     "cost_bp": 4.218,
+     "net_bp": 80.246,
+     "legs": 294
+    },
+    {
+     "date": "2026-11-15",
+     "gross_bp": -5.933,
+     "turnover": 0.7143,
+     "cost_bp": 3.571,
+     "net_bp": -9.505,
+     "legs": 252
+    },
+    {
+     "date": "2026-11-16",
+     "gross_bp": 206.479,
+     "turnover": 0.6984,
+     "cost_bp": 3.492,
+     "net_bp": 202.987,
+     "legs": 234
+    },
+    {
+     "date": "2026-11-17",
+     "gross_bp": -239.958,
+     "turnover": 0.626,
+     "cost_bp": 3.13,
+     "net_bp": -243.089,
+     "legs": 246
+    },
+    {
+     "date": "2026-11-18",
+     "gross_bp": -194.282,
+     "turnover": 0.7073,
+     "cost_bp": 3.537,
+     "net_bp": -197.819,
+     "legs": 234
+    },
+    {
+     "date": "2026-11-19",
+     "gross_bp": -126.232,
+     "turnover": 0.775,
+     "cost_bp": 3.875,
+     "net_bp": -130.107,
+     "legs": 240
+    },
+    {
+     "date": "2026-11-20",
+     "gross_bp": -10.596,
+     "turnover": 0.837,
+     "cost_bp": 4.185,
+     "net_bp": -14.781,
+     "legs": 286
+    },
+    {
+     "date": "2026-11-21",
+     "gross_bp": 125.329,
+     "turnover": 0.5864,
+     "cost_bp": 2.932,
+     "net_bp": 122.397,
+     "legs": 274
+    },
+    {
+     "date": "2026-11-22",
+     "gross_bp": 188.603,
+     "turnover": 0.838,
+     "cost_bp": 4.19,
+     "net_bp": 184.413,
+     "legs": 210
+    },
+    {
+     "date": "2026-11-23",
+     "gross_bp": -233.296,
+     "turnover": 0.7984,
+     "cost_bp": 3.992,
+     "net_bp": -237.288,
+     "legs": 258
+    },
+    {
+     "date": "2026-11-24",
+     "gross_bp": 189.563,
+     "turnover": 0.6822,
+     "cost_bp": 3.411,
+     "net_bp": 186.152,
+     "legs": 240
+    },
+    {
+     "date": "2026-11-25",
+     "gross_bp": 48.188,
+     "turnover": 0.7907,
+     "cost_bp": 3.953,
+     "net_bp": 44.235,
+     "legs": 258
+    },
+    {
+     "date": "2026-11-26",
+     "gross_bp": -37.783,
+     "turnover": 0.7984,
+     "cost_bp": 3.992,
+     "net_bp": -41.775,
+     "legs": 222
+    },
+    {
+     "date": "2026-11-27",
+     "gross_bp": 14.938,
+     "turnover": 0.626,
+     "cost_bp": 3.13,
+     "net_bp": 11.808,
+     "legs": 246
+    },
+    {
+     "date": "2026-11-28",
+     "gross_bp": 177.229,
+     "turnover": 0.7317,
+     "cost_bp": 3.659,
+     "net_bp": 173.57,
+     "legs": 222
+    },
+    {
+     "date": "2026-11-29",
+     "gross_bp": 87.629,
+     "turnover": 0.6188,
+     "cost_bp": 3.094,
+     "net_bp": 84.535,
+     "legs": 230
+    }
+   ]
+  },
+  {
+   "name": "mom20",
+   "status": "OK",
+   "signal": "20 日动量：层内取最强做多、最弱做空",
+   "n_eval_days": 29,
+   "gross_bp": 36.837,
+   "cost_bp": 2.324,
+   "net_bp": 34.513,
+   "net_t_nw": 1.5,
+   "net_ci95_bp": [
+    -25.501,
+    84.105
+   ],
+   "avg_turnover": 0.4649,
+   "hit_rate": 0.5517,
+   "avg_legs": 243.2,
+   "window_return_pct": 10.009,
+   "backtest_ref_bp": -0.56,
+   "daily": [
+    {
+     "date": "2026-11-01",
+     "gross_bp": 248.41,
+     "turnover": 0.4298,
+     "cost_bp": 2.149,
+     "net_bp": 246.261,
+     "legs": 216
+    },
+    {
+     "date": "2026-11-02",
+     "gross_bp": -26.78,
+     "turnover": 0.4797,
+     "cost_bp": 2.398,
+     "net_bp": -29.178,
+     "legs": 246
+    },
+    {
+     "date": "2026-11-03",
+     "gross_bp": -38.255,
+     "turnover": 0.4878,
+     "cost_bp": 2.439,
+     "net_bp": -40.694,
+     "legs": 216
+    },
+    {
+     "date": "2026-11-04",
+     "gross_bp": 288.26,
+     "turnover": 0.5909,
+     "cost_bp": 2.955,
+     "net_bp": 285.305,
+     "legs": 264
+    },
+    {
+     "date": "2026-11-05",
+     "gross_bp": -370.236,
+     "turnover": 0.3617,
+     "cost_bp": 1.809,
+     "net_bp": -372.044,
+     "legs": 282
+    },
+    {
+     "date": "2026-11-06",
+     "gross_bp": 141.602,
+     "turnover": 0.5319,
+     "cost_bp": 2.66,
+     "net_bp": 138.942,
+     "legs": 240
+    },
+    {
+     "date": "2026-11-07",
+     "gross_bp": 587.082,
+     "turnover": 0.5417,
+     "cost_bp": 2.708,
+     "net_bp": 584.374,
+     "legs": 204
+    },
+    {
+     "date": "2026-11-08",
+     "gross_bp": 103.109,
+     "turnover": 0.561,
+     "cost_bp": 2.805,
+     "net_bp": 100.304,
+     "legs": 246
+    },
+    {
+     "date": "2026-11-09",
+     "gross_bp": -114.01,
+     "turnover": 0.2602,
+     "cost_bp": 1.301,
+     "net_bp": -115.311,
+     "legs": 246
+    },
+    {
+     "date": "2026-11-10",
+     "gross_bp": -163.509,
+     "turnover": 0.3252,
+     "cost_bp": 1.626,
+     "net_bp": -165.135,
+     "legs": 240
+    },
+    {
+     "date": "2026-11-11",
+     "gross_bp": -224.782,
+     "turnover": 0.3917,
+     "cost_bp": 1.958,
+     "net_bp": -226.74,
+     "legs": 222
+    },
+    {
+     "date": "2026-11-12",
+     "gross_bp": -188.662,
+     "turnover": 0.3772,
+     "cost_bp": 1.886,
+     "net_bp": -190.548,
+     "legs": 228
+    },
+    {
+     "date": "2026-11-13",
+     "gross_bp": 360.207,
+     "turnover": 0.5504,
+     "cost_bp": 2.752,
+     "net_bp": 357.455,
+     "legs": 258
+    },
+    {
+     "date": "2026-11-14",
+     "gross_bp": 11.552,
+     "turnover": 0.4898,
+     "cost_bp": 2.449,
+     "net_bp": 9.103,
+     "legs": 294
+    },
+    {
+     "date": "2026-11-15",
+     "gross_bp": 53.38,
+     "turnover": 0.5238,
+     "cost_bp": 2.619,
+     "net_bp": 50.761,
+     "legs": 252
+    },
+    {
+     "date": "2026-11-16",
+     "gross_bp": -118.989,
+     "turnover": 0.4206,
+     "cost_bp": 2.103,
+     "net_bp": -121.092,
+     "legs": 234
+    },
+    {
+     "date": "2026-11-17",
+     "gross_bp": 78.195,
+     "turnover": 0.3821,
+     "cost_bp": 1.911,
+     "net_bp": 76.284,
+     "legs": 246
+    },
+    {
+     "date": "2026-11-18",
+     "gross_bp": 86.307,
+     "turnover": 0.4797,
+     "cost_bp": 2.398,
+     "net_bp": 83.908,
+     "legs": 234
+    },
+    {
+     "date": "2026-11-19",
+     "gross_bp": 318.987,
+     "turnover": 0.45,
+     "cost_bp": 2.25,
+     "net_bp": 316.737,
+     "legs": 240
+    },
+    {
+     "date": "2026-11-20",
+     "gross_bp": 30.751,
+     "turnover": 0.5576,
+     "cost_bp": 2.788,
+     "net_bp": 27.963,
+     "legs": 286
+    },
+    {
+     "date": "2026-11-21",
+     "gross_bp": -5.469,
+     "turnover": 0.3211,
+     "cost_bp": 1.605,
+     "net_bp": -7.074,
+     "legs": 274
+    },
+    {
+     "date": "2026-11-22",
+     "gross_bp": -49.191,
+     "turnover": 0.59,
+     "cost_bp": 2.95,
+     "net_bp": -52.141,
+     "legs": 210
+    },
+    {
+     "date": "2026-11-23",
+     "gross_bp": 313.111,
+     "turnover": 0.6357,
+     "cost_bp": 3.178,
+     "net_bp": 309.933,
+     "legs": 258
+    },
+    {
+     "date": "2026-11-24",
+     "gross_bp": -265.834,
+     "turnover": 0.4109,
+     "cost_bp": 2.054,
+     "net_bp": -267.889,
+     "legs": 240
+    },
+    {
+     "date": "2026-11-25",
+     "gross_bp": -193.008,
+     "turnover": 0.4419,
+     "cost_bp": 2.209,
+     "net_bp": -195.217,
+     "legs": 258
+    },
+    {
+     "date": "2026-11-26",
+     "gross_bp": 55.999,
+     "turnover": 0.5504,
+     "cost_bp": 2.752,
+     "net_bp": 53.247,
+     "legs": 222
+    },
+    {
+     "date": "2026-11-27",
+     "gross_bp": 184.748,
+     "turnover": 0.4309,
+     "cost_bp": 2.154,
+     "net_bp": 182.594,
+     "legs": 246
+    },
+    {
+     "date": "2026-11-28",
+     "gross_bp": 176.149,
+     "turnover": 0.4553,
+     "cost_bp": 2.276,
+     "net_bp": 173.872,
+     "legs": 222
+    },
+    {
+     "date": "2026-11-29",
+     "gross_bp": -210.847,
+     "turnover": 0.453,
+     "cost_bp": 2.265,
+     "net_bp": -213.112,
+     "legs": 230
+    }
+   ]
+  },
+  {
+   "name": "liq_tilt",
+   "status": "OK",
+   "signal": "纯流动性倾斜：低流动性层全多、高流动性层全空，不看信号",
+   "n_eval_days": 29,
+   "gross_bp": 25.712,
+   "cost_bp": 2.097,
+   "net_bp": 23.615,
+   "net_t_nw": 1.29,
+   "net_ci95_bp": [
+    -21.059,
+    62.578
+   ],
+   "avg_turnover": 0.4194,
+   "hit_rate": 0.5862,
+   "avg_legs": 273.3,
+   "window_return_pct": 6.848,
+   "backtest_ref_bp": 11.04,
+   "daily": [
+    {
+     "date": "2026-11-01",
+     "gross_bp": 145.535,
+     "turnover": 0.3333,
+     "cost_bp": 1.667,
+     "net_bp": 143.868,
+     "legs": 244
+    },
+    {
+     "date": "2026-11-02",
+     "gross_bp": 81.189,
+     "turnover": 0.4453,
+     "cost_bp": 2.226,
+     "net_bp": 78.963,
+     "legs": 274
+    },
+    {
+     "date": "2026-11-03",
+     "gross_bp": -82.912,
+     "turnover": 0.4307,
+     "cost_bp": 2.153,
+     "net_bp": -85.066,
+     "legs": 245
+    },
+    {
+     "date": "2026-11-04",
+     "gross_bp": -157.224,
+     "turnover": 0.6351,
+     "cost_bp": 3.176,
+     "net_bp": -160.399,
+     "legs": 296
+    },
+    {
+     "date": "2026-11-05",
+     "gross_bp": 72.105,
+     "turnover": 0.2607,
+     "cost_bp": 1.304,
+     "net_bp": 70.801,
+     "legs": 315
+    },
+    {
+     "date": "2026-11-06",
+     "gross_bp": -56.505,
+     "turnover": 0.5341,
+     "cost_bp": 2.671,
+     "net_bp": -59.176,
+     "legs": 272
+    },
+    {
+     "date": "2026-11-07",
+     "gross_bp": -306.034,
+     "turnover": 0.6618,
+     "cost_bp": 3.309,
+     "net_bp": -309.342,
+     "legs": 228
+    },
+    {
+     "date": "2026-11-08",
+     "gross_bp": 188.778,
+     "turnover": 0.7029,
+     "cost_bp": 3.514,
+     "net_bp": 185.264,
+     "legs": 276
+    },
+    {
+     "date": "2026-11-09",
+     "gross_bp": 92.765,
+     "turnover": 0.1667,
+     "cost_bp": 0.833,
+     "net_bp": 91.932,
+     "legs": 276
+    },
+    {
+     "date": "2026-11-10",
+     "gross_bp": -57.913,
+     "turnover": 0.1957,
+     "cost_bp": 0.978,
+     "net_bp": -58.892,
+     "legs": 270
+    },
+    {
+     "date": "2026-11-11",
+     "gross_bp": 120.861,
+     "turnover": 0.3481,
+     "cost_bp": 1.741,
+     "net_bp": 119.12,
+     "legs": 252
+    },
+    {
+     "date": "2026-11-12",
+     "gross_bp": -125.512,
+     "turnover": 0.2187,
+     "cost_bp": 1.094,
+     "net_bp": -126.606,
+     "legs": 256
+    },
+    {
+     "date": "2026-11-13",
+     "gross_bp": -29.032,
+     "turnover": 0.4828,
+     "cost_bp": 2.414,
+     "net_bp": -31.446,
+     "legs": 290
+    },
+    {
+     "date": "2026-11-14",
+     "gross_bp": 5.294,
+     "turnover": 0.4634,
+     "cost_bp": 2.317,
+     "net_bp": 2.977,
+     "legs": 328
+    },
+    {
+     "date": "2026-11-15",
+     "gross_bp": 118.274,
+     "turnover": 0.5305,
+     "cost_bp": 2.652,
+     "net_bp": 115.621,
+     "legs": 284
+    },
+    {
+     "date": "2026-11-16",
+     "gross_bp": 121.699,
+     "turnover": 0.3451,
+     "cost_bp": 1.725,
+     "net_bp": 119.974,
+     "legs": 264
+    },
+    {
+     "date": "2026-11-17",
+     "gross_bp": 81.976,
+     "turnover": 0.2681,
+     "cost_bp": 1.341,
+     "net_bp": 80.635,
+     "legs": 276
+    },
+    {
+     "date": "2026-11-18",
+     "gross_bp": -81.77,
+     "turnover": 0.3116,
+     "cost_bp": 1.558,
+     "net_bp": -83.328,
+     "legs": 260
+    },
+    {
+     "date": "2026-11-19",
+     "gross_bp": 130.071,
+     "turnover": 0.25,
+     "cost_bp": 1.25,
+     "net_bp": 128.821,
+     "legs": 272
+    },
+    {
+     "date": "2026-11-20",
+     "gross_bp": 20.149,
+     "turnover": 0.5812,
+     "cost_bp": 2.906,
+     "net_bp": 17.243,
+     "legs": 320
+    },
+    {
+     "date": "2026-11-21",
+     "gross_bp": -81.095,
+     "turnover": 0.1813,
+     "cost_bp": 0.906,
+     "net_bp": -82.001,
+     "legs": 308
+    },
+    {
+     "date": "2026-11-22",
+     "gross_bp": 72.678,
+     "turnover": 0.8312,
+     "cost_bp": 4.156,
+     "net_bp": 68.523,
+     "legs": 235
+    },
+    {
+     "date": "2026-11-23",
+     "gross_bp": 153.898,
+     "turnover": 0.6883,
+     "cost_bp": 3.442,
+     "net_bp": 150.456,
+     "legs": 291
+    },
+    {
+     "date": "2026-11-24",
+     "gross_bp": 139.25,
+     "turnover": 0.3306,
+     "cost_bp": 1.653,
+     "net_bp": 137.597,
+     "legs": 272
+    },
+    {
+     "date": "2026-11-25",
+     "gross_bp": -50.007,
+     "turnover": 0.319,
+     "cost_bp": 1.595,
+     "net_bp": -51.602,
+     "legs": 289
+    },
+    {
+     "date": "2026-11-26",
+     "gross_bp": 404.257,
+     "turnover": 0.5268,
+     "cost_bp": 2.634,
+     "net_bp": 401.623,
+     "legs": 250
+    },
+    {
+     "date": "2026-11-27",
+     "gross_bp": -228.863,
+     "turnover": 0.4015,
+     "cost_bp": 2.007,
+     "net_bp": -230.871,
+     "legs": 274
+    },
+    {
+     "date": "2026-11-28",
+     "gross_bp": -68.008,
+     "turnover": 0.4161,
+     "cost_bp": 2.08,
+     "net_bp": -70.088,
+     "legs": 251
+    },
+    {
+     "date": "2026-11-29",
+     "gross_bp": 121.732,
+     "turnover": 0.3021,
+     "cost_bp": 1.51,
+     "net_bp": 120.222,
+     "legs": 259
+    }
+   ]
+  },
+  {
+   "name": "rev1_f",
+   "status": "not_run",
+   "ref_bp": "-0.14 ~ -0.58 相对 rev1",
+   "reason": "资金费需逐标的逐月拉取（200×3=600 请求），且 A16 已确定反转族因资金费再降 0.14–0.58bp。样本外不重复确认。"
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "panel": {
+  "days": 91,
+  "symbols": 508
+ },
+ "min_qv": 1000000.0,
+ "cost_one_way": 0.0005,
+ "mom20": {
+  "layered": {
+   "n_days": 29,
+   "gross_bp": 36.84,
+   "median_bp": 30.75,
+   "positive_days": 16,
+   "top3_symbols": [
+    {
+     "sym": "EVAAUSDT",
+     "contrib_bp": 446.8
+    },
+    {
+     "sym": "JCTUSDT",
+     "contrib_bp": 202.0
+    },
+    {
+     "sym": "PORTALUSDT",
+     "contrib_bp": 135.0
+    }
+   ],
+   "top3_share_pct": 73.4,
+   "mean_excl_top3_bp": 10.94
+  },
+  "flat": {
+   "n_days": 29,
+   "gross_bp": 36.08,
+   "median_bp": 13.37,
+   "positive_days": 16,
+   "top3_symbols": [
+    {
+     "sym": "EVAAUSDT",
+     "contrib_bp": 445.5
+    },
+    {
+     "sym": "JCTUSDT",
+     "contrib_bp": 192.1
+    },
+    {
+     "sym": "PORTALUSDT",
+     "contrib_bp": 133.2
+    }
+   ],
+   "top3_share_pct": 73.7,
+   "mean_excl_top3_bp": 10.6
+  },
+  "by_layer_gross_bp": {
+   "layer0": 9.18,
+   "layer1": 40.58,
+   "layer2": 60.75
+  }
+ },
+ "rev1": {
+  "layered": {
+   "n_days": 29,
+   "gross_bp": -17.49,
+   "median_bp": -11.69,
+   "positive_days": 14,
+   "top3_symbols": [
+    {
+     "sym": "JCTUSDT",
+     "contrib_bp": -402.1
+    },
+    {
+     "sym": "PORTALUSDT",
+     "contrib_bp": -251.0
+    },
+    {
+     "sym": "BLESSUSDT",
+     "contrib_bp": -249.2
+    }
+   ],
+   "top3_share_pct": 177.9,
+   "mean_excl_top3_bp": 15.19
+  },
+  "flat": {
+   "n_days": 29,
+   "gross_bp": -16.41,
+   "median_bp": -11.23,
+   "positive_days": 13,
+   "top3_symbols": [
+    {
+     "sym": "JCTUSDT",
+     "contrib_bp": -400.7
+    },
+    {
+     "sym": "BLESSUSDT",
+     "contrib_bp": -254.4
+    },
+    {
+     "sym": "AKEUSDT",
+     "contrib_bp": 222.1
+    }
+   ],
+   "top3_share_pct": 91.0,
+   "mean_excl_top3_bp": -1.65
+  },
+  "by_layer_gross_bp": {
+   "layer0": -4.77,
+   "layer1": -25.1,
+   "layer2": -22.62
+  }
+ },
+ "rev5": {
+  "layered": {
+   "n_days": 29,
+   "gross_bp": 36.97,
+   "median_bp": 56.03,
+   "positive_days": 17,
+   "top3_symbols": [
+    {
+     "sym": "JCTUSDT",
+     "contrib_bp": 354.1
+    },
+    {
+     "sym": "AGTUSDT",
+     "contrib_bp": 249.5
+    },
+    {
+     "sym": "AKEUSDT",
+     "contrib_bp": 168.6
+    }
+   ],
+   "top3_share_pct": 72.0,
+   "mean_excl_top3_bp": 11.53
+  },
+  "flat": {
+   "n_days": 29,
+   "gross_bp": 28.53,
+   "median_bp": 68.63,
+   "positive_days": 17,
+   "top3_symbols": [
+    {
+     "sym": "JCTUSDT",
+     "contrib_bp": 350.5
+    },
+    {
+     "sym": "AGTUSDT",
+     "contrib_bp": 242.8
+    },
+    {
+     "sym": "AKEUSDT",
+     "contrib_bp": 167.3
+    }
+   ],
+   "top3_share_pct": 91.9,
+   "mean_excl_top3_bp": 2.57
+  },
+  "by_layer_gross_bp": {
+   "layer0": 43.91,
+   "layer1": -29.7,
+   "layer2": 96.68
+  }
+ },
+ "verdict_note": "mom20 的样本外正值高度依赖少数标的（前3占比>50%）且逐层表现不一致时，应判为选择偏差 + 少数币行情，不构成策略结论。rev1 的负值则与全样本方向一致且逐层一致，可作为「回测失败在样本外成立」的证据。"
+}

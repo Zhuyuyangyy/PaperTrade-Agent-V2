@@ -1,0 +1,120 @@
+{
+ "strategy": "rev5",
+ "created_at": "2026-12-01T07:10:53.533003+00:00",
+ "initial_cash": 1000.0,
+ "cash": 1008.1255552581492,
+ "positions": {
+  "AAVEUSDT": {
+   "qty": -0.4,
+   "avg": 96.83031600000001
+  },
+  "AGTUSDT": {
+   "qty": 3604.0,
+   "avg": 0.011561156000000001
+  },
+  "ARBUSDT": {
+   "qty": -358.1,
+   "avg": 0.116328366
+  },
+  "ARIAUSDT": {
+   "qty": 174.0,
+   "avg": 0.23867386499999999
+  },
+  "BCHUSDT": {
+   "qty": -0.193,
+   "avg": 214.90850700000001
+  },
+  "BLESSUSDT": {
+   "qty": 2957.0,
+   "avg": 0.014091409
+  },
+  "BTWUSDT": {
+   "qty": -18.0,
+   "avg": 2.23547643
+  },
+  "BULLAUSDT": {
+   "qty": 864.0,
+   "avg": 0.048184818
+  },
+  "EULUSDT": {
+   "qty": -34.1,
+   "avg": 1.22157783
+  },
+  "FIGHTUSDT": {
+   "qty": -2668.0,
+   "avg": 0.0156114387
+  },
+  "LIGHTUSDT": {
+   "qty": -155.0,
+   "avg": 0.26767323
+  },
+  "LITUSDT": {
+   "qty": -14.3,
+   "avg": 2.90130984
+  },
+  "MANTRAUSDT": {
+   "qty": 18601.0,
+   "avg": 0.002240224
+  },
+  "MARSCOINUSDT": {
+   "qty": -1148.0,
+   "avg": 0.036276372
+  },
+  "MMTUSDT": {
+   "qty": 350.0,
+   "avg": 0.11881188
+  },
+  "OUSDT": {
+   "qty": 74.0,
+   "avg": 0.55945594
+  },
+  "PUMPUSDT": {
+   "qty": -14357.0,
+   "avg": 0.0029017098
+  },
+  "QNTUSDT": {
+   "qty": 0.2,
+   "avg": 145.15451399999998
+  },
+  "RIVERUSDT": {
+   "qty": -34.6,
+   "avg": 1.20177981
+  },
+  "SWARMSUSDT": {
+   "qty": -5437.0,
+   "avg": 0.0076622337
+  },
+  "TRUMPUSDT": {
+   "qty": 53.28,
+   "avg": 0.7820782000000001
+  },
+  "TRXUSDT": {
+   "qty": 143.0,
+   "avg": 0.290069004
+  },
+  "WLFIUSDT": {
+   "qty": 3070.0,
+   "avg": 0.013571357000000001
+  },
+  "XMRUSDT": {
+   "qty": 0.106,
+   "avg": 390.799076
+  }
+ },
+ "fees_paid": 0.39254212455068005,
+ "funding_paid": 0.0,
+ "realized": 0.0,
+ "n_fills": 24,
+ "n_rejects": 0,
+ "reject_codes": {},
+ "last_bar_ms": 1796109053533,
+ "equity_curve": [
+  [
+   "2026-12-01T07:10:53.533666+00:00",
+   999.5093
+  ]
+ ],
+ "anomaly_streak": 0,
+ "halted": false,
+ "reset_attempts": 0
+}

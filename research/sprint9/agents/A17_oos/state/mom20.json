@@ -1,0 +1,120 @@
+{
+ "strategy": "mom20",
+ "created_at": "2026-12-01T07:10:53.534814+00:00",
+ "initial_cash": 1000.0,
+ "cash": 999.511930229877,
+ "positions": {
+  "AGTUSDT": {
+   "qty": -3604.0,
+   "avg": 0.011558844
+  },
+  "ARBUSDT": {
+   "qty": -358.1,
+   "avg": 0.116328366
+  },
+  "ARIAUSDT": {
+   "qty": 174.0,
+   "avg": 0.23867386499999999
+  },
+  "ASTERUSDT": {
+   "qty": -86.0,
+   "avg": 0.48335166
+  },
+  "AVAXUSDT": {
+   "qty": -6.0,
+   "avg": 6.619338
+  },
+  "BCHUSDT": {
+   "qty": 0.193,
+   "avg": 214.951493
+  },
+  "BLESSUSDT": {
+   "qty": 2957.0,
+   "avg": 0.014091409
+  },
+  "BTWUSDT": {
+   "qty": 18.0,
+   "avg": 2.23592357
+  },
+  "EULUSDT": {
+   "qty": 34.1,
+   "avg": 1.22182217
+  },
+  "FIGHTUSDT": {
+   "qty": 2668.0,
+   "avg": 0.0156145613
+  },
+  "FILUSDT": {
+   "qty": -79.10000000000001,
+   "avg": 0.52664733
+  },
+  "IDOLUSDT": {
+   "qty": -1931.0,
+   "avg": 0.021569842800000003
+  },
+  "LIGHTUSDT": {
+   "qty": 155.0,
+   "avg": 0.26772677
+  },
+  "MANTRAUSDT": {
+   "qty": -18601.0,
+   "avg": 0.0022397759999999997
+  },
+  "MMTUSDT": {
+   "qty": 350.0,
+   "avg": 0.11881188
+  },
+  "OUSDT": {
+   "qty": 74.0,
+   "avg": 0.55945594
+  },
+  "REUSDT": {
+   "qty": -196.0,
+   "avg": 0.2119788
+  },
+  "RIVERUSDT": {
+   "qty": 34.6,
+   "avg": 1.20202019
+  },
+  "SWARMSUSDT": {
+   "qty": 5437.0,
+   "avg": 0.0076637662999999995
+  },
+  "TRUMPUSDT": {
+   "qty": -53.28,
+   "avg": 0.7819218
+  },
+  "USELESSUSDT": {
+   "qty": -464.0,
+   "avg": 0.089621037
+  },
+  "VVVUSDT": {
+   "qty": 1.58,
+   "avg": 26.286628399999998
+  },
+  "WLFIUSDT": {
+   "qty": -3070.0,
+   "avg": 0.013568643
+  },
+  "XMRUSDT": {
+   "qty": -0.106,
+   "avg": 390.72092399999997
+  }
+ },
+ "fees_paid": 0.3979846160235601,
+ "funding_paid": 0.0,
+ "realized": 0.0,
+ "n_fills": 24,
+ "n_rejects": 0,
+ "reject_codes": {},
+ "last_bar_ms": 1796109053535,
+ "equity_curve": [
+  [
+   "2026-12-01T07:10:53.535386+00:00",
+   999.5025
+  ]
+ ],
+ "anomaly_streak": 0,
+ "halted": false,
+ "reset_attempts": 0
+}

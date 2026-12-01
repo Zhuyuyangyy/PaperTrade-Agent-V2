@@ -1,0 +1,79 @@
+{
+ "purpose": "验证 eval_multi.py 的代码路径能在 A16 全样本上复现原结论",
+ "panel": {
+  "days": 2496,
+  "symbols": 1080,
+  "first": "2020-01-01",
+  "last": "2026-10-31"
+ },
+ "replicated_all": true,
+ "tolerance_bp": 0.05,
+ "mirror_max_abs_bp": 0.0,
+ "mirror_passed": true,
+ "rows": [
+  {
+   "name": "rev1",
+   "status": "OK",
+   "n_days": 2223,
+   "gross_bp": 2.679,
+   "cost_bp": 7.029,
+   "net_bp": -4.35,
+   "t_nw": -1.22,
+   "exp_gross": 2.68,
+   "exp_cost": 7.029,
+   "exp_net": -4.349,
+   "d_gross": -0.001,
+   "d_cost": 0.0,
+   "d_net": -0.001,
+   "reproduced": true
+  },
+  {
+   "name": "rev5",
+   "status": "OK",
+   "n_days": 2223,
+   "gross_bp": 0.929,
+   "cost_bp": 3.24,
+   "net_bp": -2.311,
+   "t_nw": -0.6,
+   "exp_gross": 0.933,
+   "exp_cost": 3.24,
+   "exp_net": -2.307,
+   "d_gross": -0.004,
+   "d_cost": 0.0,
+   "d_net": -0.004,
+   "reproduced": true
+  },
+  {
+   "name": "mom20",
+   "status": "OK",
+   "n_days": 2216,
+   "gross_bp": 1.239,
+   "cost_bp": 1.8,
+   "net_bp": -0.561,
+   "t_nw": -0.13,
+   "exp_gross": 1.239,
+   "exp_cost": 1.8,
+   "exp_net": -0.561,
+   "d_gross": 0.0,
+   "d_cost": 0.0,
+   "d_net": 0.0,
+   "reproduced": true
+  },
+  {
+   "name": "liq_tilt",
+   "status": "OK",
+   "n_days": 2223,
+   "gross_bp": 11.474,
+   "cost_bp": 0.433,
+   "net_bp": 11.041,
+   "t_nw": 3.53,
+   "exp_gross": 11.475,
+   "exp_cost": 0.433,
+   "exp_net": 11.041,
+   "d_gross": -0.001,
+   "d_cost": 0.0,
+   "d_net": 0.0,
+   "reproduced": true
+  }
+ ]
+}
