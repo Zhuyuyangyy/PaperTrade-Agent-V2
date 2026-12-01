@@ -1,298 +1,326 @@
 {
-  "sprint": 9,
-  "opened_at": "2026-11-30",
-  "baseline_commit": "40949c0",
-  "baseline_verified": {
-    "branch": "main",
-    "worktree_clean": true,
-    "tests": "1282 passed, 2 skipped (self-run 2026-11-30 23:5x)",
-    "note": "不采信转述，主 Agent 亲自跑过"
+ "sprint": 9,
+ "opened_at": "2026-11-30",
+ "baseline_commit": "40949c0",
+ "baseline_verified": {
+  "branch": "main",
+  "worktree_clean": true,
+  "tests": "1282 passed, 2 skipped (self-run 2026-11-30 23:5x)",
+  "note": "不采信转述，主 Agent 亲自跑过"
+ },
+ "governance": {
+  "fdr": "Benjamini-Hochberg, 全 sprint 单一池",
+  "min_fills_for_judgement": 10,
+  "min_fills_source": "pre-registered in spec.falsify_if (Sprint 8 已定，本轮沿用，不重设)",
+  "note": "每新增一个假设必须在此登记后才允许跑。跑完必须回填结果，含失败。"
+ },
+ "hypotheses": [
+  {
+   "id": "H9-01",
+   "axis": "cross-section",
+   "claim": "在 100+ 历史可交易标的（含退市）上，低流动性资产呈短期反转、高流动性资产呈日度动量",
+   "mechanism": "流动性提供者需要补偿；大币被做市商充分覆盖，小币价格冲击恢复慢",
+   "data": "35币真实缓存固定子集，2023-07至2026-10共40个信号月；含3个持有期退市标的；非随机、不能外推100+全宇宙",
+   "falsify_if": "按流动性分层后，两层方向一致，或分层后均无超额",
+   "status": "FAIL_FULL_UNIVERSE",
+   "owner": "A06",
+   "result_file": "research/sprint9/_out/A16_families.json",
+   "report": "research/sprint9/agents/A16_universe.md",
+   "verdict": "FAIL（1080标的全宇宙重检，非子集）",
+   "result": "A16 从本地 1080 symbol/2496 交易日离线重建面板重检：①有效独立资产 4.23（近2年465币），A06 的 1.74 是 35 币子集的低估；②静态低流动性倾斜：$1M 档净+11.04bp/d(t=3.53)，$10M 档+4.77bp(t=1.26)，$30M 档 -8.07bp(t=-1.57)，随质量门槛单调消失并转负 → 判定流动性伪影；③信号驱动横截面：rev1 毛+2.68bp/成本7.03bp→净-4.35bp，rev5/mom20 毛收益均在 ±1.3bp 内、净全负。",
+   "key_finding": "跨资产平均真实成交日收益相关0.5617，35币有效独立资产1.74；15个因子层IC平均绝对相关0.1435，有效独立检验10.23。缓存仅35/190锚点候选，不能外推100+全宇宙。",
+   "boundary": "100+ 全宇宙已实测（927 标的在 2026-10 有交易），不再是 INSUFFICIENT。未计入做空借币成本与退市结算（按最后收盘价，0% 结算假设）；资金费平均 1.56bp/8h（BTC 多头年化 17.1%），计入后只会更差。"
   },
-  "governance": {
-    "fdr": "Benjamini-Hochberg, 全 sprint 单一池",
-    "min_fills_for_judgement": 10,
-    "min_fills_source": "pre-registered in spec.falsify_if (Sprint 8 已定，本轮沿用，不重设)",
-    "note": "每新增一个假设必须在此登记后才允许跑。跑完必须回填结果，含失败。"
+  {
+   "id": "H9-02",
+   "axis": "cross-section",
+   "claim": "幸存者偏差修正后，Sprint 8 的横截面结论会改变",
+   "mechanism": "只保留存续标的会系统性高估多头、低估空头",
+   "data": "1094 symbol 的上市/退市月份",
+   "falsify_if": "含退市与不含退市的因子收益差 < 1 个标准差",
+   "status": "FAIL_DIAGNOSTIC_ONLY",
+   "owner": "A05",
+   "result_file": "research/sprint9/_out/pit_survivorship.json",
+   "result": "70个月含退市-20%情景 vs 仅存续月收益差 -0.2631pp，std 1.6859pp，|mean|/std=0.156<1，触发预注册证伪。",
+   "boundary": "不能推广为所有横截面因子不受幸存者偏差影响；具体因子由A06检验。",
+   "verdict": "FAIL（仅全池等权诊断）",
+   "report": "research/sprint9/agents/A05_pit_universe.md"
   },
-  "hypotheses": [
-    {
-      "id": "H9-01",
-      "axis": "cross-section",
-      "claim": "在 100+ 历史可交易标的（含退市）上，低流动性资产呈短期反转、高流动性资产呈日度动量",
-      "mechanism": "流动性提供者需要补偿；大币被做市商充分覆盖，小币价格冲击恢复慢",
-      "data": "35币真实缓存固定子集，2023-07至2026-10共40个信号月；含3个持有期退市标的；非随机、不能外推100+全宇宙",
-      "falsify_if": "按流动性分层后，两层方向一致，或分层后均无超额",
-      "status": "FAIL_SUBSET / INSUFFICIENT_FULL_UNIVERSE",
-      "owner": "A06",
-      "result_file": "research/sprint9/_out/xsec_factors.json",
-      "report": "research/sprint9/agents/A06_xsec.md",
-      "verdict": "NOT_SUPPORTED_ON_CACHED_SUBSET; FULL_UNIVERSE_BLOCKED",
-      "result": "最终版rev5 LOW IC=-0.0079（NW t=-0.19）、HIGH IC=-0.0641（t=-0.95），direction_opposite=false；LOW-HIGH差+0.0562，3月块自助95%CI[-0.0866,+0.1951]；15个主IC检验BH存活0。",
-      "key_finding": "跨资产平均真实成交日收益相关0.5617，35币有效独立资产1.74；15个因子层IC平均绝对相关0.1435，有效独立检验10.23。缓存仅35/190锚点候选，不能外推100+全宇宙。",
-      "boundary": "H9-01在35币子集上被证伪；100+全宇宙横截面仍未充分检验。最终版已剔除零成交陈旧bar、修正首月起点、精确换手与3月块自助CI。"
-    },
-    {
-      "id": "H9-02",
-      "axis": "cross-section",
-      "claim": "幸存者偏差修正后，Sprint 8 的横截面结论会改变",
-      "mechanism": "只保留存续标的会系统性高估多头、低估空头",
-      "data": "1094 symbol 的上市/退市月份",
-      "falsify_if": "含退市与不含退市的因子收益差 < 1 个标准差",
-      "status": "FAIL_DIAGNOSTIC_ONLY",
-      "owner": "A05",
-      "result_file": "research/sprint9/_out/pit_survivorship.json",
-      "result": "70个月含退市-20%情景 vs 仅存续月收益差 -0.2631pp，std 1.6859pp，|mean|/std=0.156<1，触发预注册证伪。",
-      "boundary": "不能推广为所有横截面因子不受幸存者偏差影响；具体因子由A06检验。",
-      "verdict": "FAIL（仅全池等权诊断）",
-      "report": "research/sprint9/agents/A05_pit_universe.md"
-    },
-    {
-      "id": "H9-03",
-      "axis": "order-flow",
-      "claim": "taker 主动成交量失衡（OFI 代理）对 1–15 分钟收益有扣费后仍可利用的预测力",
-      "mechanism": "主动买单消耗卖盘深度，短期价格压力未完全释放",
-      "data": "Binance 1m K 线含 taker_buy_volume",
-      "falsify_if": "信号衰减半衰期 < 2 根，或扣 8bp 往返后期望 <= 0",
-      "status": "FAIL",
-      "owner": "A02",
-      "verdict": "FAIL",
-      "result": "OFI 毛边 0.79bp vs 成本 8bp；48 个不重叠配置全负",
-      "key_finding": "OFI 的可预测成分是跨 2–15 根缓慢变化的失衡状态，不是瞬时脉冲：安慰剂延迟1根后 IC 保留 65–95%。量比分层显示放量 bar 上反转更强，但最强高量桶毛边仍只有 0.77bp，成本 8bp。机制描述限于这些可复现现象，不把「大单残影」当作已证实原因。"
-    },
-    {
-      "id": "H9-04",
-      "axis": "intraday",
-      "claim": "日线聚合掩盖了分钟级的短期反转，分钟级反转扣费后为正",
-      "mechanism": "流动性冲击后的价格恢复在日内完成，日线看不见",
-      "data": "Binance 1m K 线，BTC/ETH/SOL 试点",
-      "falsify_if": "换手成本 > 信号幅度（即盈亏平衡点高于可实现滑点）",
-      "status": "FAIL",
-      "owner": "A03",
-      "verdict": "FAIL",
-      "result_file": "research/sprint9/_out/minute_signals.json",
-      "report": "research/sprint9/agents/A03_minute.md",
-      "result": "最强毛收益 0.628bp vs 最低往返 4bp（6.4 倍）；0/147 组合净收益为正；21/21 衰减曲线从未越过 4bp",
-      "key_finding": "**日线方向是反的**：同一反转信号的捕获率在 1 分钟是 +3~4%，在日线是 −5~−11%。所以聚合不是「抹平效应」，是「变号」。两侧都不成立：分钟级存在但被成本否决，日线级别根本不存在。"
-    },
-    {
-      "id": "H9-05",
-      "axis": "carry",
-      "claim": "Carry 的收益衰减是市场状态依赖的，存在条件性持有仍有效的区间",
-      "mechanism": "杠杆需求在特定行情（急涨/高波动）下抬升资金费",
-      "data": "本地 funding + 现货/永续日线",
-      "falsify_if": "所有条件划分下的近 12 个月年化均低于同期 T-bill",
-      "status": "FAIL",
-      "owner": "A09",
-      "verdict": "FAIL",
-      "result": "条件化 0/19 跨过 T-bill；最好 fund30_gt0 近12m +0.87% vs 4.0%",
-      "key_finding": "门有预测力（fund7_gt2bp 开的日子多 +1.97bp/日 CI[1.20,2.79]），但信息价值仅 0.43pp/年，6 次往返/年就能付光（成本 0.38pp）。账严格对得上。",
-      "overturns": "推翻 Sprint 8「单调衰减」：13季为7降5升，2024Q4反弹至+4.88%。三段的5.18→2.58→0.87是分段假象。",
-      "cause": "观测到资金费水平与 BTC 季度收益相关 r=0.748（n=13，块自举95%CI [0.428,0.932]），且币间分散度收窄；这些事实不足以区分杠杆需求、套利资本进出、保证金压力，不做因果识别。"
-    },
-    {
-      "id": "H9-06",
-      "axis": "factor-neutral",
-      "claim": "剥离 BTC/ETH 因子后，残差动量仍有独立收益",
-      "mechanism": "Sprint 8 的方向性策略全部倒在 beta 上，但没说清「是没信号」还是「信号被市场因子淹没」",
-      "data": "本地日线：主面板15币(2020-08-18至2025-05-26)，稳健面板14币(剔除EOS，至2026-11-26)",
-      "falsify_if": "因子调整后超额 CI 下界 <= 0",
-      "status": "FAIL",
-      "owner": "A07",
-      "result_file": "research/sprint9/_out/residual_momentum.json",
-      "result": "主/稳健单币264/246、组合54/54，BH均0；组合block CI下界>0为0/0。",
-      "ci_caveat": "单币 net_ci/excess_ci/p_value 为 IID bootstrap；仅 resid_* 诊断与组合 ann_ci_pct/p_value 为 block bootstrap。主264/组合54、稳健246/组合54 的 BH 存活均为0。",
-      "neutrality_check": "主面板notional/delta/beta事后BTC+ETH beta范数均值0.0261/0.0237/0.0266；稳健0.0287/0.0276/0.0294。低暴露，不是完全中性。",
-      "candidate_audit": "存在正向点估计候选 LTCUSDT/M1/n20/rev：主面板与去EOS延展面板净CI、超额CI下界均>0，robust p=0.002；但 BH 264检验0存活，单币CI为IID，超额基准仍为多头B&H（C1方向错配）。A14 将按 G0-G8 复核，当前不得升级PASS。",
-      "diagnostic_alignment_caveat": "resid_* 使用 lag_pos[t]×resid[t]，但实际成交在 open[t]；该诊断包含入场前 close[t-1]→open[t] 跳空并漏掉退出尾部，属于未对齐诊断/UNVERIFIED。15/13 个正 CI 撤回采信。",
-      "verdict": "FAIL / 未检出独立信号",
-      "report": "research/sprint9/agents/A07_residual.md",
-      "interpretation": "最终「未检出」主要依据组合层：主/稳健各54个组合，net block CI下界>0为0/0，block BH均0。单币 BH 受 IID CI 与 C1 多头基准错配影响，不作为独立显著性证据。结论是未检出，不是证明严格无信号。",
-      "code_comment_correction": "run_experiment.py:366「Σw=0所以理论beta≈0」数学上错误；Σw=0只保证名义金额中性，不保证beta中性。"
-    },
-    {
-      "id": "H9-07",
-      "axis": "lead-lag",
-      "claim": "现货与永续之间存在可利用的领先滞后，且领先窗口大于现实可达延迟",
-      "mechanism": "两个市场的参与者结构不同，信息扩散有延迟",
-      "data": "Binance 现货 + 永续 1m",
-      "falsify_if": "领先窗口 < 1 根 K 线（即不可执行）",
-      "status": "FAIL",
-      "owner": "A04",
-      "verdict": "FAIL",
-      "result_file": "research/sprint9/_out/leadlag.json",
-      "report": "research/sprint9/agents/A04_leadlag.md",
-      "result": "k=0 互相关 ρ=0.996；领先窗口 0 根（<60s，1m 分辨率下不可分辨）；毛边际 0.02–0.18bp ≪ 16bp 双程成本",
-      "key_finding": "**现货和永续在 1 分钟粒度上是同一个东西**，不是「谁领先谁」。判定不依赖成本：连「≥1 根 K 线」都没过。BTC/ETH 30 天 43200 分钟全对齐，现货=微秒/永续=毫秒已统一。"
-    },
-    {
-      "id": "H9-08",
-      "axis": "liquidity",
-      "claim": "流动性冲击后存在补偿性收益（被动成交可获得溢价）",
-      "mechanism": "急于成交者支付溢价，提供流动性者收取",
-      "data": "1m K 线的成交量与振幅",
-      "falsify_if": "无队列模型时无法验证（则标 BLOCKED 而非 PASS）",
-      "status": "BLOCKED",
-      "owner": "A12",
-      "verdict": "BLOCKED",
-      "result_file": "research/sprint9/agents/A12_liquidity.md",
-      "result": "现有1m OHLCV+taker量不足以识别被动订单成交、队列位置、真实价差；不得合成订单簿冒充真实。"
-    },
-    {
-      "id": "H9-09",
-      "axis": "basis",
-      "claim": "交割合约与永续的收益结构不同，期限基差可分离出额外收益",
-      "mechanism": "交割合约有到期收敛，永续靠资金费锚定",
-      "data": "Binance 交割合约历史（需确认可得性）",
-      "falsify_if": "数据不完整（则交付可行性报告，不伪造序列）",
-      "status": "PILOT_PASS / STRATEGY_BLOCKED",
-      "owner": "A10",
-      "verdict": "BLOCKED（策略）；数据试点PASS",
-      "result_file": "research/sprint9/_out/term_basis_manifest.json",
-      "report": "research/sprint9/agents/A10_term_basis.md",
-      "result": "BTCUSDT_250926 2025-09试点：交割/现货/永续1m、90条资金费、7226条metrics均通过SHA256；基差从+41.85bp收敛至-29.10bp。",
-      "boundary": "仅单合约单月描述性试点；无完整历史面板、成本/保证金/展期PnL，不能判策略PASS。"
-    },
-    {
-      "id": "H9-10",
-      "axis": "stat-arb",
-      "claim": "存在经济上有联系、且价差平稳的资产对",
-      "mechanism": "同赛道/同生态资产的相对定价有均值回归",
-      "data": "本地日线 + 扩展 symbol",
-      "falsify_if": "预注册配对规则下，协整在样本外断裂",
-      "status": "FAIL",
-      "owner": "A08",
-      "verdict": "FAIL",
-      "result_file": "research/sprint9/_out/statarb.json",
-      "report": "research/sprint9/agents/A08_statarb.md",
-      "result": "4个预注册配对最终252日ADF均未拒绝单位根，样本外区块失败率96.3–98.1%，4/4结构断裂；3/3 L1配对毛净收益均负。",
-      "boundary": "BTC/ETH正毛均值但CI跨0且稳定性失败；未计资金费，结论为乐观上界。"
-    },
-    {
-      "id": "H9-11",
-      "axis": "cross-exchange",
-      "claim": "不同交易所之间存在可执行的资金费/基差差异",
-      "mechanism": "资金无法瞬时迁移，定价分割",
-      "data": "Binance + OKX（需确认 OKX 历史可得性）",
-      "falsify_if": "扣除转账/提现/两所保证金后为负",
-      "status": "FAIL",
-      "owner": "A11",
-      "verdict": "FAIL（经济闸门）",
-      "result_file": "research/sprint9/_out/A11_cross_exchange_probe.json",
-      "report": "research/sprint9/agents/A11_cross_exchange.md",
-      "result": "BTC/ETH固定方向毛资金费12.58/16.02bp每月；吃单往返20bp，加滑点28bp后为负；maker+滑点基本归零。",
-      "boundary": "价差存在但无可执行信号；两所最新价K线不是同一订单簿可成交报价。"
-    }
-  ],
-  "baseline_audit_targets": [
-    {
-      "id": "C1",
-      "status": "CONFIRMED_DEFECT",
-      "severity": "S1",
-      "owner": "A13",
-      "finding": "81.5% 配置多空混合（459/563），但超额一律用多头 B&H 基准，且忽略引擎 mixed_sides 标记",
-      "impact": "把已被对冲掉的市场 drift 当成本扣了；净暴露≈0 的配置应以 rf 为基准",
-      "action": "SPRINT10 必须改 core.py 的超额口径：按净暴露选基准"
-    },
-    {
-      "id": "C2",
-      "status": "CONFIRMED_OVERCLAIM",
-      "severity": "S1",
-      "owner": "A13",
-      "finding": "『被套利掉了』是因果断言，未区分套利资本/杠杆需求/保证金压力",
-      "action": "改为观测性表述"
-    },
-    {
-      "id": "C3",
-      "status": "CONFIRMED_OVERCLAIM",
-      "severity": "S2",
-      "owner": "A13",
-      "finding": "『Sharpe 是假象』过强；应为『观测 Sharpe 很高但风险模型可能不完整』",
-      "action": "改表述"
-    },
-    {
-      "id": "C4",
-      "status": "ORIGINAL_JUDGEMENT_WRONG",
-      "severity": "S2",
-      "owner": "A13",
-      "finding": "媒体滞后=前视 的判定方向反了。用更晚的真实发布时间是更保守，不是前视；真前视是回填",
-      "action": "修 pit_audit.py 的判定逻辑 + 报告措辞"
-    }
-  ],
-  "governance_defects": [
-    {
-      "id": "G1",
-      "severity": "S2",
-      "finding": "trial ledger 未登记 956/1256 (76.1%) 配置",
-      "impact": "DSR 分母严重低估；所有基于 ledger 的 deflated Sharpe 不可信"
-    },
-    {
-      "id": "G2",
-      "severity": "S3",
-      "finding": "BH 池平均两两相关 0.612，有效独立检验仅 1.6–10 个",
-      "impact": "『501 检验存活 0』既含真无效应也含低功效，不能单独作为无 alpha 的强证据"
-    },
-    {
-      "id": "G3",
-      "severity": "PASS",
-      "finding": "抽查 breakout/meanrev/xsection 三族 positions 无前视",
-      "impact": "执行口径这一层是干净的"
-    },
-    {
-      "id": "G4",
-      "severity": "S2",
-      "finding": "strict_exit 下末笔被丢弃（pathsim.py:292-297 vs signals.py:132-134 注释矛盾）",
-      "impact": "57.9% 配置丢 1 笔，占总成交 0.81%；8 个低 n 配置丢 ≥10%"
-    },
-    {
-      "id": "G5",
-      "severity": "S3",
-      "finding": "BH p 分辨率不足：5000 次 bootstrap 步长 2e-4 > m=501 的阈值 9.98e-5",
-      "impact": "除 p=0 外无法通过 rank-1，BH 实际不具备拒绝能力"
-    },
-    {
-      "id": "G6",
-      "severity": "S3",
-      "finding": "成本只有 8bp 手续费，无滑点",
-      "impact": "真实往返可能 16bp+，所有边际结论更负"
-    },
-    {
-      "id": "G7",
-      "severity": "S1",
-      "finding": "Sharpe 4–13 是未减 rf 的毛 Sharpe，且分母漏尾部风险；具体毛/净 Sharpe 数值均不可引用",
-      "impact": "唯一可稳健引用的是分子 R−Rf<0；不能引用「减 rf 后 −0.37~−8.89」这类具体数值"
-    },
-    {
-      "id": "G8",
-      "severity": "S1",
-      "finding": "日线重叠样本 t 值虚高：A03 对 105 个日线检验实测 t_naive/t_NW 中位在 h=5/10/15/30 分别为 1.50/1.78/2.26/2.11；√h 只是理论上界，不能直接套用",
-      "impact": "Sprint 8 所有日线 t 值均未做 Newey-West 或非重叠抽样，显著性计数需复核",
-      "action": "改用 NW(lag=h) 或非重叠抽样；不要直接拿 √h 乘别人的 t"
-    },
-    {
-      "id": "G9",
-      "severity": "S2",
-      "finding": "**胜率会骗人**。A03 实测：ETH volshock h=10 胜率 58.0% 但只有 +0.57bp；h=5 胜率 57% 却是 −0.50bp。147 组合胜率区间 46–58%，与盈亏完全不对应。",
-      "impact": "此前所有报告里的 win_rate 都不能作为证据，应改报「捕获率（毛收益/信号幅度）」"
-    },
-    {
-      "id": "G10",
-      "severity": "S2",
-      "finding": "**安慰剂检验（信号延迟 1 根）应成为标准动作**。A03 实测 6 个格子里 3 个延迟后不变差甚至更强。",
-      "impact": "若延迟后效应不变，说明该效应不是「某个时间窗口的信号」，而是持续性偏置——此前没有任何一族做过这个检验"
-    },
-    {
-      "id": "G11",
-      "severity": "S1",
-      "finding": "**配置层 CI 用 IID 而非 block**（core.py:220,237,239；beta_audit.py:126）。仓库自带 block_bootstrap_ci 的文档明写「只在 IID 成立即为假象」，lab 路径从没调用。",
-      "impact": "501 个 n>=10 配置：净收益层 IID 31 个「CI下界>0」→ block 只剩 6 个，**虚高约 5 倍**。Sprint 8 报告里所有「净收益显著」的计数都是 IID 口径。超额层 IID 0 → block 2，方向不变（仍然归零）。",
-      "action": "Sprint 10 所有配置层 CI 必须同时报 IID 与 block(10)"
-    },
-    {
-      "id": "G12",
-      "severity": "S1",
-      "finding": "日线重叠样本 t 值虚高：A03 对 105 个日线检验实测 t_naive/t_NW 中位约 1.28–2.26 倍，不能统一按 √h 折算",
-      "impact": "Sprint 8 所有日线 t 值均未做 Newey-West 或非重叠抽样，显著性计数需复核",
-      "action": "改用 NW(lag=h) 或交易日序列推断；不要直接拿 √h 乘别人的 t"
-    }
-  ]
+  {
+   "id": "H9-03",
+   "axis": "order-flow",
+   "claim": "taker 主动成交量失衡（OFI 代理）对 1–15 分钟收益有扣费后仍可利用的预测力",
+   "mechanism": "主动买单消耗卖盘深度，短期价格压力未完全释放",
+   "data": "Binance 1m K 线含 taker_buy_volume",
+   "falsify_if": "信号衰减半衰期 < 2 根，或扣 8bp 往返后期望 <= 0",
+   "status": "FAIL",
+   "owner": "A02",
+   "verdict": "FAIL",
+   "result": "OFI 毛边 0.79bp vs 成本 8bp；48 个不重叠配置全负",
+   "key_finding": "OFI 的可预测成分是跨 2–15 根缓慢变化的失衡状态，不是瞬时脉冲：安慰剂延迟1根后 IC 保留 65–95%。量比分层显示放量 bar 上反转更强，但最强高量桶毛边仍只有 0.77bp，成本 8bp。机制描述限于这些可复现现象，不把「大单残影」当作已证实原因。"
+  },
+  {
+   "id": "H9-04",
+   "axis": "intraday",
+   "claim": "日线聚合掩盖了分钟级的短期反转，分钟级反转扣费后为正",
+   "mechanism": "流动性冲击后的价格恢复在日内完成，日线看不见",
+   "data": "Binance 1m K 线，BTC/ETH/SOL 试点",
+   "falsify_if": "换手成本 > 信号幅度（即盈亏平衡点高于可实现滑点）",
+   "status": "FAIL",
+   "owner": "A03",
+   "verdict": "FAIL",
+   "result_file": "research/sprint9/_out/minute_signals.json",
+   "report": "research/sprint9/agents/A03_minute.md",
+   "result": "最强毛收益 0.628bp vs 最低往返 4bp（6.4 倍）；0/147 组合净收益为正；21/21 衰减曲线从未越过 4bp",
+   "key_finding": "**日线方向是反的**：同一反转信号的捕获率在 1 分钟是 +3~4%，在日线是 −5~−11%。所以聚合不是「抹平效应」，是「变号」。两侧都不成立：分钟级存在但被成本否决，日线级别根本不存在。"
+  },
+  {
+   "id": "H9-05",
+   "axis": "carry",
+   "claim": "Carry 的收益衰减是市场状态依赖的，存在条件性持有仍有效的区间",
+   "mechanism": "杠杆需求在特定行情（急涨/高波动）下抬升资金费",
+   "data": "本地 funding + 现货/永续日线",
+   "falsify_if": "所有条件划分下的近 12 个月年化均低于同期 T-bill",
+   "status": "FAIL",
+   "owner": "A09",
+   "verdict": "FAIL",
+   "result": "条件化 0/19 跨过 T-bill；最好 fund30_gt0 近12m +0.87% vs 4.0%",
+   "key_finding": "门有预测力（fund7_gt2bp 开的日子多 +1.97bp/日 CI[1.20,2.79]），但信息价值仅 0.43pp/年，6 次往返/年就能付光（成本 0.38pp）。账严格对得上。",
+   "overturns": "推翻 Sprint 8「单调衰减」：13季为7降5升，2024Q4反弹至+4.88%。三段的5.18→2.58→0.87是分段假象。",
+   "cause": "观测到资金费水平与 BTC 季度收益相关 r=0.748（n=13，块自举95%CI [0.428,0.932]），且币间分散度收窄；这些事实不足以区分杠杆需求、套利资本进出、保证金压力，不做因果识别。"
+  },
+  {
+   "id": "H9-06",
+   "axis": "factor-neutral",
+   "claim": "剥离 BTC/ETH 因子后，残差动量仍有独立收益",
+   "mechanism": "Sprint 8 的方向性策略全部倒在 beta 上，但没说清「是没信号」还是「信号被市场因子淹没」",
+   "data": "本地日线：主面板15币(2020-08-18至2025-05-26)，稳健面板14币(剔除EOS，至2026-11-26)",
+   "falsify_if": "因子调整后超额 CI 下界 <= 0",
+   "status": "FAIL",
+   "owner": "A07",
+   "result_file": "research/sprint9/_out/residual_momentum.json",
+   "result": "主/稳健单币264/246、组合54/54，BH均0；组合block CI下界>0为0/0。",
+   "ci_caveat": "单币 net_ci/excess_ci/p_value 为 IID bootstrap；仅 resid_* 诊断与组合 ann_ci_pct/p_value 为 block bootstrap。主264/组合54、稳健246/组合54 的 BH 存活均为0。",
+   "neutrality_check": "主面板notional/delta/beta事后BTC+ETH beta范数均值0.0261/0.0237/0.0266；稳健0.0287/0.0276/0.0294。低暴露，不是完全中性。",
+   "candidate_audit": "存在正向点估计候选 LTCUSDT/M1/n20/rev：主面板与去EOS延展面板净CI、超额CI下界均>0，robust p=0.002；但 BH 264检验0存活，单币CI为IID，超额基准仍为多头B&H（C1方向错配）。A14 将按 G0-G8 复核，当前不得升级PASS。",
+   "diagnostic_alignment_caveat": "resid_* 使用 lag_pos[t]×resid[t]，但实际成交在 open[t]；该诊断包含入场前 close[t-1]→open[t] 跳空并漏掉退出尾部，属于未对齐诊断/UNVERIFIED。15/13 个正 CI 撤回采信。",
+   "verdict": "FAIL / 未检出独立信号",
+   "report": "research/sprint9/agents/A07_residual.md",
+   "interpretation": "最终「未检出」主要依据组合层：主/稳健各54个组合，net block CI下界>0为0/0，block BH均0。单币 BH 受 IID CI 与 C1 多头基准错配影响，不作为独立显著性证据。结论是未检出，不是证明严格无信号。",
+   "code_comment_correction": "run_experiment.py:366「Σw=0所以理论beta≈0」数学上错误；Σw=0只保证名义金额中性，不保证beta中性。"
+  },
+  {
+   "id": "H9-07",
+   "axis": "lead-lag",
+   "claim": "现货与永续之间存在可利用的领先滞后，且领先窗口大于现实可达延迟",
+   "mechanism": "两个市场的参与者结构不同，信息扩散有延迟",
+   "data": "Binance 现货 + 永续 1m",
+   "falsify_if": "领先窗口 < 1 根 K 线（即不可执行）",
+   "status": "FAIL",
+   "owner": "A04",
+   "verdict": "FAIL",
+   "result_file": "research/sprint9/_out/leadlag.json",
+   "report": "research/sprint9/agents/A04_leadlag.md",
+   "result": "k=0 互相关 ρ=0.996；领先窗口 0 根（<60s，1m 分辨率下不可分辨）；毛边际 0.02–0.18bp ≪ 16bp 双程成本",
+   "key_finding": "**现货和永续在 1 分钟粒度上是同一个东西**，不是「谁领先谁」。判定不依赖成本：连「≥1 根 K 线」都没过。BTC/ETH 30 天 43200 分钟全对齐，现货=微秒/永续=毫秒已统一。"
+  },
+  {
+   "id": "H9-08",
+   "axis": "liquidity",
+   "claim": "流动性冲击后存在补偿性收益（被动成交可获得溢价）",
+   "mechanism": "急于成交者支付溢价，提供流动性者收取",
+   "data": "1m K 线的成交量与振幅",
+   "falsify_if": "无队列模型时无法验证（则标 BLOCKED 而非 PASS）",
+   "status": "BLOCKED",
+   "owner": "A12",
+   "verdict": "BLOCKED",
+   "result_file": "research/sprint9/agents/A12_liquidity.md",
+   "result": "现有1m OHLCV+taker量不足以识别被动订单成交、队列位置、真实价差；不得合成订单簿冒充真实。"
+  },
+  {
+   "id": "H9-09",
+   "axis": "basis",
+   "claim": "交割合约与永续的收益结构不同，期限基差可分离出额外收益",
+   "mechanism": "交割合约有到期收敛，永续靠资金费锚定",
+   "data": "Binance 交割合约历史（需确认可得性）",
+   "falsify_if": "数据不完整（则交付可行性报告，不伪造序列）",
+   "status": "PILOT_PASS / STRATEGY_BLOCKED",
+   "owner": "A10",
+   "verdict": "BLOCKED（策略）；数据试点PASS",
+   "result_file": "research/sprint9/_out/term_basis_manifest.json",
+   "report": "research/sprint9/agents/A10_term_basis.md",
+   "result": "BTCUSDT_250926 2025-09试点：交割/现货/永续1m、90条资金费、7226条metrics均通过SHA256；基差从+41.85bp收敛至-29.10bp。",
+   "boundary": "仅单合约单月描述性试点；无完整历史面板、成本/保证金/展期PnL，不能判策略PASS。"
+  },
+  {
+   "id": "H9-10",
+   "axis": "stat-arb",
+   "claim": "存在经济上有联系、且价差平稳的资产对",
+   "mechanism": "同赛道/同生态资产的相对定价有均值回归",
+   "data": "本地日线 + 扩展 symbol",
+   "falsify_if": "预注册配对规则下，协整在样本外断裂",
+   "status": "FAIL",
+   "owner": "A08",
+   "verdict": "FAIL",
+   "result_file": "research/sprint9/_out/statarb.json",
+   "report": "research/sprint9/agents/A08_statarb.md",
+   "result": "4个预注册配对最终252日ADF均未拒绝单位根，样本外区块失败率96.3–98.1%，4/4结构断裂；3/3 L1配对毛净收益均负。",
+   "boundary": "BTC/ETH正毛均值但CI跨0且稳定性失败；未计资金费，结论为乐观上界。"
+  },
+  {
+   "id": "H9-11",
+   "axis": "cross-exchange",
+   "claim": "不同交易所之间存在可执行的资金费/基差差异",
+   "mechanism": "资金无法瞬时迁移，定价分割",
+   "data": "Binance + OKX（需确认 OKX 历史可得性）",
+   "falsify_if": "扣除转账/提现/两所保证金后为负",
+   "status": "FAIL",
+   "owner": "A11",
+   "verdict": "FAIL（经济闸门）",
+   "result_file": "research/sprint9/_out/A11_cross_exchange_probe.json",
+   "report": "research/sprint9/agents/A11_cross_exchange.md",
+   "result": "BTC/ETH固定方向毛资金费12.58/16.02bp每月；吃单往返20bp，加滑点28bp后为负；maker+滑点基本归零。",
+   "boundary": "价差存在但无可执行信号；两所最新价K线不是同一订单簿可成交报价。"
+  }
+ ],
+ "baseline_audit_targets": [
+  {
+   "id": "C1",
+   "status": "CONFIRMED_DEFECT",
+   "severity": "S1",
+   "owner": "A13",
+   "finding": "81.5% 配置多空混合（459/563），但超额一律用多头 B&H 基准，且忽略引擎 mixed_sides 标记",
+   "impact": "把已被对冲掉的市场 drift 当成本扣了；净暴露≈0 的配置应以 rf 为基准",
+   "action": "SPRINT10 必须改 core.py 的超额口径：按净暴露选基准"
+  },
+  {
+   "id": "C2",
+   "status": "CONFIRMED_OVERCLAIM",
+   "severity": "S1",
+   "owner": "A13",
+   "finding": "『被套利掉了』是因果断言，未区分套利资本/杠杆需求/保证金压力",
+   "action": "改为观测性表述"
+  },
+  {
+   "id": "C3",
+   "status": "CONFIRMED_OVERCLAIM",
+   "severity": "S2",
+   "owner": "A13",
+   "finding": "『Sharpe 是假象』过强；应为『观测 Sharpe 很高但风险模型可能不完整』",
+   "action": "改表述"
+  },
+  {
+   "id": "C4",
+   "status": "ORIGINAL_JUDGEMENT_WRONG",
+   "severity": "S2",
+   "owner": "A13",
+   "finding": "媒体滞后=前视 的判定方向反了。用更晚的真实发布时间是更保守，不是前视；真前视是回填",
+   "action": "修 pit_audit.py 的判定逻辑 + 报告措辞"
+  }
+ ],
+ "governance_defects": [
+  {
+   "id": "G1",
+   "severity": "S2",
+   "finding": "trial ledger 未登记 956/1256 (76.1%) 配置",
+   "impact": "DSR 分母严重低估；所有基于 ledger 的 deflated Sharpe 不可信"
+  },
+  {
+   "id": "G2",
+   "severity": "S3",
+   "finding": "BH 池平均两两相关 0.612，有效独立检验仅 1.6–10 个",
+   "impact": "『501 检验存活 0』既含真无效应也含低功效，不能单独作为无 alpha 的强证据"
+  },
+  {
+   "id": "G3",
+   "severity": "PASS",
+   "finding": "抽查 breakout/meanrev/xsection 三族 positions 无前视",
+   "impact": "执行口径这一层是干净的"
+  },
+  {
+   "id": "G4",
+   "severity": "S2",
+   "finding": "strict_exit 下末笔被丢弃（pathsim.py:292-297 vs signals.py:132-134 注释矛盾）",
+   "impact": "57.9% 配置丢 1 笔，占总成交 0.81%；8 个低 n 配置丢 ≥10%"
+  },
+  {
+   "id": "G5",
+   "severity": "S3",
+   "finding": "BH p 分辨率不足：5000 次 bootstrap 步长 2e-4 > m=501 的阈值 9.98e-5",
+   "impact": "除 p=0 外无法通过 rank-1，BH 实际不具备拒绝能力"
+  },
+  {
+   "id": "G6",
+   "severity": "S3",
+   "finding": "成本只有 8bp 手续费，无滑点",
+   "impact": "真实往返可能 16bp+，所有边际结论更负"
+  },
+  {
+   "id": "G7",
+   "severity": "S1",
+   "finding": "Sharpe 4–13 是未减 rf 的毛 Sharpe，且分母漏尾部风险；具体毛/净 Sharpe 数值均不可引用",
+   "impact": "唯一可稳健引用的是分子 R−Rf<0；不能引用「减 rf 后 −0.37~−8.89」这类具体数值"
+  },
+  {
+   "id": "G8",
+   "severity": "S1",
+   "finding": "日线重叠样本 t 值虚高：A03 对 105 个日线检验实测 t_naive/t_NW 中位在 h=5/10/15/30 分别为 1.50/1.78/2.26/2.11；√h 只是理论上界，不能直接套用",
+   "impact": "Sprint 8 所有日线 t 值均未做 Newey-West 或非重叠抽样，显著性计数需复核",
+   "action": "改用 NW(lag=h) 或非重叠抽样；不要直接拿 √h 乘别人的 t"
+  },
+  {
+   "id": "G9",
+   "severity": "S2",
+   "finding": "**胜率会骗人**。A03 实测：ETH volshock h=10 胜率 58.0% 但只有 +0.57bp；h=5 胜率 57% 却是 −0.50bp。147 组合胜率区间 46–58%，与盈亏完全不对应。",
+   "impact": "此前所有报告里的 win_rate 都不能作为证据，应改报「捕获率（毛收益/信号幅度）」"
+  },
+  {
+   "id": "G10",
+   "severity": "S2",
+   "finding": "**安慰剂检验（信号延迟 1 根）应成为标准动作**。A03 实测 6 个格子里 3 个延迟后不变差甚至更强。",
+   "impact": "若延迟后效应不变，说明该效应不是「某个时间窗口的信号」，而是持续性偏置——此前没有任何一族做过这个检验"
+  },
+  {
+   "id": "G11",
+   "severity": "S1",
+   "finding": "**配置层 CI 用 IID 而非 block**（core.py:220,237,239；beta_audit.py:126）。仓库自带 block_bootstrap_ci 的文档明写「只在 IID 成立即为假象」，lab 路径从没调用。",
+   "impact": "501 个 n>=10 配置：净收益层 IID 31 个「CI下界>0」→ block 只剩 6 个，**虚高约 5 倍**。Sprint 8 报告里所有「净收益显著」的计数都是 IID 口径。超额层 IID 0 → block 2，方向不变（仍然归零）。",
+   "action": "Sprint 10 所有配置层 CI 必须同时报 IID 与 block(10)"
+  },
+  {
+   "id": "G12",
+   "severity": "S1",
+   "finding": "日线重叠样本 t 值虚高：A03 对 105 个日线检验实测 t_naive/t_NW 中位约 1.28–2.26 倍，不能统一按 √h 折算",
+   "impact": "Sprint 8 所有日线 t 值均未做 Newey-West 或非重叠抽样，显著性计数需复核",
+   "action": "改用 NW(lag=h) 或交易日序列推断；不要直接拿 √h 乘别人的 t"
+  }
+ ],
+ "post_close_rechecks": [
+  {
+   "id": "A16",
+   "date": "2026-12-01",
+   "scope": "1080 symbol × 2496 交易日全宇宙横截面",
+   "changed": [
+    "H9-01 从 NOT_SUPPORTED_ON_CACHED_SUBSET + FULL_UNIVERSE_BLOCKED 改为全宇宙 FAIL",
+    "有效独立资产 1.74 → 4.23（子集低估）",
+    "新增负结果：低流动性倾斜随流动性门槛上升单调消失（$30M 处转负）"
+   ],
+   "unchanged": [
+    "模拟盘仍 HOLD",
+    "无候选通过 G0–G8",
+    "横截面无可交易 Alpha"
+   ],
+   "new_data_findings": [
+    "Binance UM aggTrades 逐笔含 is_buyer_maker，自 2019-12-31 起可用 → A12 被动成交可解除 BLOCKED",
+    "Binance CM 交割合约 1m 自 2020-08 起可用 → A10 期限基差可解除 BLOCKED",
+    "Binance 无 1s K 线（UM/现货月度粒度均无）→ 亚分钟只能靠 aggTrades 重建",
+    "资金费 CSV 列序为 calc_time,funding_interval_hours,last_funding_rate，取第 3 列"
+   ],
+   "selfcheck": {
+    "mirror_max_abs_sum_bp": 0.0,
+    "n_days": 2136,
+    "passed": true
+   }
+  }
+ ]
 }

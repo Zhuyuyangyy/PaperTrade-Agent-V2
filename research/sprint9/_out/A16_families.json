@@ -1,0 +1,167 @@
+{
+ "panel": {
+  "days": 2496,
+  "symbols": 1080,
+  "start": "2020-01-01",
+  "end": "2026-10-31"
+ },
+ "cost_one_way": 0.0005,
+ "families": [
+  {
+   "family": "A_static_liquidity_tilt",
+   "n_days": 2223,
+   "gross_bp": 11.475,
+   "cost_bp": 0.433,
+   "net_bp": 11.041,
+   "net_t_nw": 3.53,
+   "net_ci95_bp": [
+    3.967,
+    17.506
+   ],
+   "ann_pct": 40.3,
+   "avg_turnover": 0.0867,
+   "hit_rate": 0.5286,
+   "min_qv": 1000000.0
+  },
+  {
+   "family": "A_static_liquidity_tilt",
+   "n_days": 2136,
+   "gross_bp": 6.668,
+   "cost_bp": 1.902,
+   "net_bp": 4.766,
+   "net_t_nw": 1.26,
+   "net_ci95_bp": [
+    -2.739,
+    11.514
+   ],
+   "ann_pct": 17.4,
+   "avg_turnover": 0.3804,
+   "hit_rate": 0.5028,
+   "min_qv": 10000000.0
+  },
+  {
+   "family": "A_static_liquidity_tilt",
+   "n_days": 2045,
+   "gross_bp": -5.385,
+   "cost_bp": 2.686,
+   "net_bp": -8.071,
+   "net_t_nw": -1.57,
+   "net_ci95_bp": [
+    -17.898,
+    -0.21
+   ],
+   "ann_pct": -29.46,
+   "avg_turnover": 0.5372,
+   "hit_rate": 0.4807,
+   "min_qv": 30000000.0
+  },
+  {
+   "family": "B_signal_rev1",
+   "n_days": 2223,
+   "gross_bp": 2.68,
+   "cost_bp": 7.029,
+   "net_bp": -4.349,
+   "net_t_nw": -1.22,
+   "net_ci95_bp": [
+    -11.233,
+    2.613
+   ],
+   "ann_pct": -15.87,
+   "avg_turnover": 1.4057,
+   "hit_rate": 0.5002,
+   "min_qv": 1000000.0,
+   "lookback": 1
+  },
+  {
+   "family": "B_signal_rev1",
+   "n_days": 2136,
+   "gross_bp": -1.025,
+   "cost_bp": 7.236,
+   "net_bp": -8.261,
+   "net_t_nw": -1.85,
+   "net_ci95_bp": [
+    -15.815,
+    -0.432
+   ],
+   "ann_pct": -30.15,
+   "avg_turnover": 1.4473,
+   "hit_rate": 0.4916,
+   "min_qv": 10000000.0,
+   "lookback": 1
+  },
+  {
+   "family": "B_signal_rev5",
+   "n_days": 2223,
+   "gross_bp": 0.933,
+   "cost_bp": 3.24,
+   "net_bp": -2.307,
+   "net_t_nw": -0.6,
+   "net_ci95_bp": [
+    -8.968,
+    4.677
+   ],
+   "ann_pct": -8.42,
+   "avg_turnover": 0.648,
+   "hit_rate": 0.507,
+   "min_qv": 1000000.0,
+   "lookback": 5
+  },
+  {
+   "family": "B_signal_rev5",
+   "n_days": 2136,
+   "gross_bp": -0.46,
+   "cost_bp": 3.842,
+   "net_bp": -4.302,
+   "net_t_nw": -0.94,
+   "net_ci95_bp": [
+    -12.829,
+    3.447
+   ],
+   "ann_pct": -15.7,
+   "avg_turnover": 0.7684,
+   "hit_rate": 0.5103,
+   "min_qv": 10000000.0,
+   "lookback": 5
+  },
+  {
+   "family": "B_signal_mom20",
+   "n_days": 2216,
+   "gross_bp": 1.239,
+   "cost_bp": 1.8,
+   "net_bp": -0.561,
+   "net_t_nw": -0.13,
+   "net_ci95_bp": [
+    -8.383,
+    7.901
+   ],
+   "ann_pct": -2.05,
+   "avg_turnover": 0.3601,
+   "hit_rate": 0.5005,
+   "min_qv": 1000000.0,
+   "lookback": 20
+  },
+  {
+   "family": "B_signal_mom20",
+   "n_days": 2136,
+   "gross_bp": 0.959,
+   "cost_bp": 2.603,
+   "net_bp": -1.644,
+   "net_t_nw": -0.32,
+   "net_ci95_bp": [
+    -10.109,
+    7.918
+   ],
+   "ann_pct": -6.0,
+   "avg_turnover": 0.5206,
+   "hit_rate": 0.4855,
+   "min_qv": 10000000.0,
+   "lookback": 20
+  }
+ ],
+ "mirror_selfcheck": {
+  "max_abs_sum_bp": 0.0,
+  "passed": true,
+  "n_days_checked": 2136,
+  "note": "rev1 与 mom1 毛收益相加应为 0（同权重反号）"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "panel": {
+  "days": 2496,
+  "symbols": 1080,
+  "start": "2020-01-01",
+  "end": "2026-10-31"
+ },
+ "effective_independent_assets": 4.229,
+ "cost_assumption": {
+  "one_way": 0.0005,
+  "min_daily_qv_usd": 100000.0
+ },
+ "variants": [
+  {
+   "variant": "rev1_LOW_minus_HIGH",
+   "status": "OK",
+   "n_days": 2312,
+   "mean_bp": 11.001,
+   "t_nw": 3.36,
+   "ci95_bp": [
+    4.47,
+    17.642
+   ],
+   "ann_pct": 40.15,
+   "avg_turnover": 0.0443,
+   "cost_drag_bp_day": 0.222,
+   "hit_rate": 0.5255
+  },
+  {
+   "variant": "mom20_LOW_minus_HIGH",
+   "status": "OK",
+   "n_days": 2294,
+   "mean_bp": 10.438,
+   "t_nw": 3.2,
+   "ci95_bp": [
+    3.824,
+    17.1
+   ],
+   "ann_pct": 38.1,
+   "avg_turnover": 0.044,
+   "cost_drag_bp_day": 0.22,
+   "hit_rate": 0.5139
+  }
+ ],
+ "note": "LOW/HIGH 按当日 20 日均成交额三分层，多头 LOW、空头 HIGH，日频调仓，成本按实际换手逐日扣除。CI 为 21 日循环块自助。"
+}
