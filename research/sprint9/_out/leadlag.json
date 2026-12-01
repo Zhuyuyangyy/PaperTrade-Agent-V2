@@ -1,0 +1,610 @@
+{
+  "hypothesis": "H9-07",
+  "owner": "A04",
+  "claim": "现货与永续之间存在可利用的领先滞后，且领先窗口大于现实可达延迟",
+  "falsify_if": "领先窗口 < 1 根 K 线（即不可执行）",
+  "window": [
+    "2026-10-31",
+    "2026-11-29"
+  ],
+  "n_days": 30,
+  "symbols": {
+    "BTCUSDT": {
+      "symbol": "BTCUSDT",
+      "window": [
+        "2026-10-31",
+        "2026-11-29"
+      ],
+      "n_days": 30,
+      "alignment": {
+        "n_spot": 43200,
+        "n_perp": 43200,
+        "n_common": 43200,
+        "spot_only": 0,
+        "perp_only": 0,
+        "spot_only_pct": 0.0,
+        "perp_only_pct": 0.0,
+        "spot_first_utc": "2026-10-31 00:00:00",
+        "perp_first_utc": "2026-10-31 00:00:00",
+        "spot_last_utc": "2026-11-29 23:59:00",
+        "perp_last_utc": "2026-11-29 23:59:00",
+        "symbol": "BTCUSDT",
+        "days": 30
+      },
+      "cross_corr": {
+        "-5": {
+          "rho": -0.007565,
+          "n": 43194,
+          "daily_mean_rho": -0.003115,
+          "daily_t": -0.432
+        },
+        "-4": {
+          "rho": -0.006713,
+          "n": 43195,
+          "daily_mean_rho": -0.007349,
+          "daily_t": -1.13
+        },
+        "-3": {
+          "rho": 0.007331,
+          "n": 43196,
+          "daily_mean_rho": 0.00131,
+          "daily_t": 0.168
+        },
+        "-2": {
+          "rho": -0.001238,
+          "n": 43197,
+          "daily_mean_rho": -0.0065,
+          "daily_t": -0.742
+        },
+        "-1": {
+          "rho": 0.024751,
+          "n": 43198,
+          "daily_mean_rho": 0.013941,
+          "daily_t": 1.209
+        },
+        "0": {
+          "rho": 0.996092,
+          "n": 43199,
+          "daily_mean_rho": 0.992472,
+          "daily_t": 585.024
+        },
+        "1": {
+          "rho": 0.016668,
+          "n": 43198,
+          "daily_mean_rho": 0.001227,
+          "daily_t": 0.102
+        },
+        "2": {
+          "rho": -0.002058,
+          "n": 43197,
+          "daily_mean_rho": -0.008501,
+          "daily_t": -0.979
+        },
+        "3": {
+          "rho": 0.00751,
+          "n": 43196,
+          "daily_mean_rho": 0.002255,
+          "daily_t": 0.295
+        },
+        "4": {
+          "rho": -0.006999,
+          "n": 43195,
+          "daily_mean_rho": -0.00699,
+          "daily_t": -1.077
+        },
+        "5": {
+          "rho": -0.007847,
+          "n": 43194,
+          "daily_mean_rho": -0.00357,
+          "daily_t": -0.506
+        },
+        "_peak": {
+          "best_k": 0,
+          "rho_at_best": 0.996092,
+          "rho_at_0": 0.996092,
+          "rho_at_+1": 0.016668,
+          "rho_at_-1": 0.024751,
+          "best_nonzero_k": -1
+        }
+      },
+      "direction_summary": {
+        "dominant": "contemporaneous",
+        "dominant_rho": 0.996092,
+        "residual_lag_min": -1,
+        "residual_rho": 0.024751,
+        "residual_direction": "perp→spot",
+        "residual_lead_seconds": 60,
+        "residual_edge_bp_order_of_magnitude": 0.186,
+        "note": "显著领先方向是同步(0分钟)；残余非零滞后相关仅 |rho|~0.02，量级远小于成本"
+      },
+      "granger": {
+        "lag_p": 5,
+        "spot_to_perp": {
+          "F": 0.51,
+          "p": 0.7689328460010008,
+          "df1": 5,
+          "df2": 43183,
+          "rss_reduction_pct": 0.0059
+        },
+        "perp_to_spot": {
+          "F": 26.287,
+          "p": 1.2982776204577733e-26,
+          "df1": 5,
+          "df2": 43183,
+          "rss_reduction_pct": 0.3034
+        },
+        "stronger_direction": "perp→spot"
+      },
+      "var_infoshare": {
+        "var_p": 5,
+        "fevd_horizon": 5,
+        "fevd_by_ordering": {
+          "spot_perp": {
+            "spot_var_share_from_spot": 0.997,
+            "spot_var_share_from_perp": 0.003,
+            "perp_var_share_from_spot": 0.9948,
+            "perp_var_share_from_perp": 0.0052
+          },
+          "perp_spot": {
+            "spot_var_share_from_spot": 0.0052,
+            "spot_var_share_from_perp": 0.9917,
+            "perp_var_share_from_spot": 0.003,
+            "perp_var_share_from_perp": 1.0001
+          }
+        },
+        "perp_var_explained_by_spot": 0.4989,
+        "spot_var_explained_by_perp": 0.4974,
+        "share_diff": 0.0015,
+        "read": "两者信息份额≈50/50，FEVD 不区分方向（排序不确定性主导）"
+      },
+      "vol_leadlag": {
+        "abs_corr_by_lag": {
+          "-5": 0.282512,
+          "-4": 0.279495,
+          "-3": 0.296327,
+          "-2": 0.303245,
+          "-1": 0.342895,
+          "0": 0.993839,
+          "1": 0.344293,
+          "2": 0.30309,
+          "3": 0.296541,
+          "4": 0.280061,
+          "5": 0.281742
+        },
+        "peak_lag": 0,
+        "peak_rho": 0.993839
+      },
+      "exec": {
+        "hold_1": {
+          "hold_min": 1,
+          "cost_bp_single": 8.0,
+          "cost_bp_two_leg": 16.0,
+          "single_leg_perp": {
+            "n": 43197,
+            "gross_bp": 0.1762,
+            "net_bp": -7.8238,
+            "hit": 0.4895,
+            "t": 4.87
+          },
+          "two_leg_basis": {
+            "n": 43197,
+            "gross_bp": -0.0341,
+            "net_bp": -16.0341,
+            "hit": 0.4675,
+            "t": -10.82
+          },
+          "n_trades": 43197
+        },
+        "hold_3": {
+          "hold_min": 3,
+          "cost_bp_single": 8.0,
+          "cost_bp_two_leg": 16.0,
+          "single_leg_perp": {
+            "n": 43195,
+            "gross_bp": 0.0793,
+            "net_bp": -7.9207,
+            "hit": 0.4853,
+            "t": 1.25
+          },
+          "two_leg_basis": {
+            "n": 43195,
+            "gross_bp": -0.0389,
+            "net_bp": -16.0389,
+            "hit": 0.4644,
+            "t": -11.7
+          },
+          "n_trades": 43195
+        },
+        "hold_5": {
+          "hold_min": 5,
+          "cost_bp_single": 8.0,
+          "cost_bp_two_leg": 16.0,
+          "single_leg_perp": {
+            "n": 43193,
+            "gross_bp": 0.0215,
+            "net_bp": -7.9785,
+            "hit": 0.485,
+            "t": 0.26
+          },
+          "two_leg_basis": {
+            "n": 43193,
+            "gross_bp": -0.0397,
+            "net_bp": -16.0397,
+            "hit": 0.4669,
+            "t": -11.57
+          },
+          "n_trades": 43193
+        }
+      },
+      "exec_margin": {
+        "lead_seconds": 0.0,
+        "latency_ms": [
+          100,
+          500
+        ],
+        "margin_vs_100ms": null,
+        "margin_vs_500ms": null,
+        "is_full_bar": false
+      },
+      "segments": [
+        {
+          "seg": 0,
+          "days": [
+            "2026-10-31",
+            "2026-11-09"
+          ],
+          "n_common": 14400,
+          "peak_k": 0,
+          "peak_k_sign": 0,
+          "rho_at_0": 0.992293,
+          "rho_at_+1": -0.032257,
+          "rho_at_-1": -0.011637,
+          "single_gross_bp_h1": 0.0777,
+          "single_net_bp_h1": -7.9223,
+          "two_gross_bp_h1": -0.0657
+        },
+        {
+          "seg": 1,
+          "days": [
+            "2026-11-10",
+            "2026-11-19"
+          ],
+          "n_common": 14400,
+          "peak_k": 0,
+          "peak_k_sign": 0,
+          "rho_at_0": 0.996336,
+          "rho_at_+1": -0.00277,
+          "rho_at_-1": 0.002588,
+          "single_gross_bp_h1": 0.1542,
+          "single_net_bp_h1": -7.8458,
+          "two_gross_bp_h1": -0.0175
+        },
+        {
+          "seg": 2,
+          "days": [
+            "2026-11-20",
+            "2026-11-29"
+          ],
+          "n_common": 14400,
+          "peak_k": 0,
+          "peak_k_sign": 0,
+          "rho_at_0": 0.997281,
+          "rho_at_+1": 0.048311,
+          "rho_at_-1": 0.053926,
+          "single_gross_bp_h1": 0.2963,
+          "single_net_bp_h1": -7.7037,
+          "two_gross_bp_h1": -0.019
+        }
+      ],
+      "verdict": {
+        "decision": "FAIL",
+        "reason": "峰值互相关落在 k=0（同步），领先窗口<1根K线，不可执行"
+      }
+    },
+    "ETHUSDT": {
+      "symbol": "ETHUSDT",
+      "window": [
+        "2026-10-31",
+        "2026-11-29"
+      ],
+      "n_days": 30,
+      "alignment": {
+        "n_spot": 43200,
+        "n_perp": 43200,
+        "n_common": 43200,
+        "spot_only": 0,
+        "perp_only": 0,
+        "spot_only_pct": 0.0,
+        "perp_only_pct": 0.0,
+        "spot_first_utc": "2026-10-31 00:00:00",
+        "perp_first_utc": "2026-10-31 00:00:00",
+        "spot_last_utc": "2026-11-29 23:59:00",
+        "perp_last_utc": "2026-11-29 23:59:00",
+        "symbol": "ETHUSDT",
+        "days": 30
+      },
+      "cross_corr": {
+        "-5": {
+          "rho": -0.00466,
+          "n": 43194,
+          "daily_mean_rho": -0.005983,
+          "daily_t": -0.686
+        },
+        "-4": {
+          "rho": -0.007389,
+          "n": 43195,
+          "daily_mean_rho": -0.009863,
+          "daily_t": -1.127
+        },
+        "-3": {
+          "rho": 0.00899,
+          "n": 43196,
+          "daily_mean_rho": 0.008683,
+          "daily_t": 0.928
+        },
+        "-2": {
+          "rho": -0.006441,
+          "n": 43197,
+          "daily_mean_rho": -0.013594,
+          "daily_t": -1.908
+        },
+        "-1": {
+          "rho": 0.018046,
+          "n": 43198,
+          "daily_mean_rho": 0.002769,
+          "daily_t": 0.261
+        },
+        "0": {
+          "rho": 0.99673,
+          "n": 43199,
+          "daily_mean_rho": 0.994624,
+          "daily_t": 947.593
+        },
+        "1": {
+          "rho": 0.010247,
+          "n": 43198,
+          "daily_mean_rho": -0.007098,
+          "daily_t": -0.657
+        },
+        "2": {
+          "rho": -0.008708,
+          "n": 43197,
+          "daily_mean_rho": -0.016534,
+          "daily_t": -2.367
+        },
+        "3": {
+          "rho": 0.00899,
+          "n": 43196,
+          "daily_mean_rho": 0.009216,
+          "daily_t": 0.979
+        },
+        "4": {
+          "rho": -0.007112,
+          "n": 43195,
+          "daily_mean_rho": -0.009958,
+          "daily_t": -1.136
+        },
+        "5": {
+          "rho": -0.004893,
+          "n": 43194,
+          "daily_mean_rho": -0.005924,
+          "daily_t": -0.692
+        },
+        "_peak": {
+          "best_k": 0,
+          "rho_at_best": 0.99673,
+          "rho_at_0": 0.99673,
+          "rho_at_+1": 0.010247,
+          "rho_at_-1": 0.018046,
+          "best_nonzero_k": -1
+        }
+      },
+      "direction_summary": {
+        "dominant": "contemporaneous",
+        "dominant_rho": 0.99673,
+        "residual_lag_min": -1,
+        "residual_rho": 0.018046,
+        "residual_direction": "perp→spot",
+        "residual_lead_seconds": 60,
+        "residual_edge_bp_order_of_magnitude": 0.169,
+        "note": "显著领先方向是同步(0分钟)；残余非零滞后相关仅 |rho|~0.02，量级远小于成本"
+      },
+      "granger": {
+        "lag_p": 5,
+        "spot_to_perp": {
+          "F": 1.24,
+          "p": 0.28709904287000204,
+          "df1": 5,
+          "df2": 43183,
+          "rss_reduction_pct": 0.0144
+        },
+        "perp_to_spot": {
+          "F": 20.771,
+          "p": 8.628512464163155e-21,
+          "df1": 5,
+          "df2": 43183,
+          "rss_reduction_pct": 0.2399
+        },
+        "stronger_direction": "perp→spot"
+      },
+      "var_infoshare": {
+        "var_p": 5,
+        "fevd_horizon": 5,
+        "fevd_by_ordering": {
+          "spot_perp": {
+            "spot_var_share_from_spot": 0.9977,
+            "spot_var_share_from_perp": 0.0023,
+            "perp_var_share_from_spot": 0.9957,
+            "perp_var_share_from_perp": 0.0043
+          },
+          "perp_spot": {
+            "spot_var_share_from_spot": 0.0043,
+            "spot_var_share_from_perp": 0.9934,
+            "perp_var_share_from_spot": 0.0023,
+            "perp_var_share_from_perp": 1.0
+          }
+        },
+        "perp_var_explained_by_spot": 0.499,
+        "spot_var_explained_by_perp": 0.4978,
+        "share_diff": 0.0012,
+        "read": "两者信息份额≈50/50，FEVD 不区分方向（排序不确定性主导）"
+      },
+      "vol_leadlag": {
+        "abs_corr_by_lag": {
+          "-5": 0.26587,
+          "-4": 0.266361,
+          "-3": 0.284939,
+          "-2": 0.290345,
+          "-1": 0.337467,
+          "0": 0.994937,
+          "1": 0.339078,
+          "2": 0.290882,
+          "3": 0.285276,
+          "4": 0.267617,
+          "5": 0.266286
+        },
+        "peak_lag": 0,
+        "peak_rho": 0.994937
+      },
+      "exec": {
+        "hold_1": {
+          "hold_min": 1,
+          "cost_bp_single": 8.0,
+          "cost_bp_two_leg": 16.0,
+          "single_leg_perp": {
+            "n": 43197,
+            "gross_bp": 0.1553,
+            "net_bp": -7.8447,
+            "hit": 0.4872,
+            "t": 3.43
+          },
+          "two_leg_basis": {
+            "n": 43197,
+            "gross_bp": -0.0387,
+            "net_bp": -16.0387,
+            "hit": 0.4725,
+            "t": -11.11
+          },
+          "n_trades": 43197
+        },
+        "hold_3": {
+          "hold_min": 3,
+          "cost_bp_single": 8.0,
+          "cost_bp_two_leg": 16.0,
+          "single_leg_perp": {
+            "n": 43195,
+            "gross_bp": -0.0343,
+            "net_bp": -8.0343,
+            "hit": 0.4797,
+            "t": -0.44
+          },
+          "two_leg_basis": {
+            "n": 43195,
+            "gross_bp": -0.0516,
+            "net_bp": -16.0516,
+            "hit": 0.467,
+            "t": -14.22
+          },
+          "n_trades": 43195
+        },
+        "hold_5": {
+          "hold_min": 5,
+          "cost_bp_single": 8.0,
+          "cost_bp_two_leg": 16.0,
+          "single_leg_perp": {
+            "n": 43193,
+            "gross_bp": -0.1557,
+            "net_bp": -8.1557,
+            "hit": 0.4771,
+            "t": -1.53
+          },
+          "two_leg_basis": {
+            "n": 43193,
+            "gross_bp": -0.0516,
+            "net_bp": -16.0516,
+            "hit": 0.4677,
+            "t": -13.78
+          },
+          "n_trades": 43193
+        }
+      },
+      "exec_margin": {
+        "lead_seconds": 0.0,
+        "latency_ms": [
+          100,
+          500
+        ],
+        "margin_vs_100ms": null,
+        "margin_vs_500ms": null,
+        "is_full_bar": false
+      },
+      "segments": [
+        {
+          "seg": 0,
+          "days": [
+            "2026-10-31",
+            "2026-11-09"
+          ],
+          "n_common": 14400,
+          "peak_k": 0,
+          "peak_k_sign": 0,
+          "rho_at_0": 0.994616,
+          "rho_at_+1": -0.017565,
+          "rho_at_-1": -0.007103,
+          "single_gross_bp_h1": 0.0658,
+          "single_net_bp_h1": -7.9342,
+          "two_gross_bp_h1": -0.0468
+        },
+        {
+          "seg": 1,
+          "days": [
+            "2026-11-10",
+            "2026-11-19"
+          ],
+          "n_common": 14400,
+          "peak_k": 0,
+          "peak_k_sign": 0,
+          "rho_at_0": 0.99707,
+          "rho_at_+1": 0.000842,
+          "rho_at_-1": 0.007537,
+          "single_gross_bp_h1": 0.2206,
+          "single_net_bp_h1": -7.7794,
+          "two_gross_bp_h1": -0.0285
+        },
+        {
+          "seg": 2,
+          "days": [
+            "2026-11-20",
+            "2026-11-29"
+          ],
+          "n_common": 14400,
+          "peak_k": 0,
+          "peak_k_sign": 0,
+          "rho_at_0": 0.997436,
+          "rho_at_+1": 0.0317,
+          "rho_at_-1": 0.039271,
+          "single_gross_bp_h1": 0.1795,
+          "single_net_bp_h1": -7.8205,
+          "two_gross_bp_h1": -0.0408
+        }
+      ],
+      "verdict": {
+        "decision": "FAIL",
+        "reason": "峰值互相关落在 k=0（同步），领先窗口<1根K线，不可执行"
+      }
+    }
+  },
+  "notes": {
+    "timestamp_units": "现货=微秒(16位) / 永续=毫秒(13位)，_parse_klines 统一为毫秒后按 ts 内连接",
+    "latency_realistic_ms": [
+      100,
+      500
+    ],
+    "cost_bp": {
+      "spot_single_leg": 4,
+      "perp_single_leg": 4,
+      "single_leg_roundtrip": 8,
+      "two_leg_roundtrip": 16
+    }
+  }
+}

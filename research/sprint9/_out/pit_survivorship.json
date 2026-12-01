@@ -1,0 +1,2317 @@
+{
+ "hypothesis": "H9-02",
+ "claim": "幸存者偏差修正后，Sprint 8 的横截面结论会改变",
+ "test_window": [
+  "2021-01",
+  "2026-10"
+ ],
+ "method": "以上月 PIT 在池且有本月收益的 symbol 为 cohort；full 保留退市并按情景结算，survivors 只保留截至 2026-11 仍存续者；等权、月度、几何累计",
+ "n_symbols_total": 1075,
+ "n_delisted": 136,
+ "n_alive": 939,
+ "delist_ratio": 0.12651163,
+ "delisted_lifespan_months": {
+  "mean": 13.7279,
+  "median": 8.0,
+  "p25": 4,
+  "p75": 19,
+  "max": 71
+ },
+ "survivor_excluded_share_avg": 0.1192539,
+ "survivor_excluded_share_max": 0.27692308,
+ "diff_mean_monthly_neu_minus_surv": -0.00263101,
+ "diff_std_monthly_neu_minus_surv": 0.01685885,
+ "diff_abs_in_std_units": 0.156061,
+ "h9_02_verdict": "FALSIFIED_LT_1_STD",
+ "falsify_rule": "含退市与不含退市的因子收益差 < 1 个标准差 → 推翻；本测试为 universe 等权诊断，不替代具体因子检验",
+ "n_months_tested": 70,
+ "cumulative": {
+  "full_opt_0pct": 2.79150023,
+  "full_neu_minus_20pct": 2.47516681,
+  "full_pes_minus_50pct": 2.04560996,
+  "survivors": 2.79972434
+ },
+ "annualized": {
+  "full_opt_0pct": 0.25668016,
+  "full_neu_minus_20pct": 0.23805142,
+  "full_pes_minus_50pct": 0.21036287,
+  "survivors": 0.25714703
+ },
+ "monthly": [
+  {
+   "month": "2021-01",
+   "n_prev_cohort": 80,
+   "n_return_cohort": 80,
+   "n_unpriced_prev_cohort": 0,
+   "n_survivors": 72,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.1,
+   "ew_survivors": 1.20055259,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": 1.15705448,
+   "diff_opt_0pct_minus_surv": -0.04349811,
+   "ew_full_neu_minus_20pct": 1.15705448,
+   "diff_neu_minus_20pct_minus_surv": -0.04349811,
+   "ew_full_pes_minus_50pct": 1.15705448,
+   "diff_pes_minus_50pct_minus_surv": -0.04349811
+  },
+  {
+   "month": "2021-02",
+   "n_prev_cohort": 89,
+   "n_return_cohort": 87,
+   "n_unpriced_prev_cohort": 2,
+   "n_survivors": 75,
+   "n_delisted": 1,
+   "survivor_excluded_share": 0.13793103,
+   "ew_survivors": 0.6202173,
+   "delisted_detail": [
+    {
+     "symbol": "DOTECOUSDT",
+     "ret_last_month_raw": 1.1717433,
+     "ret_scenarios": {
+      "opt_0pct": 1.1717433,
+      "neu_minus_20pct": 0.73739464,
+      "pes_minus_50pct": 0.08587165
+     }
+    }
+   ],
+   "ew_full_opt_0pct": 0.68503754,
+   "diff_opt_0pct_minus_surv": 0.06482025,
+   "ew_full_neu_minus_20pct": 0.68004503,
+   "diff_neu_minus_20pct_minus_surv": 0.05982773,
+   "ew_full_pes_minus_50pct": 0.67255626,
+   "diff_pes_minus_50pct_minus_surv": 0.05233896
+  },
+  {
+   "month": "2021-03",
+   "n_prev_cohort": 96,
+   "n_return_cohort": 95,
+   "n_unpriced_prev_cohort": 1,
+   "n_survivors": 80,
+   "n_delisted": 2,
+   "survivor_excluded_share": 0.15789474,
+   "ew_survivors": 0.90014302,
+   "delisted_detail": [
+    {
+     "symbol": "BTCUSDT_210326",
+     "ret_last_month_raw": 0.15720801,
+     "ret_scenarios": {
+      "opt_0pct": 0.15720801,
+      "neu_minus_20pct": -0.07423359,
+      "pes_minus_50pct": -0.42139599
+     }
+    },
+    {
+     "symbol": "ETHUSDT_210326",
+     "ret_last_month_raw": 0.13567124,
+     "ret_scenarios": {
+      "opt_0pct": 0.13567124,
+      "neu_minus_20pct": -0.09146301,
+      "pes_minus_50pct": -0.43216438
+     }
+    }
+   ],
+   "ew_full_opt_0pct": 0.87401182,
+   "diff_opt_0pct_minus_surv": -0.0261312,
+   "ew_full_neu_minus_20pct": 0.86918471,
+   "diff_neu_minus_20pct_minus_surv": -0.03095831,
+   "ew_full_pes_minus_50pct": 0.86194404,
+   "diff_pes_minus_50pct_minus_surv": -0.03819898
+  },
+  {
+   "month": "2021-04",
+   "n_prev_cohort": 111,
+   "n_return_cohort": 109,
+   "n_unpriced_prev_cohort": 2,
+   "n_survivors": 93,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.14678899,
+   "ew_survivors": 0.2805245,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": 0.27514206,
+   "diff_opt_0pct_minus_surv": -0.00538244,
+   "ew_full_neu_minus_20pct": 0.27514206,
+   "diff_neu_minus_20pct_minus_surv": -0.00538244,
+   "ew_full_pes_minus_50pct": 0.27514206,
+   "diff_pes_minus_50pct_minus_surv": -0.00538244
+  },
+  {
+   "month": "2021-05",
+   "n_prev_cohort": 114,
+   "n_return_cohort": 114,
+   "n_unpriced_prev_cohort": 0,
+   "n_survivors": 97,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.14912281,
+   "ew_survivors": -0.36054927,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": -0.347973,
+   "diff_opt_0pct_minus_surv": 0.01257627,
+   "ew_full_neu_minus_20pct": -0.347973,
+   "diff_neu_minus_20pct_minus_surv": 0.01257627,
+   "ew_full_pes_minus_50pct": -0.347973,
+   "diff_pes_minus_50pct_minus_surv": 0.01257627
+  },
+  {
+   "month": "2021-06",
+   "n_prev_cohort": 117,
+   "n_return_cohort": 117,
+   "n_unpriced_prev_cohort": 0,
+   "n_survivors": 100,
+   "n_delisted": 2,
+   "survivor_excluded_share": 0.14529915,
+   "ew_survivors": -0.26728333,
+   "delisted_detail": [
+    {
+     "symbol": "BTCUSDT_210625",
+     "ret_last_month_raw": -0.07951661,
+     "ret_scenarios": {
+      "opt_0pct": -0.07951661,
+      "neu_minus_20pct": -0.26361329,
+      "pes_minus_50pct": -0.53975831
+     }
+    },
+    {
+     "symbol": "ETHUSDT_210625",
+     "ret_last_month_raw": -0.28496397,
+     "ret_scenarios": {
+      "opt_0pct": -0.28496397,
+      "neu_minus_20pct": -0.42797118,
+      "pes_minus_50pct": -0.64248198
+     }
+    }
+   ],
+   "ew_full_opt_0pct": -0.25468574,
+   "diff_opt_0pct_minus_surv": 0.01259759,
+   "ew_full_neu_minus_20pct": -0.2574815,
+   "diff_neu_minus_20pct_minus_surv": 0.00980183,
+   "ew_full_pes_minus_50pct": -0.26167514,
+   "diff_pes_minus_50pct_minus_surv": 0.00560819
+  },
+  {
+   "month": "2021-07",
+   "n_prev_cohort": 123,
+   "n_return_cohort": 121,
+   "n_unpriced_prev_cohort": 2,
+   "n_survivors": 102,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.15702479,
+   "ew_survivors": 0.20327824,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": 0.20111832,
+   "diff_opt_0pct_minus_surv": -0.00215992,
+   "ew_full_neu_minus_20pct": 0.20111832,
+   "diff_neu_minus_20pct_minus_surv": -0.00215992,
+   "ew_full_pes_minus_50pct": 0.20111832,
+   "diff_pes_minus_50pct_minus_surv": -0.00215992
+  },
+  {
+   "month": "2021-08",
+   "n_prev_cohort": 123,
+   "n_return_cohort": 123,
+   "n_unpriced_prev_cohort": 0,
+   "n_survivors": 103,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.16260163,
+   "ew_survivors": 0.49534478,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": 0.49924746,
+   "diff_opt_0pct_minus_surv": 0.00390268,
+   "ew_full_neu_minus_20pct": 0.49924746,
+   "diff_neu_minus_20pct_minus_surv": 0.00390268,
+   "ew_full_pes_minus_50pct": 0.49924746,
+   "diff_pes_minus_50pct_minus_surv": 0.00390268
+  },
+  {
+   "month": "2021-09",
+   "n_prev_cohort": 132,
+   "n_return_cohort": 132,
+   "n_unpriced_prev_cohort": 0,
+   "n_survivors": 108,
+   "n_delisted": 2,
+   "survivor_excluded_share": 0.18181818,
+   "ew_survivors": -0.11474531,
+   "delisted_detail": [
+    {
+     "symbol": "BTCUSDT_210924",
+     "ret_last_month_raw": -0.06781788,
+     "ret_scenarios": {
+      "opt_0pct": -0.06781788,
+      "neu_minus_20pct": -0.2542543,
+      "pes_minus_50pct": -0.53390894
+     }
+    },
+    {
+     "symbol": "ETHUSDT_210924",
+     "ret_last_month_raw": -0.09754752,
+     "ret_scenarios": {
+      "opt_0pct": -0.09754752,
+      "neu_minus_20pct": -0.27803802,
+      "pes_minus_50pct": -0.54877376
+     }
+    }
+   ],
+   "ew_full_opt_0pct": -0.13001463,
+   "diff_opt_0pct_minus_surv": -0.01526932,
+   "ew_full_neu_minus_20pct": -0.13279438,
+   "diff_neu_minus_20pct_minus_surv": -0.01804907,
+   "ew_full_pes_minus_50pct": -0.136964,
+   "diff_pes_minus_50pct_minus_surv": -0.02221869
+  },
+  {
+   "month": "2021-10",
+   "n_prev_cohort": 141,
+   "n_return_cohort": 139,
+   "n_unpriced_prev_cohort": 2,
+   "n_survivors": 113,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.18705036,
+   "ew_survivors": 0.42225185,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": 0.40130238,
+   "diff_opt_0pct_minus_surv": -0.02094947,
+   "ew_full_neu_minus_20pct": 0.40130238,
+   "diff_neu_minus_20pct_minus_surv": -0.02094947,
+   "ew_full_pes_minus_50pct": 0.40130238,
+   "diff_pes_minus_50pct_minus_surv": -0.02094947
+  },
+  {
+   "month": "2021-11",
+   "n_prev_cohort": 143,
+   "n_return_cohort": 143,
+   "n_unpriced_prev_cohort": 0,
+   "n_survivors": 116,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.18881119,
+   "ew_survivors": 0.12028967,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": 0.09120136,
+   "diff_opt_0pct_minus_surv": -0.02908831,
+   "ew_full_neu_minus_20pct": 0.09120136,
+   "diff_neu_minus_20pct_minus_surv": -0.02908831,
+   "ew_full_pes_minus_50pct": 0.09120136,
+   "diff_pes_minus_50pct_minus_surv": -0.02908831
+  },
+  {
+   "month": "2021-12",
+   "n_prev_cohort": 145,
+   "n_return_cohort": 145,
+   "n_unpriced_prev_cohort": 0,
+   "n_survivors": 118,
+   "n_delisted": 3,
+   "survivor_excluded_share": 0.1862069,
+   "ew_survivors": -0.24543239,
+   "delisted_detail": [
+    {
+     "symbol": "BTCUSDT_211231",
+     "ret_last_month_raw": -0.18346225,
+     "ret_scenarios": {
+      "opt_0pct": -0.18346225,
+      "neu_minus_20pct": -0.3467698,
+      "pes_minus_50pct": -0.59173112
+     }
+    },
+    {
+     "symbol": "BZRXUSDT",
+     "ret_last_month_raw": -0.1993737,
+     "ret_scenarios": {
+      "opt_0pct": -0.1993737,
+      "neu_minus_20pct": -0.35949896,
+      "pes_minus_50pct": -0.59968685
+     }
+    },
+    {
+     "symbol": "ETHUSDT_211231",
+     "ret_last_month_raw": -0.21252291,
+     "ret_scenarios": {
+      "opt_0pct": -0.21252291,
+      "neu_minus_20pct": -0.37001833,
+      "pes_minus_50pct": -0.60626146
+     }
+    }
+   ],
+   "ew_full_opt_0pct": -0.22987048,
+   "diff_opt_0pct_minus_surv": 0.01556191,
+   "ew_full_neu_minus_20pct": -0.23318722,
+   "diff_neu_minus_20pct_minus_surv": 0.01224517,
+   "ew_full_pes_minus_50pct": -0.23816234,
+   "diff_pes_minus_50pct_minus_surv": 0.00727005
+  },
+  {
+   "month": "2022-01",
+   "n_prev_cohort": 150,
+   "n_return_cohort": 147,
+   "n_unpriced_prev_cohort": 3,
+   "n_survivors": 120,
+   "n_delisted": 1,
+   "survivor_excluded_share": 0.18367347,
+   "ew_survivors": -0.30432088,
+   "delisted_detail": [
+    {
+     "symbol": "BTTUSDT",
+     "ret_last_month_raw": -0.03747245,
+     "ret_scenarios": {
+      "opt_0pct": -0.03747245,
+      "neu_minus_20pct": -0.22997796,
+      "pes_minus_50pct": -0.51873622
+     }
+    }
+   ],
+   "ew_full_opt_0pct": -0.29759859,
+   "diff_opt_0pct_minus_surv": 0.00672229,
+   "ew_full_neu_minus_20pct": -0.29890815,
+   "diff_neu_minus_20pct_minus_surv": 0.00541273,
+   "ew_full_pes_minus_50pct": -0.30087249,
+   "diff_pes_minus_50pct_minus_surv": 0.00344839
+  },
+  {
+   "month": "2022-02",
+   "n_prev_cohort": 151,
+   "n_return_cohort": 150,
+   "n_unpriced_prev_cohort": 1,
+   "n_survivors": 121,
+   "n_delisted": 2,
+   "survivor_excluded_share": 0.19333333,
+   "ew_survivors": -0.04286221,
+   "delisted_detail": [
+    {
+     "symbol": "KEEPUSDT",
+     "ret_last_month_raw": 0.34902488,
+     "ret_scenarios": {
+      "opt_0pct": 0.34902488,
+      "neu_minus_20pct": 0.07921991,
+      "pes_minus_50pct": -0.32548756
+     }
+    },
+    {
+     "symbol": "NUUSDT",
+     "ret_last_month_raw": 0.06299213,
+     "ret_scenarios": {
+      "opt_0pct": 0.06299213,
+      "neu_minus_20pct": -0.1496063,
+      "pes_minus_50pct": -0.46850394
+     }
+    }
+   ],
+   "ew_full_opt_0pct": -0.03063306,
+   "diff_opt_0pct_minus_surv": 0.01222915,
+   "ew_full_neu_minus_20pct": -0.03384908,
+   "diff_neu_minus_20pct_minus_surv": 0.00901313,
+   "ew_full_pes_minus_50pct": -0.03867311,
+   "diff_pes_minus_50pct_minus_surv": 0.00418909
+  },
+  {
+   "month": "2022-03",
+   "n_prev_cohort": 153,
+   "n_return_cohort": 150,
+   "n_unpriced_prev_cohort": 3,
+   "n_survivors": 124,
+   "n_delisted": 2,
+   "survivor_excluded_share": 0.17333333,
+   "ew_survivors": 0.32974443,
+   "delisted_detail": [
+    {
+     "symbol": "BTCUSDT_220325",
+     "ret_last_month_raw": 0.01938553,
+     "ret_scenarios": {
+      "opt_0pct": 0.01938553,
+      "neu_minus_20pct": -0.18449158,
+      "pes_minus_50pct": -0.49030724
+     }
+    },
+    {
+     "symbol": "ETHUSDT_220325",
+     "ret_last_month_raw": 0.07269278,
+     "ret_scenarios": {
+      "opt_0pct": 0.07269278,
+      "neu_minus_20pct": -0.14184578,
+      "pes_minus_50pct": -0.46365361
+     }
+    }
+   ],
+   "ew_full_opt_0pct": 0.29642762,
+   "diff_opt_0pct_minus_surv": -0.03331681,
+   "ew_full_neu_minus_20pct": 0.29363819,
+   "diff_neu_minus_20pct_minus_surv": -0.03610624,
+   "ew_full_pes_minus_50pct": 0.28945403,
+   "diff_pes_minus_50pct_minus_surv": -0.0402904
+  },
+  {
+   "month": "2022-04",
+   "n_prev_cohort": 155,
+   "n_return_cohort": 153,
+   "n_unpriced_prev_cohort": 2,
+   "n_survivors": 126,
+   "n_delisted": 2,
+   "survivor_excluded_share": 0.17647059,
+   "ew_survivors": -0.33448751,
+   "delisted_detail": [
+    {
+     "symbol": "1000BTTCUSDT",
+     "ret_last_month_raw": -0.10494403,
+     "ret_scenarios": {
+      "opt_0pct": -0.10494403,
+      "neu_minus_20pct": -0.28395522,
+      "pes_minus_50pct": -0.55247201
+     }
+    },
+    {
+     "symbol": "YFIIUSDT",
+     "ret_last_month_raw": -0.16667409,
+     "ret_scenarios": {
+      "opt_0pct": -0.16667409,
+      "neu_minus_20pct": -0.33333928,
+      "pes_minus_50pct": -0.58333705
+     }
+    }
+   ],
+   "ew_full_opt_0pct": -0.32408835,
+   "diff_opt_0pct_minus_surv": 0.01039916,
+   "ew_full_neu_minus_20pct": -0.32634768,
+   "diff_neu_minus_20pct_minus_surv": 0.00813984,
+   "ew_full_pes_minus_50pct": -0.32973666,
+   "diff_pes_minus_50pct_minus_surv": 0.00475085
+  },
+  {
+   "month": "2022-05",
+   "n_prev_cohort": 160,
+   "n_return_cohort": 158,
+   "n_unpriced_prev_cohort": 2,
+   "n_survivors": 131,
+   "n_delisted": 4,
+   "survivor_excluded_share": 0.17088608,
+   "ew_survivors": -0.30551766,
+   "delisted_detail": [
+    {
+     "symbol": "AKROUSDT",
+     "ret_last_month_raw": -0.59096612,
+     "ret_scenarios": {
+      "opt_0pct": -0.59096612,
+      "neu_minus_20pct": -0.6727729,
+      "pes_minus_50pct": -0.79548306
+     }
+    },
+    {
+     "symbol": "ANCUSDT",
+     "ret_last_month_raw": -0.96513819,
+     "ret_scenarios": {
+      "opt_0pct": -0.96513819,
+      "neu_minus_20pct": -0.97211055,
+      "pes_minus_50pct": -0.9825691
+     }
+    },
+    {
+     "symbol": "DODOUSDT",
+     "ret_last_month_raw": -0.5,
+     "ret_scenarios": {
+      "opt_0pct": -0.5,
+      "neu_minus_20pct": -0.6,
+      "pes_minus_50pct": -0.75
+     }
+    },
+    {
+     "symbol": "LUNAUSDT",
+     "ret_last_month_raw": -0.99989747,
+     "ret_scenarios": {
+      "opt_0pct": -0.99989747,
+      "neu_minus_20pct": -0.99991797,
+      "pes_minus_50pct": -0.99994873
+     }
+    }
+   ],
+   "ew_full_opt_0pct": -0.31444404,
+   "diff_opt_0pct_minus_surv": -0.00892638,
+   "ew_full_neu_minus_20pct": -0.31563897,
+   "diff_neu_minus_20pct_minus_surv": -0.01012131,
+   "ew_full_pes_minus_50pct": -0.31743138,
+   "diff_pes_minus_50pct_minus_surv": -0.01191371
+  },
+  {
+   "month": "2022-06",
+   "n_prev_cohort": 171,
+   "n_return_cohort": 166,
+   "n_unpriced_prev_cohort": 5,
+   "n_survivors": 131,
+   "n_delisted": 2,
+   "survivor_excluded_share": 0.21084337,
+   "ew_survivors": -0.25557761,
+   "delisted_detail": [
+    {
+     "symbol": "BTCUSDT_220624",
+     "ret_last_month_raw": -0.34428888,
+     "ret_scenarios": {
+      "opt_0pct": -0.34428888,
+      "neu_minus_20pct": -0.47543111,
+      "pes_minus_50pct": -0.67214444
+     }
+    },
+    {
+     "symbol": "ETHUSDT_220624",
+     "ret_last_month_raw": -0.40825299,
+     "ret_scenarios": {
+      "opt_0pct": -0.40825299,
+      "neu_minus_20pct": -0.52660239,
+      "pes_minus_50pct": -0.70412649
+     }
+    }
+   ],
+   "ew_full_opt_0pct": -0.25907793,
+   "diff_opt_0pct_minus_surv": -0.00350031,
+   "ew_full_neu_minus_20pct": -0.26058089,
+   "diff_neu_minus_20pct_minus_surv": -0.00500328,
+   "ew_full_pes_minus_50pct": -0.26283533,
+   "diff_pes_minus_50pct_minus_surv": -0.00725772
+  },
+  {
+   "month": "2022-07",
+   "n_prev_cohort": 175,
+   "n_return_cohort": 173,
+   "n_unpriced_prev_cohort": 2,
+   "n_survivors": 132,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.23699422,
+   "ew_survivors": 0.27952334,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": 0.26656282,
+   "diff_opt_0pct_minus_surv": -0.01296052,
+   "ew_full_neu_minus_20pct": 0.26656282,
+   "diff_neu_minus_20pct_minus_surv": -0.01296052,
+   "ew_full_pes_minus_50pct": 0.26656282,
+   "diff_pes_minus_50pct_minus_surv": -0.01296052
+  },
+  {
+   "month": "2022-08",
+   "n_prev_cohort": 182,
+   "n_return_cohort": 182,
+   "n_unpriced_prev_cohort": 0,
+   "n_survivors": 132,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.27472527,
+   "ew_survivors": -0.1424524,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": -0.1379455,
+   "diff_opt_0pct_minus_surv": 0.0045069,
+   "ew_full_neu_minus_20pct": -0.1379455,
+   "diff_neu_minus_20pct_minus_surv": 0.0045069,
+   "ew_full_pes_minus_50pct": -0.1379455,
+   "diff_pes_minus_50pct_minus_surv": 0.0045069
+  },
+  {
+   "month": "2022-09",
+   "n_prev_cohort": 186,
+   "n_return_cohort": 184,
+   "n_unpriced_prev_cohort": 2,
+   "n_survivors": 134,
+   "n_delisted": 3,
+   "survivor_excluded_share": 0.27173913,
+   "ew_survivors": -0.05184561,
+   "delisted_detail": [
+    {
+     "symbol": "BTCUSDT_220930",
+     "ret_last_month_raw": -0.02604338,
+     "ret_scenarios": {
+      "opt_0pct": -0.02604338,
+      "neu_minus_20pct": -0.22083471,
+      "pes_minus_50pct": -0.51302169
+     }
+    },
+    {
+     "symbol": "ETHUSDT_220930",
+     "ret_last_month_raw": -0.12610351,
+     "ret_scenarios": {
+      "opt_0pct": -0.12610351,
+      "neu_minus_20pct": -0.30088281,
+      "pes_minus_50pct": -0.56305176
+     }
+    },
+    {
+     "symbol": "ICPUSDT_SETTLED",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    }
+   ],
+   "ew_full_opt_0pct": -0.04472562,
+   "diff_opt_0pct_minus_surv": 0.00711999,
+   "ew_full_neu_minus_20pct": -0.04782111,
+   "diff_neu_minus_20pct_minus_surv": 0.0040245,
+   "ew_full_pes_minus_50pct": -0.05246435,
+   "diff_pes_minus_50pct_minus_surv": -0.00061874
+  },
+  {
+   "month": "2022-10",
+   "n_prev_cohort": 194,
+   "n_return_cohort": 191,
+   "n_unpriced_prev_cohort": 3,
+   "n_survivors": 139,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.27225131,
+   "ew_survivors": 0.01640537,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": 0.01090166,
+   "diff_opt_0pct_minus_surv": -0.00550372,
+   "ew_full_neu_minus_20pct": 0.01090166,
+   "diff_neu_minus_20pct_minus_surv": -0.00550372,
+   "ew_full_pes_minus_50pct": 0.01090166,
+   "diff_pes_minus_50pct_minus_surv": -0.00550372
+  },
+  {
+   "month": "2022-11",
+   "n_prev_cohort": 194,
+   "n_return_cohort": 194,
+   "n_unpriced_prev_cohort": 0,
+   "n_survivors": 141,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.27319588,
+   "ew_survivors": -0.18440009,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": -0.18542006,
+   "diff_opt_0pct_minus_surv": -0.00101997,
+   "ew_full_neu_minus_20pct": -0.18542006,
+   "diff_neu_minus_20pct_minus_surv": -0.00101997,
+   "ew_full_pes_minus_50pct": -0.18542006,
+   "diff_pes_minus_50pct_minus_surv": -0.00101997
+  },
+  {
+   "month": "2022-12",
+   "n_prev_cohort": 195,
+   "n_return_cohort": 195,
+   "n_unpriced_prev_cohort": 0,
+   "n_survivors": 141,
+   "n_delisted": 2,
+   "survivor_excluded_share": 0.27692308,
+   "ew_survivors": -0.20270425,
+   "delisted_detail": [
+    {
+     "symbol": "BTCUSDT_221230",
+     "ret_last_month_raw": -0.03765666,
+     "ret_scenarios": {
+      "opt_0pct": -0.03765666,
+      "neu_minus_20pct": -0.23012533,
+      "pes_minus_50pct": -0.51882833
+     }
+    },
+    {
+     "symbol": "ETHUSDT_221230",
+     "ret_last_month_raw": -0.07772469,
+     "ret_scenarios": {
+      "opt_0pct": -0.07772469,
+      "neu_minus_20pct": -0.26217975,
+      "pes_minus_50pct": -0.53886235
+     }
+    }
+   ],
+   "ew_full_opt_0pct": -0.19837923,
+   "diff_opt_0pct_minus_surv": 0.00432501,
+   "ew_full_neu_minus_20pct": -0.20031218,
+   "diff_neu_minus_20pct_minus_surv": 0.00239207,
+   "ew_full_pes_minus_50pct": -0.20321159,
+   "diff_pes_minus_50pct_minus_surv": -0.00050734
+  },
+  {
+   "month": "2023-01",
+   "n_prev_cohort": 197,
+   "n_return_cohort": 195,
+   "n_unpriced_prev_cohort": 2,
+   "n_survivors": 141,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.27692308,
+   "ew_survivors": 0.59416577,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": 0.60413412,
+   "diff_opt_0pct_minus_surv": 0.00996835,
+   "ew_full_neu_minus_20pct": 0.60413412,
+   "diff_neu_minus_20pct_minus_surv": 0.00996835,
+   "ew_full_pes_minus_50pct": 0.60413412,
+   "diff_pes_minus_50pct_minus_surv": 0.00996835
+  },
+  {
+   "month": "2023-02",
+   "n_prev_cohort": 200,
+   "n_return_cohort": 200,
+   "n_unpriced_prev_cohort": 0,
+   "n_survivors": 145,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.275,
+   "ew_survivors": 0.06261709,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": 0.05622754,
+   "diff_opt_0pct_minus_surv": -0.00638955,
+   "ew_full_neu_minus_20pct": 0.05622754,
+   "diff_neu_minus_20pct_minus_surv": -0.00638955,
+   "ew_full_pes_minus_50pct": 0.05622754,
+   "diff_pes_minus_50pct_minus_surv": -0.00638955
+  },
+  {
+   "month": "2023-03",
+   "n_prev_cohort": 217,
+   "n_return_cohort": 215,
+   "n_unpriced_prev_cohort": 2,
+   "n_survivors": 157,
+   "n_delisted": 5,
+   "survivor_excluded_share": 0.26976744,
+   "ew_survivors": -0.04736843,
+   "delisted_detail": [
+    {
+     "symbol": "BTCUSDT_230331",
+     "ret_last_month_raw": 0.19483187,
+     "ret_scenarios": {
+      "opt_0pct": 0.19483187,
+      "neu_minus_20pct": -0.04413451,
+      "pes_minus_50pct": -0.40258407
+     }
+    },
+    {
+     "symbol": "ETHUSDT_230331",
+     "ret_last_month_raw": 0.10879003,
+     "ret_scenarios": {
+      "opt_0pct": 0.10879003,
+      "neu_minus_20pct": -0.11296797,
+      "pes_minus_50pct": -0.44560498
+     }
+    },
+    {
+     "symbol": "ICPBUSD",
+     "ret_last_month_raw": -0.10674254,
+     "ret_scenarios": {
+      "opt_0pct": -0.10674254,
+      "neu_minus_20pct": -0.28539403,
+      "pes_minus_50pct": -0.55337127
+     }
+    },
+    {
+     "symbol": "LUNA2BUSD",
+     "ret_last_month_raw": -0.1651532,
+     "ret_scenarios": {
+      "opt_0pct": -0.1651532,
+      "neu_minus_20pct": -0.33212256,
+      "pes_minus_50pct": -0.5825766
+     }
+    },
+    {
+     "symbol": "TLMUSDTSETTLED",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    }
+   ],
+   "ew_full_opt_0pct": -0.03819761,
+   "diff_opt_0pct_minus_surv": 0.00917082,
+   "ew_full_neu_minus_20pct": -0.04287829,
+   "diff_neu_minus_20pct_minus_surv": 0.00449014,
+   "ew_full_pes_minus_50pct": -0.0498993,
+   "diff_pes_minus_50pct_minus_surv": -0.00253087
+  },
+  {
+   "month": "2023-04",
+   "n_prev_cohort": 226,
+   "n_return_cohort": 221,
+   "n_unpriced_prev_cohort": 5,
+   "n_survivors": 166,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.24886878,
+   "ew_survivors": -0.05620185,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": -0.04058658,
+   "diff_opt_0pct_minus_surv": 0.01561527,
+   "ew_full_neu_minus_20pct": -0.04058658,
+   "diff_neu_minus_20pct_minus_surv": 0.01561527,
+   "ew_full_pes_minus_50pct": -0.04058658,
+   "diff_pes_minus_50pct_minus_surv": 0.01561527
+  },
+  {
+   "month": "2023-05",
+   "n_prev_cohort": 227,
+   "n_return_cohort": 227,
+   "n_unpriced_prev_cohort": 0,
+   "n_survivors": 172,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.24229075,
+   "ew_survivors": -0.12240798,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": -0.10319694,
+   "diff_opt_0pct_minus_surv": 0.01921103,
+   "ew_full_neu_minus_20pct": -0.10319694,
+   "diff_neu_minus_20pct_minus_surv": 0.01921103,
+   "ew_full_pes_minus_50pct": -0.10319694,
+   "diff_pes_minus_50pct_minus_surv": 0.01921103
+  },
+  {
+   "month": "2023-06",
+   "n_prev_cohort": 234,
+   "n_return_cohort": 234,
+   "n_unpriced_prev_cohort": 0,
+   "n_survivors": 179,
+   "n_delisted": 2,
+   "survivor_excluded_share": 0.23504274,
+   "ew_survivors": -0.08046476,
+   "delisted_detail": [
+    {
+     "symbol": "BTCUSDT_230630",
+     "ret_last_month_raw": 0.12281743,
+     "ret_scenarios": {
+      "opt_0pct": 0.12281743,
+      "neu_minus_20pct": -0.10174606,
+      "pes_minus_50pct": -0.43859129
+     }
+    },
+    {
+     "symbol": "ETHUSDT_230630",
+     "ret_last_month_raw": 0.0011391,
+     "ret_scenarios": {
+      "opt_0pct": 0.0011391,
+      "neu_minus_20pct": -0.19908872,
+      "pes_minus_50pct": -0.49943045
+     }
+    }
+   ],
+   "ew_full_opt_0pct": -0.07309431,
+   "diff_opt_0pct_minus_surv": 0.00737044,
+   "ew_full_neu_minus_20pct": -0.07490966,
+   "diff_neu_minus_20pct_minus_surv": 0.0055551,
+   "ew_full_pes_minus_50pct": -0.07763268,
+   "diff_pes_minus_50pct_minus_surv": 0.00283208
+  },
+  {
+   "month": "2023-07",
+   "n_prev_cohort": 240,
+   "n_return_cohort": 238,
+   "n_unpriced_prev_cohort": 2,
+   "n_survivors": 183,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.23109244,
+   "ew_survivors": -0.02679614,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": -0.01711789,
+   "diff_opt_0pct_minus_surv": 0.00967825,
+   "ew_full_neu_minus_20pct": -0.01711789,
+   "diff_neu_minus_20pct_minus_surv": 0.00967825,
+   "ew_full_pes_minus_50pct": -0.01711789,
+   "diff_pes_minus_50pct_minus_surv": 0.00967825
+  },
+  {
+   "month": "2023-08",
+   "n_prev_cohort": 243,
+   "n_return_cohort": 243,
+   "n_unpriced_prev_cohort": 0,
+   "n_survivors": 188,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.22633745,
+   "ew_survivors": -0.14243444,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": -0.12255891,
+   "diff_opt_0pct_minus_surv": 0.01987553,
+   "ew_full_neu_minus_20pct": -0.12255891,
+   "diff_neu_minus_20pct_minus_surv": 0.01987553,
+   "ew_full_pes_minus_50pct": -0.12255891,
+   "diff_pes_minus_50pct_minus_surv": 0.01987553
+  },
+  {
+   "month": "2023-09",
+   "n_prev_cohort": 251,
+   "n_return_cohort": 251,
+   "n_unpriced_prev_cohort": 0,
+   "n_survivors": 194,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.22709163,
+   "ew_survivors": 0.08669321,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": 0.07011905,
+   "diff_opt_0pct_minus_surv": -0.01657416,
+   "ew_full_neu_minus_20pct": 0.07011905,
+   "diff_neu_minus_20pct_minus_surv": -0.01657416,
+   "ew_full_pes_minus_50pct": 0.07011905,
+   "diff_pes_minus_50pct_minus_surv": -0.01657416
+  },
+  {
+   "month": "2023-10",
+   "n_prev_cohort": 258,
+   "n_return_cohort": 258,
+   "n_unpriced_prev_cohort": 0,
+   "n_survivors": 198,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.23255814,
+   "ew_survivors": 0.14240386,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": 0.11969963,
+   "diff_opt_0pct_minus_surv": -0.02270424,
+   "ew_full_neu_minus_20pct": 0.11969963,
+   "diff_neu_minus_20pct_minus_surv": -0.02270424,
+   "ew_full_pes_minus_50pct": 0.11969963,
+   "diff_pes_minus_50pct_minus_surv": -0.02270424
+  },
+  {
+   "month": "2023-11",
+   "n_prev_cohort": 272,
+   "n_return_cohort": 272,
+   "n_unpriced_prev_cohort": 0,
+   "n_survivors": 212,
+   "n_delisted": 2,
+   "survivor_excluded_share": 0.22058824,
+   "ew_survivors": 0.19297974,
+   "delisted_detail": [
+    {
+     "symbol": "BTCUSDT_230929",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "ETHUSDT_230929",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    }
+   ],
+   "ew_full_opt_0pct": 0.15664168,
+   "diff_opt_0pct_minus_surv": -0.03633806,
+   "ew_full_neu_minus_20pct": 0.15517109,
+   "diff_neu_minus_20pct_minus_surv": -0.03780865,
+   "ew_full_pes_minus_50pct": 0.15296521,
+   "diff_pes_minus_50pct_minus_surv": -0.04001453
+  },
+  {
+   "month": "2023-12",
+   "n_prev_cohort": 291,
+   "n_return_cohort": 289,
+   "n_unpriced_prev_cohort": 2,
+   "n_survivors": 230,
+   "n_delisted": 38,
+   "survivor_excluded_share": 0.20415225,
+   "ew_survivors": 0.29358877,
+   "delisted_detail": [
+    {
+     "symbol": "1000LUNCBUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "1000SHIBBUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "ADABUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "AGIXBUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "AMBBUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "ANCBUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "APEBUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "APTBUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "AUCTIONBUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "AVAXBUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "BNBBUSD",
+     "ret_last_month_raw": 0.03734258,
+     "ret_scenarios": {
+      "opt_0pct": 0.03734258,
+      "neu_minus_20pct": -0.17012594,
+      "pes_minus_50pct": -0.48132871
+     }
+    },
+    {
+     "symbol": "BTCBUSD",
+     "ret_last_month_raw": 0.1055565,
+     "ret_scenarios": {
+      "opt_0pct": 0.1055565,
+      "neu_minus_20pct": -0.1155548,
+      "pes_minus_50pct": -0.44722175
+     }
+    },
+    {
+     "symbol": "CVXBUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "DODOBUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "DOGEBUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "DOTBUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "ETCBUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "ETHBUSD",
+     "ret_last_month_raw": 0.07647291,
+     "ret_scenarios": {
+      "opt_0pct": 0.07647291,
+      "neu_minus_20pct": -0.13882167,
+      "pes_minus_50pct": -0.46176355
+     }
+    },
+    {
+     "symbol": "FILBUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "FTMBUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "FTTBUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "GALABUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "GALBUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "GMTBUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "LDOBUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "LEVERBUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "LINKBUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "LTCBUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "MATICBUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "NEARBUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "PHBBUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "SANDBUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "SOLBUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "TLMBUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "TRXBUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "UNIBUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "WAVESBUSD",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "XRPBUSD",
+     "ret_last_month_raw": 0.06694147,
+     "ret_scenarios": {
+      "opt_0pct": 0.06694147,
+      "neu_minus_20pct": -0.14644683,
+      "pes_minus_50pct": -0.46652927
+     }
+    }
+   ],
+   "ew_full_opt_0pct": 0.24500582,
+   "diff_opt_0pct_minus_surv": -0.04858295,
+   "ew_full_neu_minus_20pct": 0.2185101,
+   "diff_neu_minus_20pct_minus_surv": -0.07507867,
+   "ew_full_pes_minus_50pct": 0.17876652,
+   "diff_pes_minus_50pct_minus_surv": -0.11482224
+  },
+  {
+   "month": "2024-01",
+   "n_prev_cohort": 298,
+   "n_return_cohort": 260,
+   "n_unpriced_prev_cohort": 38,
+   "n_survivors": 237,
+   "n_delisted": 2,
+   "survivor_excluded_share": 0.08846154,
+   "ew_survivors": -0.10224969,
+   "delisted_detail": [
+    {
+     "symbol": "BTCUSDT_231229",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "ETHUSDT_231229",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    }
+   ],
+   "ew_full_opt_0pct": -0.09828244,
+   "diff_opt_0pct_minus_surv": 0.00396725,
+   "ew_full_neu_minus_20pct": -0.0998209,
+   "diff_neu_minus_20pct_minus_surv": 0.00242879,
+   "ew_full_pes_minus_50pct": -0.1021286,
+   "diff_pes_minus_50pct_minus_surv": 0.0001211
+  },
+  {
+   "month": "2024-02",
+   "n_prev_cohort": 274,
+   "n_return_cohort": 272,
+   "n_unpriced_prev_cohort": 2,
+   "n_survivors": 251,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.07720588,
+   "ew_survivors": 0.45175634,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": 0.44024449,
+   "diff_opt_0pct_minus_surv": -0.01151185,
+   "ew_full_neu_minus_20pct": 0.44024449,
+   "diff_neu_minus_20pct_minus_surv": -0.01151185,
+   "ew_full_pes_minus_50pct": 0.44024449,
+   "diff_pes_minus_50pct_minus_surv": -0.01151185
+  },
+  {
+   "month": "2024-03",
+   "n_prev_cohort": 284,
+   "n_return_cohort": 284,
+   "n_unpriced_prev_cohort": 0,
+   "n_survivors": 263,
+   "n_delisted": 2,
+   "survivor_excluded_share": 0.07394366,
+   "ew_survivors": 0.31918104,
+   "delisted_detail": [
+    {
+     "symbol": "BTCUSDT_240329",
+     "ret_last_month_raw": 0.12399766,
+     "ret_scenarios": {
+      "opt_0pct": 0.12399766,
+      "neu_minus_20pct": -0.10080187,
+      "pes_minus_50pct": -0.43800117
+     }
+    },
+    {
+     "symbol": "ETHUSDT_240329",
+     "ret_last_month_raw": 0.04338365,
+     "ret_scenarios": {
+      "opt_0pct": 0.04338365,
+      "neu_minus_20pct": -0.16529308,
+      "pes_minus_50pct": -0.47830817
+     }
+    }
+   ],
+   "ew_full_opt_0pct": 0.31114337,
+   "diff_opt_0pct_minus_surv": -0.00803767,
+   "ew_full_neu_minus_20pct": 0.30961704,
+   "diff_neu_minus_20pct_minus_surv": -0.00956399,
+   "ew_full_pes_minus_50pct": 0.30732756,
+   "diff_pes_minus_50pct_minus_surv": -0.01185348
+  },
+  {
+   "month": "2024-04",
+   "n_prev_cohort": 298,
+   "n_return_cohort": 296,
+   "n_unpriced_prev_cohort": 2,
+   "n_survivors": 275,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.07094595,
+   "ew_survivors": -0.33406375,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": -0.32257979,
+   "diff_opt_0pct_minus_surv": 0.01148396,
+   "ew_full_neu_minus_20pct": -0.32257979,
+   "diff_neu_minus_20pct_minus_surv": 0.01148396,
+   "ew_full_pes_minus_50pct": -0.32257979,
+   "diff_pes_minus_50pct_minus_surv": 0.01148396
+  },
+  {
+   "month": "2024-05",
+   "n_prev_cohort": 313,
+   "n_return_cohort": 313,
+   "n_unpriced_prev_cohort": 0,
+   "n_survivors": 291,
+   "n_delisted": 10,
+   "survivor_excluded_share": 0.07028754,
+   "ew_survivors": 0.16244904,
+   "delisted_detail": [
+    {
+     "symbol": "ANTUSDT",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "AUDIOUSDT",
+     "ret_last_month_raw": -0.02567164,
+     "ret_scenarios": {
+      "opt_0pct": -0.02567164,
+      "neu_minus_20pct": -0.22053731,
+      "pes_minus_50pct": -0.51283582
+     }
+    },
+    {
+     "symbol": "BLUEBIRDUSDT",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "BTSUSDT",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "COCOSUSDT",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "FOOTBALLUSDT",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "HNTUSDT",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "MBLUSDT",
+     "ret_last_month_raw": -0.00095374,
+     "ret_scenarios": {
+      "opt_0pct": -0.00095374,
+      "neu_minus_20pct": -0.20076299,
+      "pes_minus_50pct": -0.50047687
+     }
+    },
+    {
+     "symbol": "SRMUSDT",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "TOMOUSDT",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    }
+   ],
+   "ew_full_opt_0pct": 0.15683101,
+   "diff_opt_0pct_minus_surv": -0.00561802,
+   "ew_full_neu_minus_20pct": 0.15045825,
+   "diff_neu_minus_20pct_minus_surv": -0.01199079,
+   "ew_full_pes_minus_50pct": 0.14089911,
+   "diff_pes_minus_50pct_minus_surv": -0.02154993
+  },
+  {
+   "month": "2024-06",
+   "n_prev_cohort": 319,
+   "n_return_cohort": 309,
+   "n_unpriced_prev_cohort": 10,
+   "n_survivors": 297,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.03883495,
+   "ew_survivors": -0.24847792,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": -0.24636609,
+   "diff_opt_0pct_minus_surv": 0.00211182,
+   "ew_full_neu_minus_20pct": -0.24636609,
+   "diff_neu_minus_20pct_minus_surv": 0.00211182,
+   "ew_full_pes_minus_50pct": -0.24636609,
+   "diff_pes_minus_50pct_minus_surv": 0.00211182
+  },
+  {
+   "month": "2024-07",
+   "n_prev_cohort": 316,
+   "n_return_cohort": 316,
+   "n_unpriced_prev_cohort": 0,
+   "n_survivors": 302,
+   "n_delisted": 4,
+   "survivor_excluded_share": 0.0443038,
+   "ew_survivors": -0.06847932,
+   "delisted_detail": [
+    {
+     "symbol": "BTCUSDT_240628",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "ETHUSDT_240628",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "GALUSDT",
+     "ret_last_month_raw": 0.11235955,
+     "ret_scenarios": {
+      "opt_0pct": 0.11235955,
+      "neu_minus_20pct": -0.11011236,
+      "pes_minus_50pct": -0.44382022
+     }
+    },
+    {
+     "symbol": "RNDRUSDT",
+     "ret_last_month_raw": -0.13999558,
+     "ret_scenarios": {
+      "opt_0pct": -0.13999558,
+      "neu_minus_20pct": -0.31199646,
+      "pes_minus_50pct": -0.56999779
+     }
+    }
+   ],
+   "ew_full_opt_0pct": -0.06690268,
+   "diff_opt_0pct_minus_surv": 0.00157663,
+   "ew_full_neu_minus_20pct": -0.06941684,
+   "diff_neu_minus_20pct_minus_surv": -0.00093752,
+   "ew_full_pes_minus_50pct": -0.07318807,
+   "diff_pes_minus_50pct_minus_surv": -0.00470875
+  },
+  {
+   "month": "2024-08",
+   "n_prev_cohort": 318,
+   "n_return_cohort": 314,
+   "n_unpriced_prev_cohort": 4,
+   "n_survivors": 304,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.03184713,
+   "ew_survivors": -0.15514634,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": -0.15401714,
+   "diff_opt_0pct_minus_surv": 0.0011292,
+   "ew_full_neu_minus_20pct": -0.15401714,
+   "diff_neu_minus_20pct_minus_surv": 0.0011292,
+   "ew_full_pes_minus_50pct": -0.15401714,
+   "diff_pes_minus_50pct_minus_surv": 0.0011292
+  },
+  {
+   "month": "2024-09",
+   "n_prev_cohort": 329,
+   "n_return_cohort": 329,
+   "n_unpriced_prev_cohort": 0,
+   "n_survivors": 319,
+   "n_delisted": 5,
+   "survivor_excluded_share": 0.03039514,
+   "ew_survivors": 0.19265154,
+   "delisted_detail": [
+    {
+     "symbol": "BTCUSDT_240927",
+     "ret_last_month_raw": 0.10503826,
+     "ret_scenarios": {
+      "opt_0pct": 0.10503826,
+      "neu_minus_20pct": -0.1159694,
+      "pes_minus_50pct": -0.44748087
+     }
+    },
+    {
+     "symbol": "ETHUSDT_240927",
+     "ret_last_month_raw": 0.05400155,
+     "ret_scenarios": {
+      "opt_0pct": 0.05400155,
+      "neu_minus_20pct": -0.15679876,
+      "pes_minus_50pct": -0.47299923
+     }
+    },
+    {
+     "symbol": "FRONTUSDT",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "MATICUSDC",
+     "ret_last_month_raw": -0.11731044,
+     "ret_scenarios": {
+      "opt_0pct": -0.11731044,
+      "neu_minus_20pct": -0.29384835,
+      "pes_minus_50pct": -0.55865522
+     }
+    },
+    {
+     "symbol": "MATICUSDT",
+     "ret_last_month_raw": -0.08341277,
+     "ret_scenarios": {
+      "opt_0pct": -0.08341277,
+      "neu_minus_20pct": -0.26673022,
+      "pes_minus_50pct": -0.54170639
+     }
+    }
+   ],
+   "ew_full_opt_0pct": 0.18795793,
+   "diff_opt_0pct_minus_surv": -0.00469361,
+   "ew_full_neu_minus_20pct": 0.18494376,
+   "diff_neu_minus_20pct_minus_surv": -0.00770778,
+   "ew_full_pes_minus_50pct": 0.1804225,
+   "diff_pes_minus_50pct_minus_surv": -0.01222904
+  },
+  {
+   "month": "2024-10",
+   "n_prev_cohort": 350,
+   "n_return_cohort": 345,
+   "n_unpriced_prev_cohort": 5,
+   "n_survivors": 337,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.02318841,
+   "ew_survivors": -0.07814955,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": -0.07662118,
+   "diff_opt_0pct_minus_surv": 0.00152837,
+   "ew_full_neu_minus_20pct": -0.07662118,
+   "diff_neu_minus_20pct_minus_surv": 0.00152837,
+   "ew_full_pes_minus_50pct": -0.07662118,
+   "diff_pes_minus_50pct_minus_surv": 0.00152837
+  },
+  {
+   "month": "2024-11",
+   "n_prev_cohort": 354,
+   "n_return_cohort": 354,
+   "n_unpriced_prev_cohort": 0,
+   "n_survivors": 346,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.02259887,
+   "ew_survivors": 0.63176615,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": 0.62920554,
+   "diff_opt_0pct_minus_surv": -0.00256061,
+   "ew_full_neu_minus_20pct": 0.62920554,
+   "diff_neu_minus_20pct_minus_surv": -0.00256061,
+   "ew_full_pes_minus_50pct": 0.62920554,
+   "diff_pes_minus_50pct_minus_surv": -0.00256061
+  },
+  {
+   "month": "2024-12",
+   "n_prev_cohort": 375,
+   "n_return_cohort": 375,
+   "n_unpriced_prev_cohort": 0,
+   "n_survivors": 367,
+   "n_delisted": 2,
+   "survivor_excluded_share": 0.02133333,
+   "ew_survivors": -0.17517174,
+   "delisted_detail": [
+    {
+     "symbol": "BTCUSDT_241227",
+     "ret_last_month_raw": -0.02804324,
+     "ret_scenarios": {
+      "opt_0pct": -0.02804324,
+      "neu_minus_20pct": -0.22243459,
+      "pes_minus_50pct": -0.51402162
+     }
+    },
+    {
+     "symbol": "ETHUSDT_241227",
+     "ret_last_month_raw": -0.11246954,
+     "ret_scenarios": {
+      "opt_0pct": -0.11246954,
+      "neu_minus_20pct": -0.28997563,
+      "pes_minus_50pct": -0.55623477
+     }
+    }
+   ],
+   "ew_full_opt_0pct": -0.17297057,
+   "diff_opt_0pct_minus_surv": 0.00220117,
+   "ew_full_neu_minus_20pct": -0.17396229,
+   "diff_neu_minus_20pct_minus_surv": 0.00120945,
+   "ew_full_pes_minus_50pct": -0.17544988,
+   "diff_pes_minus_50pct_minus_surv": -0.00027814
+  },
+  {
+   "month": "2025-01",
+   "n_prev_cohort": 403,
+   "n_return_cohort": 401,
+   "n_unpriced_prev_cohort": 2,
+   "n_survivors": 393,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.01995012,
+   "ew_survivors": -0.14389956,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": -0.14194261,
+   "diff_opt_0pct_minus_surv": 0.00195695,
+   "ew_full_neu_minus_20pct": -0.14194261,
+   "diff_neu_minus_20pct_minus_surv": 0.00195695,
+   "ew_full_pes_minus_50pct": -0.14194261,
+   "diff_pes_minus_50pct_minus_surv": 0.00195695
+  },
+  {
+   "month": "2025-02",
+   "n_prev_cohort": 422,
+   "n_return_cohort": 422,
+   "n_unpriced_prev_cohort": 0,
+   "n_survivors": 414,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.01895735,
+   "ew_survivors": -0.25501759,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": -0.25429861,
+   "diff_opt_0pct_minus_surv": 0.00071898,
+   "ew_full_neu_minus_20pct": -0.25429861,
+   "diff_neu_minus_20pct_minus_surv": 0.00071898,
+   "ew_full_pes_minus_50pct": -0.25429861,
+   "diff_pes_minus_50pct_minus_surv": 0.00071898
+  },
+  {
+   "month": "2025-03",
+   "n_prev_cohort": 431,
+   "n_return_cohort": 431,
+   "n_unpriced_prev_cohort": 0,
+   "n_survivors": 423,
+   "n_delisted": 2,
+   "survivor_excluded_share": 0.01856148,
+   "ew_survivors": -0.20330707,
+   "delisted_detail": [
+    {
+     "symbol": "BTCUSDT_250328",
+     "ret_last_month_raw": 0.00458312,
+     "ret_scenarios": {
+      "opt_0pct": 0.00458312,
+      "neu_minus_20pct": -0.19633351,
+      "pes_minus_50pct": -0.49770844
+     }
+    },
+    {
+     "symbol": "ETHUSDT_250328",
+     "ret_last_month_raw": -0.14978804,
+     "ret_scenarios": {
+      "opt_0pct": -0.14978804,
+      "neu_minus_20pct": -0.31983044,
+      "pes_minus_50pct": -0.57489402
+     }
+    }
+   ],
+   "ew_full_opt_0pct": -0.20114756,
+   "diff_opt_0pct_minus_surv": 0.0021595,
+   "ew_full_neu_minus_20pct": -0.20200826,
+   "diff_neu_minus_20pct_minus_surv": 0.00129881,
+   "ew_full_pes_minus_50pct": -0.2032993,
+   "diff_pes_minus_50pct_minus_surv": 7.77e-06
+  },
+  {
+   "month": "2025-04",
+   "n_prev_cohort": 462,
+   "n_return_cohort": 459,
+   "n_unpriced_prev_cohort": 3,
+   "n_survivors": 451,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.01742919,
+   "ew_survivors": 0.16300465,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": 0.16454121,
+   "diff_opt_0pct_minus_surv": 0.00153657,
+   "ew_full_neu_minus_20pct": 0.16454121,
+   "diff_neu_minus_20pct_minus_surv": 0.00153657,
+   "ew_full_pes_minus_50pct": 0.16454121,
+   "diff_pes_minus_50pct_minus_surv": 0.00153657
+  },
+  {
+   "month": "2025-05",
+   "n_prev_cohort": 482,
+   "n_return_cohort": 480,
+   "n_unpriced_prev_cohort": 2,
+   "n_survivors": 472,
+   "n_delisted": 1,
+   "survivor_excluded_share": 0.01666667,
+   "ew_survivors": -0.03245816,
+   "delisted_detail": [
+    {
+     "symbol": "EOSUSDT",
+     "ret_last_month_raw": 0.11011905,
+     "ret_scenarios": {
+      "opt_0pct": 0.11011905,
+      "neu_minus_20pct": -0.11190476,
+      "pes_minus_50pct": -0.44494048
+     }
+    }
+   ],
+   "ew_full_opt_0pct": -0.03047467,
+   "diff_opt_0pct_minus_surv": 0.00198349,
+   "ew_full_neu_minus_20pct": -0.03093722,
+   "diff_neu_minus_20pct_minus_surv": 0.00152094,
+   "ew_full_pes_minus_50pct": -0.03163104,
+   "diff_pes_minus_50pct_minus_surv": 0.00082712
+  },
+  {
+   "month": "2025-06",
+   "n_prev_cohort": 504,
+   "n_return_cohort": 502,
+   "n_unpriced_prev_cohort": 2,
+   "n_survivors": 495,
+   "n_delisted": 2,
+   "survivor_excluded_share": 0.01394422,
+   "ew_survivors": -0.08062643,
+   "delisted_detail": [
+    {
+     "symbol": "BTCUSDT_250627",
+     "ret_last_month_raw": 0.0192877,
+     "ret_scenarios": {
+      "opt_0pct": 0.0192877,
+      "neu_minus_20pct": -0.18456984,
+      "pes_minus_50pct": -0.49035615
+     }
+    },
+    {
+     "symbol": "ETHUSDT_250627",
+     "ret_last_month_raw": -0.03754064,
+     "ret_scenarios": {
+      "opt_0pct": -0.03754064,
+      "neu_minus_20pct": -0.23003252,
+      "pes_minus_50pct": -0.51877032
+     }
+    }
+   ],
+   "ew_full_opt_0pct": -0.0796475,
+   "diff_opt_0pct_minus_surv": 0.00097893,
+   "ew_full_neu_minus_20pct": -0.08043704,
+   "diff_neu_minus_20pct_minus_surv": 0.00018939,
+   "ew_full_pes_minus_50pct": -0.08162135,
+   "diff_pes_minus_50pct_minus_surv": -0.00099492
+  },
+  {
+   "month": "2025-07",
+   "n_prev_cohort": 525,
+   "n_return_cohort": 523,
+   "n_unpriced_prev_cohort": 2,
+   "n_survivors": 515,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.01529637,
+   "ew_survivors": 0.1315682,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": 0.13198763,
+   "diff_opt_0pct_minus_surv": 0.00041943,
+   "ew_full_neu_minus_20pct": 0.13198763,
+   "diff_neu_minus_20pct_minus_surv": 0.00041943,
+   "ew_full_pes_minus_50pct": 0.13198763,
+   "diff_pes_minus_50pct_minus_surv": 0.00041943
+  },
+  {
+   "month": "2025-08",
+   "n_prev_cohort": 547,
+   "n_return_cohort": 544,
+   "n_unpriced_prev_cohort": 3,
+   "n_survivors": 536,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.01470588,
+   "ew_survivors": 0.03457037,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": 0.03440436,
+   "diff_opt_0pct_minus_surv": -0.00016601,
+   "ew_full_neu_minus_20pct": 0.03440436,
+   "diff_neu_minus_20pct_minus_surv": -0.00016601,
+   "ew_full_pes_minus_50pct": 0.03440436,
+   "diff_pes_minus_50pct_minus_surv": -0.00016601
+  },
+  {
+   "month": "2025-09",
+   "n_prev_cohort": 564,
+   "n_return_cohort": 564,
+   "n_unpriced_prev_cohort": 0,
+   "n_survivors": 556,
+   "n_delisted": 2,
+   "survivor_excluded_share": 0.0141844,
+   "ew_survivors": 0.00476002,
+   "delisted_detail": [
+    {
+     "symbol": "BTCUSDT_250926",
+     "ret_last_month_raw": 0.00276909,
+     "ret_scenarios": {
+      "opt_0pct": 0.00276909,
+      "neu_minus_20pct": -0.19778473,
+      "pes_minus_50pct": -0.49861546
+     }
+    },
+    {
+     "symbol": "ETHUSDT_250926",
+     "ret_last_month_raw": -0.11079733,
+     "ret_scenarios": {
+      "opt_0pct": -0.11079733,
+      "neu_minus_20pct": -0.28863787,
+      "pes_minus_50pct": -0.55539867
+     }
+    }
+   ],
+   "ew_full_opt_0pct": 0.00393119,
+   "diff_opt_0pct_minus_surv": -0.00082883,
+   "ew_full_neu_minus_20pct": 0.00326027,
+   "diff_neu_minus_20pct_minus_surv": -0.00149975,
+   "ew_full_pes_minus_50pct": 0.00225391,
+   "diff_pes_minus_50pct_minus_surv": -0.00250611
+  },
+  {
+   "month": "2025-10",
+   "n_prev_cohort": 599,
+   "n_return_cohort": 597,
+   "n_unpriced_prev_cohort": 2,
+   "n_survivors": 589,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.01340034,
+   "ew_survivors": -0.16276897,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": -0.16220196,
+   "diff_opt_0pct_minus_surv": 0.000567,
+   "ew_full_neu_minus_20pct": -0.16220196,
+   "diff_neu_minus_20pct_minus_surv": 0.000567,
+   "ew_full_pes_minus_50pct": -0.16220196,
+   "diff_pes_minus_50pct_minus_surv": 0.000567
+  },
+  {
+   "month": "2025-11",
+   "n_prev_cohort": 625,
+   "n_return_cohort": 625,
+   "n_unpriced_prev_cohort": 0,
+   "n_survivors": 617,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.0128,
+   "ew_survivors": -0.18624773,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": -0.18497111,
+   "diff_opt_0pct_minus_surv": 0.00127662,
+   "ew_full_neu_minus_20pct": -0.18497111,
+   "diff_neu_minus_20pct_minus_surv": 0.00127662,
+   "ew_full_pes_minus_50pct": -0.18497111,
+   "diff_pes_minus_50pct_minus_surv": 0.00127662
+  },
+  {
+   "month": "2025-12",
+   "n_prev_cohort": 639,
+   "n_return_cohort": 639,
+   "n_unpriced_prev_cohort": 0,
+   "n_survivors": 631,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.01251956,
+   "ew_survivors": -0.11243065,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": -0.11248793,
+   "diff_opt_0pct_minus_surv": -5.727e-05,
+   "ew_full_neu_minus_20pct": -0.11248793,
+   "diff_neu_minus_20pct_minus_surv": -5.727e-05,
+   "ew_full_pes_minus_50pct": -0.11248793,
+   "diff_pes_minus_50pct_minus_surv": -5.727e-05
+  },
+  {
+   "month": "2026-01",
+   "n_prev_cohort": 656,
+   "n_return_cohort": 655,
+   "n_unpriced_prev_cohort": 1,
+   "n_survivors": 645,
+   "n_delisted": 2,
+   "survivor_excluded_share": 0.01526718,
+   "ew_survivors": -0.09917581,
+   "delisted_detail": [
+    {
+     "symbol": "BTCUSDT_251226",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "ETHUSDT_251226",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    }
+   ],
+   "ew_full_opt_0pct": -0.09835784,
+   "diff_opt_0pct_minus_surv": 0.00081797,
+   "ew_full_neu_minus_20pct": -0.09896852,
+   "diff_neu_minus_20pct_minus_surv": 0.00020729,
+   "ew_full_pes_minus_50pct": -0.09988455,
+   "diff_pes_minus_50pct_minus_surv": -0.00070874
+  },
+  {
+   "month": "2026-02",
+   "n_prev_cohort": 673,
+   "n_return_cohort": 670,
+   "n_unpriced_prev_cohort": 3,
+   "n_survivors": 662,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.0119403,
+   "ew_survivors": -0.08891505,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": -0.0895949,
+   "diff_opt_0pct_minus_surv": -0.00067985,
+   "ew_full_neu_minus_20pct": -0.0895949,
+   "diff_neu_minus_20pct_minus_surv": -0.00067985,
+   "ew_full_pes_minus_50pct": -0.0895949,
+   "diff_pes_minus_50pct_minus_surv": -0.00067985
+  },
+  {
+   "month": "2026-03",
+   "n_prev_cohort": 682,
+   "n_return_cohort": 682,
+   "n_unpriced_prev_cohort": 0,
+   "n_survivors": 674,
+   "n_delisted": 1,
+   "survivor_excluded_share": 0.01173021,
+   "ew_survivors": -0.03322751,
+   "delisted_detail": [
+    {
+     "symbol": "BDXNUSDT",
+     "ret_last_month_raw": -0.18616352,
+     "ret_scenarios": {
+      "opt_0pct": -0.18616352,
+      "neu_minus_20pct": -0.34893082,
+      "pes_minus_50pct": -0.59308176
+     }
+    }
+   ],
+   "ew_full_opt_0pct": -0.032961,
+   "diff_opt_0pct_minus_surv": 0.00026652,
+   "ew_full_neu_minus_20pct": -0.03319966,
+   "diff_neu_minus_20pct_minus_surv": 2.786e-05,
+   "ew_full_pes_minus_50pct": -0.03355765,
+   "diff_pes_minus_50pct_minus_surv": -0.00033014
+  },
+  {
+   "month": "2026-04",
+   "n_prev_cohort": 698,
+   "n_return_cohort": 697,
+   "n_unpriced_prev_cohort": 1,
+   "n_survivors": 690,
+   "n_delisted": 2,
+   "survivor_excluded_share": 0.01004304,
+   "ew_survivors": 0.15001605,
+   "delisted_detail": [
+    {
+     "symbol": "BTCUSDT_260327",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "ETHUSDT_260327",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    }
+   ],
+   "ew_full_opt_0pct": 0.1488602,
+   "diff_opt_0pct_minus_surv": -0.00115585,
+   "ew_full_neu_minus_20pct": 0.14828631,
+   "diff_neu_minus_20pct_minus_surv": -0.00172974,
+   "ew_full_pes_minus_50pct": 0.14742548,
+   "diff_pes_minus_50pct_minus_surv": -0.00259057
+  },
+  {
+   "month": "2026-05",
+   "n_prev_cohort": 715,
+   "n_return_cohort": 712,
+   "n_unpriced_prev_cohort": 3,
+   "n_survivors": 707,
+   "n_delisted": 1,
+   "survivor_excluded_share": 0.00702247,
+   "ew_survivors": 0.01761287,
+   "delisted_detail": [
+    {
+     "symbol": "SXPUSDT",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    }
+   ],
+   "ew_full_opt_0pct": 0.01709349,
+   "diff_opt_0pct_minus_surv": -0.00051938,
+   "ew_full_neu_minus_20pct": 0.01681259,
+   "diff_neu_minus_20pct_minus_surv": -0.00080028,
+   "ew_full_pes_minus_50pct": 0.01639124,
+   "diff_pes_minus_50pct_minus_surv": -0.00122162
+  },
+  {
+   "month": "2026-06",
+   "n_prev_cohort": 745,
+   "n_return_cohort": 744,
+   "n_unpriced_prev_cohort": 1,
+   "n_survivors": 740,
+   "n_delisted": 4,
+   "survivor_excluded_share": 0.00537634,
+   "ew_survivors": -0.11723312,
+   "delisted_detail": [
+    {
+     "symbol": "AERGOUSDT",
+     "ret_last_month_raw": -0.53225806,
+     "ret_scenarios": {
+      "opt_0pct": -0.53225806,
+      "neu_minus_20pct": -0.62580645,
+      "pes_minus_50pct": -0.76612903
+     }
+    },
+    {
+     "symbol": "BTCSTUSDT",
+     "ret_last_month_raw": 0.0,
+     "ret_scenarios": {
+      "opt_0pct": 0.0,
+      "neu_minus_20pct": -0.2,
+      "pes_minus_50pct": -0.5
+     }
+    },
+    {
+     "symbol": "BTCUSDT_260626",
+     "ret_last_month_raw": -0.19124042,
+     "ret_scenarios": {
+      "opt_0pct": -0.19124042,
+      "neu_minus_20pct": -0.35299234,
+      "pes_minus_50pct": -0.59562021
+     }
+    },
+    {
+     "symbol": "ETHUSDT_260626",
+     "ret_last_month_raw": -0.2179294,
+     "ret_scenarios": {
+      "opt_0pct": -0.2179294,
+      "neu_minus_20pct": -0.37434352,
+      "pes_minus_50pct": -0.6089647
+     }
+    }
+   ],
+   "ew_full_opt_0pct": -0.1178682,
+   "diff_opt_0pct_minus_surv": -0.00063507,
+   "ew_full_neu_minus_20pct": -0.11869039,
+   "diff_neu_minus_20pct_minus_surv": -0.00145727,
+   "ew_full_pes_minus_50pct": -0.11992369,
+   "diff_pes_minus_50pct_minus_surv": -0.00269057
+  },
+  {
+   "month": "2026-07",
+   "n_prev_cohort": 805,
+   "n_return_cohort": 800,
+   "n_unpriced_prev_cohort": 5,
+   "n_survivors": 800,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.0,
+   "ew_survivors": -0.00711419,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": -0.00711419,
+   "diff_opt_0pct_minus_surv": 0.0,
+   "ew_full_neu_minus_20pct": -0.00711419,
+   "diff_neu_minus_20pct_minus_surv": 0.0,
+   "ew_full_pes_minus_50pct": -0.00711419,
+   "diff_pes_minus_50pct_minus_surv": 0.0
+  },
+  {
+   "month": "2026-08",
+   "n_prev_cohort": 849,
+   "n_return_cohort": 847,
+   "n_unpriced_prev_cohort": 2,
+   "n_survivors": 847,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.0,
+   "ew_survivors": 0.12874162,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": 0.12874162,
+   "diff_opt_0pct_minus_surv": 0.0,
+   "ew_full_neu_minus_20pct": 0.12874162,
+   "diff_neu_minus_20pct_minus_surv": 0.0,
+   "ew_full_pes_minus_50pct": 0.12874162,
+   "diff_pes_minus_50pct_minus_surv": 0.0
+  },
+  {
+   "month": "2026-09",
+   "n_prev_cohort": 878,
+   "n_return_cohort": 878,
+   "n_unpriced_prev_cohort": 0,
+   "n_survivors": 878,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.0,
+   "ew_survivors": 0.16149993,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": 0.16149993,
+   "diff_opt_0pct_minus_surv": 0.0,
+   "ew_full_neu_minus_20pct": 0.16149993,
+   "diff_neu_minus_20pct_minus_surv": 0.0,
+   "ew_full_pes_minus_50pct": 0.16149993,
+   "diff_pes_minus_50pct_minus_surv": 0.0
+  },
+  {
+   "month": "2026-10",
+   "n_prev_cohort": 915,
+   "n_return_cohort": 913,
+   "n_unpriced_prev_cohort": 2,
+   "n_survivors": 913,
+   "n_delisted": 0,
+   "survivor_excluded_share": 0.0,
+   "ew_survivors": 1.55164912,
+   "delisted_detail": [],
+   "ew_full_opt_0pct": 1.55164912,
+   "diff_opt_0pct_minus_surv": 0.0,
+   "ew_full_neu_minus_20pct": 1.55164912,
+   "diff_neu_minus_20pct_minus_surv": 0.0,
+   "ew_full_pes_minus_50pct": 1.55164912,
+   "diff_pes_minus_50pct_minus_surv": 0.0
+  }
+ ]
+}

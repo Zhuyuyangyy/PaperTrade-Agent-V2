@@ -1,0 +1,592 @@
+{
+  "schema": "A14 sprint9 independent validation",
+  "agent": "s9_a14",
+  "generated_at": "2026-12-01",
+  "scope": "D:/ZYY_Inovation/money/_openalpha/PaperTrade-Agent-V2/research/sprint9",
+  "parameter_optimization_performed": false,
+  "new_data_downloaded": false,
+  "resplit_seen_data_as_oos": false,
+  "summary": {
+    "candidates_passed_G0_G8": 0,
+    "verdict_counts": {
+      "FAIL": 9,
+      "BLOCKED": 2,
+      "INSUFFICIENT": 0
+    },
+    "conclusion": "没有任何候选通过G0-G8；已完成主检验的假设在已测范围内维持FAIL。G6全部BLOCKED：2020-2026数据均已被看过，只能建议冻结规则后的前瞻模拟。",
+    "material_corrections": [
+      "H9-06的单币正CI与全部resid_*正CI撤回采信：前者受IID和空头B&H方向错配影响，后者成交未对齐。最终未检出只依据组合层主/robust各54/54 net block CI无一下界>0、block BH 0/54。",
+      "A04的k=0只能证明1m分辨率下未分辨出>=1根领先，不能证明真实领先为0秒；亚分钟版本BLOCKED。",
+      "动态carry备用金获取rf的公平口径全期超额-1.01pp、近12m超额-0.71pp，仍为负，FAIL不翻转。",
+      "HYPOTHESIS_REGISTRY.json的H9-05 cause字段包含未识别的因果断言，必须降级为候选解释。"
+    ]
+  },
+  "gate_definitions": {
+    "G0": "数据、时间戳、PIT与成交语义可信",
+    "G1": "经济学机制在跑数前登记",
+    "G2": "有可测量预测价值，不把准确率或p值当收益",
+    "G3": "扣现实成本后绝对收益为正",
+    "G4": "对方向、暴露、风险匹配的基准仍有超额",
+    "G5": "全sprint单一BH池、block/NW、安慰剂与成本敏感性",
+    "G6": "未被调参用过的独立样本外或冻结后的前瞻模拟",
+    "G7": "压力、流动性、尾部与保证金风险可接受",
+    "G8": "100U账户按真实交易规则可执行"
+  },
+  "hypotheses": [
+    {
+      "id": "H9-03",
+      "name": "OFI正动量",
+      "verdict": "FAIL",
+      "first_blocking_gate": "G2/G3",
+      "scope": "BTC/ETH/SOL永续，2026-09-25至2026-11-29，1m",
+      "evidence": {
+        "n_signal_symbol": 24,
+        "half_life_lt_2": 22,
+        "best_gross_bp": 0.789,
+        "optimistic_cost_bp": 4.0,
+        "net_at_4bp_bp": -3.211,
+        "nonoverlap_configs": 48,
+        "nonoverlap_positive_net": 0
+      },
+      "false_negative_review": "已检查反向sign、spread/2、量比q5、|signal|q5与非重叠回测；未发现可覆盖成本的正向候选。",
+      "source": [
+        "_out/ofim.json",
+        "_out/ofim_placebo.json",
+        "_out/ofim_volume.json",
+        "agents/A02_orderflow.md"
+      ]
+    },
+    {
+      "id": "H9-04",
+      "name": "分钟级价格反转",
+      "verdict": "FAIL",
+      "first_blocking_gate": "G3",
+      "scope": "BTC/ETH/SOL永续，2026-09-25至2026-11-29，1m",
+      "evidence": {
+        "n_combinations": 147,
+        "n_positive_gross": 115,
+        "n_positive_net_any_cost": 0,
+        "best_gross_bp": 0.6278846788242362,
+        "best_alpha_bp": 0.7213315711502798,
+        "best_net_at_4bp_bp": -3.3721153211757637,
+        "long_only_q5_groups": 63,
+        "long_only_q5_positive_gross": 18,
+        "long_only_q5_positive_net_at_4bp": 0,
+        "best_long_only_q5_net_at_4bp_bp": -2.8186154846700484
+      },
+      "false_negative_review": "额外复核只做多q5分组，仍无净收益为正；不能通过改为多头或只取极端分位救活。",
+      "source": [
+        "_out/minute_signals.json",
+        "_out/momentum_source.json",
+        "agents/A03_minute.md"
+      ]
+    },
+    {
+      "id": "H9-05",
+      "name": "动态carry",
+      "verdict": "FAIL",
+      "first_blocking_gate": "G4",
+      "scope": "10币，2023Q4至2026Q4，1119个评估日",
+      "evidence": {
+        "n_pre_registered": 19,
+        "n_surviving_tbill_last12m": 0,
+        "best_config": "fund30_gt0",
+        "best_last12m_pct_cap25": 0.87,
+        "tbill_last12m_pct": 4.0,
+        "fair_buffer_rf_last12m_excess_pp": -0.71,
+        "fair_buffer_rf_full_excess_pp": -1.01,
+        "mild_exchange_risk_last12m_pct": -0.14,
+        "funding_vs_btc_qret_corr": 0.748,
+        "corr_n": 13,
+        "corr_ci95": [
+          0.428,
+          0.932
+        ]
+      },
+      "false_negative_review": "备用金吃rf的公平口径缩小缺口但未翻转；高资金费>100bp为事后诊断，2025Q1后未触发，不是预注册候选。",
+      "source": [
+        "_out/dynamic_carry.json",
+        "agents/A09_dynamic_carry.md",
+        "_out/audit_findings.json"
+      ]
+    },
+    {
+      "id": "H9-06",
+      "name": "残差动量",
+      "verdict": "FAIL",
+      "first_blocking_gate": "G2/G5",
+      "scope": "主面板15币2020-08至2025-05；robust面板14币2020-08至2026-11",
+      "evidence": {
+        "pit_max_abs_diff_resid": 0.0,
+        "pit_max_abs_diff_loading": 0.0,
+        "primary_portfolio_tests": 54,
+        "robust_portfolio_tests": 54,
+        "primary_portfolio_net_block_ci_lower_gt_0": 0,
+        "robust_portfolio_net_block_ci_lower_gt_0": 0,
+        "primary_portfolio_block_bh_survivors": 0,
+        "robust_portfolio_block_bh_survivors": 0,
+        "single_ci_p_method": "IID，不作为独立显著性证据",
+        "single_excess_benchmark": "多头B&H，对rev空头方向错配，不采信",
+        "resid_diagnostics": "成交未对齐，全部UNVERIFIED；15/13个正block CI撤回采信"
+      },
+      "false_negative_review": "LTC等正点估计已撤回采信，不是候选；最终未检出只依据组合层block CI 0/54与block BH 0/54。",
+      "source": [
+        "_out/residual_momentum.json",
+        "agents/A07_residual.md",
+        "agents/A07_residual/run_experiment.py",
+        "agents/A07_residual/neutral.py",
+        "research/strategy_lab/core.py:220-239"
+      ]
+    },
+    {
+      "id": "H9-07",
+      "name": "现货-永续领先滞后",
+      "verdict": "FAIL",
+      "first_blocking_gate": "G2",
+      "scope": "BTC/ETH，2026-10-31至2026-11-29，1m",
+      "evidence": {
+        "n_common_per_symbol": 43200,
+        "btc_spot_to_perp_granger_p": 0.7689328460010008,
+        "eth_spot_to_perp_granger_p": 0.28709904287000204,
+        "btc_perp_to_spot_granger_p": 1.2982776204577733e-26,
+        "eth_perp_to_spot_granger_p": 8.628512464163155e-21,
+        "btc_rho_k0": 0.996092,
+        "eth_rho_k0": 0.99673,
+        "single_leg_gross_bp_range": [
+          0.0215,
+          0.1762
+        ],
+        "single_leg_net_bp_range": [
+          -8.1557,
+          -7.8238
+        ]
+      },
+      "false_negative_review": "k=0不是0秒领先的证据；1m假设按预注册规则仍FAIL，亚分钟领先因缺逐笔/盘口时间戳BLOCKED。",
+      "source": [
+        "_out/leadlag.json",
+        "agents/A04_leadlag.md",
+        "agents/A04_leadlag/analysis.py"
+      ]
+    },
+    {
+      "id": "H9-01",
+      "name": "流动性分层横截面",
+      "verdict": "FAIL（35币子集）；全宇宙INSUFFICIENT",
+      "first_blocking_gate": "G2/G5",
+      "scope": "35币固定缓存子集，2023-07至2026-10共40个信号月；非随机，不能外推100+全宇宙",
+      "universe_claim_verdict": "INSUFFICIENT",
+      "evidence": {
+        "panel_symbols": 35,
+        "signal_months": 40,
+        "rev5_low_ic": -0.0079,
+        "rev5_high_ic": -0.0641,
+        "low_minus_high": 0.0562,
+        "block_ci95": [
+          -0.0866,
+          0.1951
+        ],
+        "primary_bh_survivors": 0,
+        "avg_pairwise_corr": 0.5617,
+        "effective_independent_assets": 1.74,
+        "effective_independent_tests": 10.23,
+        "universe_claim_tested": false
+      },
+      "false_negative_review": "子集内没有异号分层，BH0存活；但35币非随机缓存子集不能外推100+全宇宙。",
+      "source": [
+        "_out/xsec_factors.json",
+        "_out/universe.json",
+        "_out/selection.json"
+      ]
+    },
+    {
+      "id": "H9-02",
+      "name": "幸存者偏差修正",
+      "verdict": "FAIL",
+      "first_blocking_gate": "预注册证伪阈值",
+      "scope": "仅universe等权收益诊断，2021-01至2026-10",
+      "evidence": {
+        "n_symbols_total": 1075,
+        "n_delisted": 136,
+        "n_alive": 939,
+        "n_months_tested": 70,
+        "diff_mean_monthly_neu_minus_surv": -0.00263101,
+        "diff_std_monthly": 0.01685885,
+        "diff_abs_in_std_units": 0.156061,
+        "threshold_std": 1.0,
+        "verdict": "FALSIFIED_LT_1_STD"
+      },
+      "false_negative_review": "该诊断触发证伪，但不能推广为具体横截面因子或流动性分层不受幸存者偏差影响。",
+      "source": [
+        "_out/pit_survivorship.json",
+        "_out/pit_delist_settlement.json",
+        "_out/pit_universe.json"
+      ]
+    },
+    {
+      "id": "H9-08",
+      "name": "流动性溢价",
+      "verdict": "BLOCKED",
+      "first_blocking_gate": "G0识别变量",
+      "evidence": {
+        "passive_fill_identifiable": false,
+        "queue_position_identifiable": false,
+        "executable_bid_ask_spread_identifiable": false,
+        "directional_max_gross_bp": 0.57,
+        "orderflow_high_volume_max_gross_bp": 0.77
+      },
+      "reason": "无L2、队列、逐笔maker/taker与订单生命周期；taker收益不能替代被动成交收益。",
+      "source": [
+        "_out/liquidity.json",
+        "agents/A12_liquidity.md"
+      ]
+    },
+    {
+      "id": "H9-09",
+      "name": "期限基差",
+      "verdict": "BLOCKED（策略）；数据试点PASS",
+      "first_blocking_gate": "G0数据",
+      "reason": "无交割合约历史结果文件，不能编造。",
+      "source": [
+        "HYPOTHESIS_REGISTRY.json"
+      ],
+      "evidence": {
+        "pilot_symbol": "BTCUSDT_250926",
+        "pilot_month": "2025-09",
+        "delivery_1m_rows": 36483,
+        "spot_1m_rows": 43200,
+        "perp_1m_rows": 43200,
+        "funding_rows": 90,
+        "metrics_rows": 7226,
+        "checksum_verified": true,
+        "basis_start_bps": 41.8529,
+        "basis_end_bps": -29.0992
+      }
+    },
+    {
+      "id": "H9-10",
+      "name": "统计套利",
+      "verdict": "FAIL",
+      "first_blocking_gate": "G2",
+      "scope": "4个预注册配对，2020-01至2026-10-31",
+      "evidence": {
+        "n_pairs": 4,
+        "initial_gate_pass": 0,
+        "oos_adf_failure_fraction": {
+          "BTC_ETH": 0.9669421487603306,
+          "SOL_AVAX": 0.9722222222222222,
+          "SOL_ADA": 0.9629629629629629,
+          "AVAX_ADA": 0.9814814814814815
+        },
+        "final_252d_adf_rejections": 0,
+        "chow_structure_breaks": 4,
+        "btc_eth_net_block_ci95_bp": [
+          -94.55391368751336,
+          183.3014258084299
+        ],
+        "l1_pairs_negative_gross": 3
+      },
+      "reason": "样本外协整失败率96.3-98.1%，4/4结构断裂；正点估计CI跨0，负配对毛净均负。",
+      "source": [
+        "_out/statarb.json",
+        "agents/A08_statarb.md"
+      ]
+    },
+    {
+      "id": "H9-11",
+      "name": "跨交易所",
+      "verdict": "FAIL",
+      "first_blocking_gate": "G3",
+      "further_research_status": "BLOCKED",
+      "scope": "Binance vs OKX永续，2026-11短窗，87个共同资金费结算点",
+      "evidence": {
+        "fixed_direction_gross_month_bp": {
+          "BTC": 12.579436533742,
+          "ETH": 16.01899649455
+        },
+        "taker_roundtrip_bp": 20,
+        "taker_plus_slippage_net_bp": {
+          "BTC": -15.420563466258,
+          "ETH": -11.98100350545
+        },
+        "maker_plus_slippage_net_bp": {
+          "BTC": -3.420563466258,
+          "ETH": 0.01899649455
+        },
+        "post_hoc_absolute_difference_sum_bp": {
+          "BTC": 21.358962615024,
+          "ETH": 27.082169791972003
+        },
+        "post_hoc_is_tradeable": false
+      },
+      "reason": "当前可执行经济闸门失败；maker+滑点后基本归零，且缺L2/成交流、队列/单边成交、用户费率与提现费。",
+      "source": [
+        "_out/cross_exchange_manifest.json",
+        "_out/A11_cross_exchange_probe.json"
+      ]
+    }
+  ],
+  "gate_audits": [
+    {
+      "candidate": "H9-03_OFI_momentum",
+      "verdict": "FAIL",
+      "gates": {
+        "G0": "PASS",
+        "G1": "PASS",
+        "G2": "FAIL",
+        "G3": "FAIL",
+        "G4": "SKIPPED",
+        "G5": "FAIL",
+        "G6": "BLOCKED",
+        "G7": "SKIPPED",
+        "G8": "BLOCKED"
+      },
+      "notes": "G5不是全sprint单池；66天样本。经济边不足4bp乐观成本。"
+    },
+    {
+      "candidate": "H9-03_OFI_reversal",
+      "verdict": "FAIL",
+      "gates": {
+        "G0": "PASS",
+        "G1": "FAIL",
+        "G2": "INSUFFICIENT",
+        "G3": "FAIL",
+        "G4": "SKIPPED",
+        "G5": "FAIL",
+        "G6": "BLOCKED",
+        "G7": "SKIPPED",
+        "G8": "BLOCKED"
+      },
+      "notes": "反转方向与H9-03预注册正动量相反，只能作为事后诊断；最大毛边0.789bp。"
+    },
+    {
+      "candidate": "H9-04_price_reversal",
+      "verdict": "FAIL",
+      "gates": {
+        "G0": "PASS",
+        "G1": "PASS",
+        "G2": "PASS",
+        "G3": "FAIL",
+        "G4": "SKIPPED",
+        "G5": "FAIL",
+        "G6": "BLOCKED",
+        "G7": "SKIPPED",
+        "G8": "BLOCKED"
+      },
+      "notes": "147组合0个净收益为正；族内BH不是全sprint单池。"
+    },
+    {
+      "candidate": "H9-04_long_only_q5",
+      "verdict": "FAIL",
+      "gates": {
+        "G0": "PASS",
+        "G1": "FAIL",
+        "G2": "INSUFFICIENT",
+        "G3": "FAIL",
+        "G4": "SKIPPED",
+        "G5": "FAIL",
+        "G6": "BLOCKED",
+        "G7": "SKIPPED",
+        "G8": "BLOCKED"
+      },
+      "notes": "只做多q5为事后变体；63组0个扣4bp后为正。"
+    },
+    {
+      "candidate": "H9-05_conditional_carry",
+      "verdict": "FAIL",
+      "gates": {
+        "G0": "PASS",
+        "G1": "PASS",
+        "G2": "PASS",
+        "G3": "PASS",
+        "G4": "FAIL",
+        "G5": "FAIL",
+        "G6": "BLOCKED",
+        "G7": "FAIL",
+        "G8": "BLOCKED"
+      },
+      "notes": "G3仅指绝对净收益为正；G4公平超额仍负；1%交易所风险折价下近12m为负。"
+    },
+    {
+      "candidate": "H9-05_high_funding_gt100bp",
+      "verdict": "FAIL",
+      "gates": {
+        "G0": "PASS",
+        "G1": "FAIL",
+        "G2": "INSUFFICIENT",
+        "G3": "INSUFFICIENT",
+        "G4": "SKIPPED",
+        "G5": "FAIL",
+        "G6": "BLOCKED",
+        "G7": "SKIPPED",
+        "G8": "BLOCKED"
+      },
+      "notes": "事后阈值诊断，单位暴露年化8.04%但2025Q1后未触发；不得升级为预注册候选。"
+    },
+    {
+      "candidate": "H9-06_aggregate",
+      "verdict": "FAIL",
+      "gates": {
+        "G0": "PASS",
+        "G1": "PASS",
+        "G2": "FAIL",
+        "G3": "INSUFFICIENT",
+        "G4": "FAIL",
+        "G5": "FAIL",
+        "G6": "BLOCKED",
+        "G7": "INSUFFICIENT",
+        "G8": "BLOCKED"
+      },
+      "notes": "最终未检出只依据组合层：主/robust各54/54 net block CI无一下界>0、block BH 0/54。"
+    },
+    {
+      "candidate": "H9-10_stat_arb",
+      "verdict": "FAIL",
+      "gates": {
+        "G0": "PASS",
+        "G1": "PASS",
+        "G2": "FAIL",
+        "G3": "INSUFFICIENT",
+        "G4": "FAIL",
+        "G5": "FAIL",
+        "G6": "BLOCKED",
+        "G7": "INSUFFICIENT",
+        "G8": "BLOCKED"
+      },
+      "notes": "4配对样本外ADF失败率96.3-98.1%、4/4结构断裂；BTC/ETH正点估计block CI跨0。"
+    },
+    {
+      "candidate": "H9-07_1m_spot_lead",
+      "verdict": "FAIL",
+      "gates": {
+        "G0": "PASS",
+        "G1": "PASS",
+        "G2": "FAIL",
+        "G3": "FAIL",
+        "G4": "SKIPPED",
+        "G5": "FAIL",
+        "G6": "BLOCKED",
+        "G7": "SKIPPED",
+        "G8": "BLOCKED"
+      },
+      "notes": "现货领先方向不显著；perp→spot弱显著但经济幅度不足。"
+    },
+    {
+      "candidate": "H9-07_subminute_lead",
+      "verdict": "BLOCKED",
+      "gates": {
+        "G0": "BLOCKED",
+        "G1": "PASS",
+        "G2": "SKIPPED",
+        "G3": "SKIPPED",
+        "G4": "SKIPPED",
+        "G5": "SKIPPED",
+        "G6": "BLOCKED",
+        "G7": "SKIPPED",
+        "G8": "BLOCKED"
+      },
+      "notes": "需逐笔成交或盘口事件时间戳；1m OHLC不能识别100-500ms领先。"
+    },
+    {
+      "candidate": "H9-01_35coin_subset",
+      "verdict": "FAIL",
+      "gates": {
+        "G0": "PASS",
+        "G1": "PASS",
+        "G2": "FAIL",
+        "G3": "INSUFFICIENT",
+        "G4": "INSUFFICIENT",
+        "G5": "FAIL",
+        "G6": "BLOCKED",
+        "G7": "INSUFFICIENT",
+        "G8": "BLOCKED"
+      },
+      "notes": "方向不相反且BH0存活；具体可交易策略与100+全宇宙主张未检验。"
+    },
+    {
+      "candidate": "H9-11_cross_exchange",
+      "verdict": "FAIL",
+      "gates": {
+        "G0": "PASS",
+        "G1": "FAIL",
+        "G2": "INSUFFICIENT",
+        "G3": "FAIL",
+        "G4": "SKIPPED",
+        "G5": "FAIL",
+        "G6": "BLOCKED",
+        "G7": "INSUFFICIENT",
+        "G8": "BLOCKED"
+      },
+      "notes": "方向选择为事后固定诊断；taker成本高于毛收益，maker+滑点后基本归零；进一步研究BLOCKED。"
+    },
+    {
+      "candidate": "H9-08_passive_liquidity",
+      "verdict": "BLOCKED",
+      "gates": {
+        "G0": "BLOCKED",
+        "G1": "PASS",
+        "G2": "SKIPPED",
+        "G3": "SKIPPED",
+        "G4": "SKIPPED",
+        "G5": "SKIPPED",
+        "G6": "BLOCKED",
+        "G7": "SKIPPED",
+        "G8": "BLOCKED"
+      },
+      "notes": "识别变量缺失，不是样本量不足。"
+    }
+  ],
+  "rejected_positive_evidence": {
+    "status": "WITHDRAWN_NOT_CANDIDATE",
+    "ltc_single_ci": "主/robust净CI与超额CI下界虽为正，但CI/p为IID，rev空头扣多头B&H方向错配，不采信。",
+    "resid_block_ci": "全部resid_*成交未对齐；15/13个正block CI撤回，不作为alpha、策略或BH发现。",
+    "reliable_negative_evidence": "组合层主/robust各54/54 net block CI无一下界>0，block BH均0/54。"
+  },
+  "audit_findings_review": {
+    "C1_direction_mismatch": "CONFIRMED；core.py:224-239仍用多头B&H，A07单币excess继承此问题。",
+    "C3_sharpe": "CONFIRMED；只可引用R-Rf<0，具体Sharpe数值不可引用。",
+    "C4_pit": "CONFIRMED；较晚真实媒体时间不是前视，真正未检验的是first_seen/回填。",
+    "C5_iid_bootstrap": "CONFIRMED；A07单币层仍命中IID CI/p问题。",
+    "global_bh_governance": "FAIL；A03只做本族147检验BH，A07只做本假设264/54检验BH，均非全sprint单池。",
+    "registry_H9_05_cause": "OVERCLAIM；必须改为与行情相关、原因未识别，不能写杠杆需求驱动或把分散度收窄直接当套利资本证据。"
+  },
+  "paper_trading": {
+    "framework_assertions_pass": true,
+    "framework_scope": "仅BTC现货本地回放",
+    "strategy_G8_certified": false,
+    "reason": "工程自检不替代策略G0-G7；永续、做空、多空与双腿carry均未获执行认证。"
+  },
+  "recommendations": [
+    "冻结所有规则、参数、币池、成本与基准后，只使用未来数据做前瞻模拟。",
+    "高资金费状态若要继续，必须先重新预注册并进入统一ledger；被撤回的残差诊断不得直接转为候选。",
+    "亚分钟领先需逐笔/盘口数据；被动流动性需L2与队列撮合模型。",
+    "不得把2020-2026数据重新切分后称为独立样本外。",
+    "不得通过改成本、基准、样本端点或事后门槛制造PASS。"
+  ],
+  "input_sha256": {
+    "A11_cross_exchange_probe.json": "05cdefda4116a530ef8df6c78d075108faf14b9f2e5bdd5dffa7f0a2e9f5ceac",
+    "audit_c1_recompute.json": "092330589dcb774f5062bd22e7ffca2c1aa9d7165e2f959b604dccb406e65fa4",
+    "audit_findings.json": "b7d02fb610692f7e0df798b82a4e749c287069c4ebc52f41f19a420e2bbf6d54",
+    "dynamic_carry.json": "4a795b61b18b28ed33e40c1c8f254e9b3cdfd4a6ec9ac85ba5df6077ee73eca1",
+    "leadlag.json": "b7671eb3f83ec89890f08635e053554da0208c1cb8a13866c3a8c7dca4d4cd98",
+    "liquidity.json": "b0d550301537854988b9e72863ce94e03e23ce01c1e19232fe365c05a1ef9d35",
+    "minute_signals.json": "480d07109ec3607eec0f424ad0567297c664ba47077004d8fd173c88cc70456b",
+    "momentum_source.json": "46c051ee146a045d0442b6bda01415f72b03cbe138a85313af861d9f1c9634e8",
+    "ofim.json": "f4e5dc5db3c19fec86ec6ca900e327e42e35a441c59840e8010e56e7bb71d1d7",
+    "ofim_placebo.json": "d2b3441c318e1f33c6be1cc6c41506fee47383f7e8df6d8535ad74a280017d7d",
+    "ofim_volume.json": "92d53a5876df823c166784533afa53d96543524004cfb5d829fa17f2d41257d5",
+    "paper_gates.json": "bf8834df001c8d0a8edd1738065b3ce44624cb2fcc6f397ae3c2475f5595d8f4",
+    "paper_smoke.json": "7b5c2bf8ac418c5c36fbd47401a0ab8a6daf4fdadd379d2aaa8c4479bf1accec",
+    "pit_delist_settlement.json": "6621949c9c9656ff7262eb78fd4434675498069526cfc32365570e1e460f1c9b",
+    "pit_survivorship.json": "191a52b525bd64feb434603044a343a3025c2780a6d76d2c60cd8e2201723589",
+    "pit_symbols.json": "08a1c07763bb5fb21ee9aaa359ebb437dc550eb5ca22d1ac4d541699cb9c2be3",
+    "pit_universe.json": "b51fa4bad1685b0289291b1292219cef407bb336586dbd80d9ed762c714bad4d",
+    "residual_momentum.json": "e24c27a380e0c356b8f588c932369cef26e509db8a3e89cb8b00fa398066ea5e",
+    "selection.json": "2618e3623e023881b87e8ac0c7f4a207d3a17d1ad62f417f216569e34af8c8f0",
+    "statarb.json": "e6bfc454e4c908eba3767aea94554d6174984f963c7ca2c4216d2c2433cb860e",
+    "universe.json": "b8fcc2076590284e64c76b7eb1065ce3787a00909e9dc92528369a6d3b3f42bb",
+    "xsec_factors.json": "3196f63b0a2bb7860a11828a15e301e6fd2e449cd3655e3eb7da02c0e598f383",
+    "coverage_daily.json": "b26a243a9ee84bb4df10a6119015249135e29cfdefb9d24c9b7748ef9ac70503",
+    "coverage_minute.json": "0e86227a935390cdae6632367ba4f6bec30166207d729d09908f1e6a5cf95103",
+    "cross_exchange_manifest.json": "1c136e1913ba884c884f5520522f7dfb3058de826e58244ce339456e34227d7f"
+  }
+}

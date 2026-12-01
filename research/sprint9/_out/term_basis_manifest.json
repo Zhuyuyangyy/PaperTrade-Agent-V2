@@ -1,0 +1,1031 @@
+{
+  "generated_at_utc": "2026-12-01T00:47:18.476514+00:00",
+  "pilot": {
+    "symbol": "BTCUSDT_250926",
+    "month": "2025-09"
+  },
+  "files": {
+    "delivery_klines": {
+      "path": "monthly/klines/BTCUSDT_250926/1m/BTCUSDT_250926-1m-2025-09.zip",
+      "rows": 36483,
+      "header": [
+        "open_time",
+        "open",
+        "high",
+        "low",
+        "close",
+        "volume",
+        "close_time",
+        "quote_volume",
+        "count",
+        "taker_buy_volume",
+        "taker_buy_quote_volume",
+        "ignore"
+      ],
+      "first_open_utc": "2025-09-01T00:00:00+00:00",
+      "last_open_utc": "2025-09-26T08:02:00+00:00",
+      "first_close": 108713.1,
+      "last_close": 109001.0,
+      "strictly_increasing_timestamps": true,
+      "nonpositive_price_rows": 0,
+      "close_time_minus_open_time_ms": [
+        59999
+      ],
+      "sha256": "1266beab4ecc93a27d7d7a0ed1c5707406d758dbb71872d096f60c4604ce04a6",
+      "checksum_verified": true
+    },
+    "spot_klines": {
+      "path": "data/spot/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2025-09.zip",
+      "rows": 43200,
+      "first_close": 108260.0,
+      "last_close": 114048.93,
+      "sha256": "52bb4a4a52afbcc0af77e3eb92c114bf810982ca63bf02f8fe15062e59c5f44b",
+      "checksum_verified": true
+    },
+    "perp_klines": {
+      "path": "monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2025-09.zip",
+      "rows": 43200,
+      "header": [
+        "open_time",
+        "open",
+        "high",
+        "low",
+        "close",
+        "volume",
+        "close_time",
+        "quote_volume",
+        "count",
+        "taker_buy_volume",
+        "taker_buy_quote_volume",
+        "ignore"
+      ],
+      "first_open_utc": "2025-09-01T00:00:00+00:00",
+      "last_open_utc": "2025-09-30T23:59:00+00:00",
+      "first_close": 108221.4,
+      "last_close": 113988.8,
+      "strictly_increasing_timestamps": true,
+      "nonpositive_price_rows": 0,
+      "close_time_minus_open_time_ms": [
+        59999
+      ],
+      "sha256": "c296ba45c215934e9750ca82846c7b5d14be661649d8e4423eac834cf57330dc",
+      "checksum_verified": true
+    },
+    "perp_funding": {
+      "path": "monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-09.zip",
+      "rows": 90,
+      "header": [
+        "calc_time",
+        "funding_interval_hours",
+        "last_funding_rate"
+      ],
+      "first_calc_time": "2025-09-01T00:00:00+00:00",
+      "last_calc_time": "2025-09-30T16:00:00+00:00",
+      "rate_sum": 0.00437436,
+      "rate_min": -5.322e-05,
+      "rate_max": 0.0001,
+      "strictly_increasing_timestamps": true,
+      "sha256": "21dc6570fc6bffad0e7b5f9e99211b82ad07c95ab4f18c3a2daa3b95ec98344c",
+      "checksum_verified": true
+    }
+  },
+  "delivery_metrics_daily": [
+    {
+      "day": 1,
+      "rows": 288,
+      "header": [
+        "create_time",
+        "symbol",
+        "sum_open_interest",
+        "sum_open_interest_value",
+        "count_toptrader_long_short_ratio",
+        "sum_toptrader_long_short_ratio",
+        "count_long_short_ratio",
+        "sum_taker_long_short_vol_ratio"
+      ]
+    },
+    {
+      "day": 2,
+      "rows": 288,
+      "header": [
+        "create_time",
+        "symbol",
+        "sum_open_interest",
+        "sum_open_interest_value",
+        "count_toptrader_long_short_ratio",
+        "sum_toptrader_long_short_ratio",
+        "count_long_short_ratio",
+        "sum_taker_long_short_vol_ratio"
+      ]
+    },
+    {
+      "day": 3,
+      "rows": 287,
+      "header": [
+        "create_time",
+        "symbol",
+        "sum_open_interest",
+        "sum_open_interest_value",
+        "count_toptrader_long_short_ratio",
+        "sum_toptrader_long_short_ratio",
+        "count_long_short_ratio",
+        "sum_taker_long_short_vol_ratio"
+      ]
+    },
+    {
+      "day": 4,
+      "rows": 286,
+      "header": [
+        "create_time",
+        "symbol",
+        "sum_open_interest",
+        "sum_open_interest_value",
+        "count_toptrader_long_short_ratio",
+        "sum_toptrader_long_short_ratio",
+        "count_long_short_ratio",
+        "sum_taker_long_short_vol_ratio"
+      ]
+    },
+    {
+      "day": 5,
+      "rows": 287,
+      "header": [
+        "create_time",
+        "symbol",
+        "sum_open_interest",
+        "sum_open_interest_value",
+        "count_toptrader_long_short_ratio",
+        "sum_toptrader_long_short_ratio",
+        "count_long_short_ratio",
+        "sum_taker_long_short_vol_ratio"
+      ]
+    },
+    {
+      "day": 6,
+      "rows": 272,
+      "header": [
+        "create_time",
+        "symbol",
+        "sum_open_interest",
+        "sum_open_interest_value",
+        "count_toptrader_long_short_ratio",
+        "sum_toptrader_long_short_ratio",
+        "count_long_short_ratio",
+        "sum_taker_long_short_vol_ratio"
+      ]
+    },
+    {
+      "day": 7,
+      "rows": 281,
+      "header": [
+        "create_time",
+        "symbol",
+        "sum_open_interest",
+        "sum_open_interest_value",
+        "count_toptrader_long_short_ratio",
+        "sum_toptrader_long_short_ratio",
+        "count_long_short_ratio",
+        "sum_taker_long_short_vol_ratio"
+      ]
+    },
+    {
+      "day": 8,
+      "rows": 287,
+      "header": [
+        "create_time",
+        "symbol",
+        "sum_open_interest",
+        "sum_open_interest_value",
+        "count_toptrader_long_short_ratio",
+        "sum_toptrader_long_short_ratio",
+        "count_long_short_ratio",
+        "sum_taker_long_short_vol_ratio"
+      ]
+    },
+    {
+      "day": 9,
+      "rows": 287,
+      "header": [
+        "create_time",
+        "symbol",
+        "sum_open_interest",
+        "sum_open_interest_value",
+        "count_toptrader_long_short_ratio",
+        "sum_toptrader_long_short_ratio",
+        "count_long_short_ratio",
+        "sum_taker_long_short_vol_ratio"
+      ]
+    },
+    {
+      "day": 10,
+      "rows": 285,
+      "header": [
+        "create_time",
+        "symbol",
+        "sum_open_interest",
+        "sum_open_interest_value",
+        "count_toptrader_long_short_ratio",
+        "sum_toptrader_long_short_ratio",
+        "count_long_short_ratio",
+        "sum_taker_long_short_vol_ratio"
+      ]
+    },
+    {
+      "day": 11,
+      "rows": 288,
+      "header": [
+        "create_time",
+        "symbol",
+        "sum_open_interest",
+        "sum_open_interest_value",
+        "count_toptrader_long_short_ratio",
+        "sum_toptrader_long_short_ratio",
+        "count_long_short_ratio",
+        "sum_taker_long_short_vol_ratio"
+      ]
+    },
+    {
+      "day": 12,
+      "rows": 287,
+      "header": [
+        "create_time",
+        "symbol",
+        "sum_open_interest",
+        "sum_open_interest_value",
+        "count_toptrader_long_short_ratio",
+        "sum_toptrader_long_short_ratio",
+        "count_long_short_ratio",
+        "sum_taker_long_short_vol_ratio"
+      ]
+    },
+    {
+      "day": 13,
+      "rows": 284,
+      "header": [
+        "create_time",
+        "symbol",
+        "sum_open_interest",
+        "sum_open_interest_value",
+        "count_toptrader_long_short_ratio",
+        "sum_toptrader_long_short_ratio",
+        "count_long_short_ratio",
+        "sum_taker_long_short_vol_ratio"
+      ]
+    },
+    {
+      "day": 14,
+      "rows": 279,
+      "header": [
+        "create_time",
+        "symbol",
+        "sum_open_interest",
+        "sum_open_interest_value",
+        "count_toptrader_long_short_ratio",
+        "sum_toptrader_long_short_ratio",
+        "count_long_short_ratio",
+        "sum_taker_long_short_vol_ratio"
+      ]
+    },
+    {
+      "day": 15,
+      "rows": 285,
+      "header": [
+        "create_time",
+        "symbol",
+        "sum_open_interest",
+        "sum_open_interest_value",
+        "count_toptrader_long_short_ratio",
+        "sum_toptrader_long_short_ratio",
+        "count_long_short_ratio",
+        "sum_taker_long_short_vol_ratio"
+      ]
+    },
+    {
+      "day": 16,
+      "rows": 287,
+      "header": [
+        "create_time",
+        "symbol",
+        "sum_open_interest",
+        "sum_open_interest_value",
+        "count_toptrader_long_short_ratio",
+        "sum_toptrader_long_short_ratio",
+        "count_long_short_ratio",
+        "sum_taker_long_short_vol_ratio"
+      ]
+    },
+    {
+      "day": 17,
+      "rows": 287,
+      "header": [
+        "create_time",
+        "symbol",
+        "sum_open_interest",
+        "sum_open_interest_value",
+        "count_toptrader_long_short_ratio",
+        "sum_toptrader_long_short_ratio",
+        "count_long_short_ratio",
+        "sum_taker_long_short_vol_ratio"
+      ]
+    },
+    {
+      "day": 18,
+      "rows": 285,
+      "header": [
+        "create_time",
+        "symbol",
+        "sum_open_interest",
+        "sum_open_interest_value",
+        "count_toptrader_long_short_ratio",
+        "sum_toptrader_long_short_ratio",
+        "count_long_short_ratio",
+        "sum_taker_long_short_vol_ratio"
+      ]
+    },
+    {
+      "day": 19,
+      "rows": 287,
+      "header": [
+        "create_time",
+        "symbol",
+        "sum_open_interest",
+        "sum_open_interest_value",
+        "count_toptrader_long_short_ratio",
+        "sum_toptrader_long_short_ratio",
+        "count_long_short_ratio",
+        "sum_taker_long_short_vol_ratio"
+      ]
+    },
+    {
+      "day": 20,
+      "rows": 279,
+      "header": [
+        "create_time",
+        "symbol",
+        "sum_open_interest",
+        "sum_open_interest_value",
+        "count_toptrader_long_short_ratio",
+        "sum_toptrader_long_short_ratio",
+        "count_long_short_ratio",
+        "sum_taker_long_short_vol_ratio"
+      ]
+    },
+    {
+      "day": 21,
+      "rows": 279,
+      "header": [
+        "create_time",
+        "symbol",
+        "sum_open_interest",
+        "sum_open_interest_value",
+        "count_toptrader_long_short_ratio",
+        "sum_toptrader_long_short_ratio",
+        "count_long_short_ratio",
+        "sum_taker_long_short_vol_ratio"
+      ]
+    },
+    {
+      "day": 22,
+      "rows": 288,
+      "header": [
+        "create_time",
+        "symbol",
+        "sum_open_interest",
+        "sum_open_interest_value",
+        "count_toptrader_long_short_ratio",
+        "sum_toptrader_long_short_ratio",
+        "count_long_short_ratio",
+        "sum_taker_long_short_vol_ratio"
+      ]
+    },
+    {
+      "day": 23,
+      "rows": 286,
+      "header": [
+        "create_time",
+        "symbol",
+        "sum_open_interest",
+        "sum_open_interest_value",
+        "count_toptrader_long_short_ratio",
+        "sum_toptrader_long_short_ratio",
+        "count_long_short_ratio",
+        "sum_taker_long_short_vol_ratio"
+      ]
+    },
+    {
+      "day": 24,
+      "rows": 287,
+      "header": [
+        "create_time",
+        "symbol",
+        "sum_open_interest",
+        "sum_open_interest_value",
+        "count_toptrader_long_short_ratio",
+        "sum_toptrader_long_short_ratio",
+        "count_long_short_ratio",
+        "sum_taker_long_short_vol_ratio"
+      ]
+    },
+    {
+      "day": 25,
+      "rows": 288,
+      "header": [
+        "create_time",
+        "symbol",
+        "sum_open_interest",
+        "sum_open_interest_value",
+        "count_toptrader_long_short_ratio",
+        "sum_toptrader_long_short_ratio",
+        "count_long_short_ratio",
+        "sum_taker_long_short_vol_ratio"
+      ]
+    },
+    {
+      "day": 26,
+      "rows": 97,
+      "header": [
+        "create_time",
+        "symbol",
+        "sum_open_interest",
+        "sum_open_interest_value",
+        "count_toptrader_long_short_ratio",
+        "sum_toptrader_long_short_ratio",
+        "count_long_short_ratio",
+        "sum_taker_long_short_vol_ratio"
+      ]
+    },
+    {
+      "day": 27,
+      "rows": 1,
+      "header": [
+        "create_time",
+        "symbol",
+        "sum_open_interest",
+        "sum_open_interest_value",
+        "count_toptrader_long_short_ratio",
+        "sum_toptrader_long_short_ratio",
+        "count_long_short_ratio",
+        "sum_taker_long_short_vol_ratio"
+      ]
+    },
+    {
+      "day": 28,
+      "rows": 2,
+      "header": [
+        "create_time",
+        "symbol",
+        "sum_open_interest",
+        "sum_open_interest_value",
+        "count_toptrader_long_short_ratio",
+        "sum_toptrader_long_short_ratio",
+        "count_long_short_ratio",
+        "sum_taker_long_short_vol_ratio"
+      ]
+    },
+    {
+      "day": 29,
+      "rows": 1,
+      "header": [
+        "create_time",
+        "symbol",
+        "sum_open_interest",
+        "sum_open_interest_value",
+        "count_toptrader_long_short_ratio",
+        "sum_toptrader_long_short_ratio",
+        "count_long_short_ratio",
+        "sum_taker_long_short_vol_ratio"
+      ]
+    },
+    {
+      "day": 30,
+      "rows": 1,
+      "header": [
+        "create_time",
+        "symbol",
+        "sum_open_interest",
+        "sum_open_interest_value",
+        "count_toptrader_long_short_ratio",
+        "sum_toptrader_long_short_ratio",
+        "count_long_short_ratio",
+        "sum_taker_long_short_vol_ratio"
+      ]
+    }
+  ],
+  "delivery_metrics_total_rows": 7226,
+  "delivery_mark_price_last_day": {
+    "path": "daily/markPriceKlines/BTCUSDT_250926/1m/BTCUSDT_250926-1m-2025-09-26.zip",
+    "rows": 1440,
+    "header": [
+      "open_time",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume",
+      "close_time",
+      "quote_volume",
+      "count",
+      "taker_buy_volume",
+      "taker_buy_quote_volume",
+      "ignore"
+    ],
+    "first_open_utc": "2025-09-26T00:00:00+00:00",
+    "last_open_utc": "2025-09-26T23:59:00+00:00",
+    "first_close": 108983.99297826,
+    "last_close": 109094.9791501,
+    "strictly_increasing_timestamps": true,
+    "nonpositive_price_rows": 0,
+    "close_time_minus_open_time_ms": [
+      59999
+    ],
+    "sha256": "3e43a3051a3f298410d80e6e81483d3c09810afc189317eda2e4e6dc7ce9a438",
+    "checksum_verified": true
+  },
+  "basis_descriptive": {
+    "aligned_minutes": 36483,
+    "delivery_only_minutes": 0,
+    "spot_minutes_after_delivery_end": 6717,
+    "delivery_spot_basis_bps_min": -35.77216389596738,
+    "delivery_spot_basis_bps_max": 57.534273016797144,
+    "snapshots": {
+      "month_start": {
+        "open_time_utc": "2025-09-01T00:00:00+00:00",
+        "delivery_close": 108713.1,
+        "perp_close": 108221.4,
+        "spot_close": 108260.0,
+        "delivery_minus_spot_bps": 41.85294661001347,
+        "delivery_minus_perp_bps": 45.43463677239545
+      },
+      "last_common_bar": {
+        "open_time_utc": "2025-09-26T08:02:00+00:00",
+        "delivery_close": 109001.0,
+        "perp_close": 109259.6,
+        "spot_close": 109319.11,
+        "delivery_minus_spot_bps": -29.099212388392164,
+        "delivery_minus_perp_bps": -23.668400762954086,
+        "minutes_before_nominal_expiry": -2.0
+      }
+    },
+    "warning": "仅价格基差描述，不是 cash-and-carry 已实现收益；未计费用、资金成本、保证金、滑点、展期。"
+  },
+  "perp_funding_descriptive": {
+    "header": [
+      "calc_time",
+      "funding_interval_hours",
+      "last_funding_rate"
+    ],
+    "rows": [
+      [
+        "1756684800000",
+        "8",
+        "0.00004660"
+      ],
+      [
+        "1756713600000",
+        "8",
+        "0.00010000"
+      ],
+      [
+        "1756742400001",
+        "8",
+        "0.00004963"
+      ],
+      [
+        "1756771200000",
+        "8",
+        "0.00006946"
+      ],
+      [
+        "1756800000005",
+        "8",
+        "0.00008805"
+      ],
+      [
+        "1756828800007",
+        "8",
+        "0.00006356"
+      ],
+      [
+        "1756857600006",
+        "8",
+        "0.00000767"
+      ],
+      [
+        "1756886400002",
+        "8",
+        "0.00005127"
+      ],
+      [
+        "1756915200002",
+        "8",
+        "0.00002344"
+      ],
+      [
+        "1756944000002",
+        "8",
+        "0.00001808"
+      ],
+      [
+        "1756972800000",
+        "8",
+        "0.00004385"
+      ],
+      [
+        "1757001600000",
+        "8",
+        "0.00007941"
+      ],
+      [
+        "1757030400001",
+        "8",
+        "0.00007532"
+      ],
+      [
+        "1757059200006",
+        "8",
+        "0.00010000"
+      ],
+      [
+        "1757088000000",
+        "8",
+        "0.00007872"
+      ],
+      [
+        "1757116800000",
+        "8",
+        "0.00001297"
+      ],
+      [
+        "1757145600005",
+        "8",
+        "0.00005660"
+      ],
+      [
+        "1757174400000",
+        "8",
+        "0.00005110"
+      ],
+      [
+        "1757203200000",
+        "8",
+        "0.00001970"
+      ],
+      [
+        "1757232000000",
+        "8",
+        "0.00003611"
+      ],
+      [
+        "1757260800000",
+        "8",
+        "0.00006969"
+      ],
+      [
+        "1757289600007",
+        "8",
+        "0.00009404"
+      ],
+      [
+        "1757318400000",
+        "8",
+        "0.00006682"
+      ],
+      [
+        "1757347200000",
+        "8",
+        "0.00007311"
+      ],
+      [
+        "1757376000000",
+        "8",
+        "0.00003799"
+      ],
+      [
+        "1757404800000",
+        "8",
+        "0.00010000"
+      ],
+      [
+        "1757433600000",
+        "8",
+        "0.00010000"
+      ],
+      [
+        "1757462400000",
+        "8",
+        "0.00005805"
+      ],
+      [
+        "1757491200002",
+        "8",
+        "0.00005026"
+      ],
+      [
+        "1757520000000",
+        "8",
+        "0.00010000"
+      ],
+      [
+        "1757548800000",
+        "8",
+        "0.00005843"
+      ],
+      [
+        "1757577600000",
+        "8",
+        "0.00004283"
+      ],
+      [
+        "1757606400001",
+        "8",
+        "0.00003326"
+      ],
+      [
+        "1757635200002",
+        "8",
+        "0.00006137"
+      ],
+      [
+        "1757664000001",
+        "8",
+        "0.00003768"
+      ],
+      [
+        "1757692800005",
+        "8",
+        "0.00006891"
+      ],
+      [
+        "1757721600005",
+        "8",
+        "-0.00001554"
+      ],
+      [
+        "1757750400002",
+        "8",
+        "0.00002251"
+      ],
+      [
+        "1757779200000",
+        "8",
+        "0.00003137"
+      ],
+      [
+        "1757808000006",
+        "8",
+        "0.00008182"
+      ],
+      [
+        "1757836800000",
+        "8",
+        "0.00004780"
+      ],
+      [
+        "1757865600001",
+        "8",
+        "0.00003115"
+      ],
+      [
+        "1757894400006",
+        "8",
+        "0.00006207"
+      ],
+      [
+        "1757923200002",
+        "8",
+        "0.00008259"
+      ],
+      [
+        "1757952000001",
+        "8",
+        "0.00008189"
+      ],
+      [
+        "1757980800001",
+        "8",
+        "0.00000997"
+      ],
+      [
+        "1758009600000",
+        "8",
+        "0.00006991"
+      ],
+      [
+        "1758038400000",
+        "8",
+        "0.00006472"
+      ],
+      [
+        "1758067200001",
+        "8",
+        "0.00006972"
+      ],
+      [
+        "1758096000000",
+        "8",
+        "0.00008441"
+      ],
+      [
+        "1758124800003",
+        "8",
+        "0.00006303"
+      ],
+      [
+        "1758153600006",
+        "8",
+        "0.00004941"
+      ],
+      [
+        "1758182400002",
+        "8",
+        "0.00008928"
+      ],
+      [
+        "1758211200000",
+        "8",
+        "0.00004208"
+      ],
+      [
+        "1758240000000",
+        "8",
+        "-0.00000231"
+      ],
+      [
+        "1758268800005",
+        "8",
+        "0.00002109"
+      ],
+      [
+        "1758297600000",
+        "8",
+        "0.00005264"
+      ],
+      [
+        "1758326400000",
+        "8",
+        "0.00003757"
+      ],
+      [
+        "1758355200000",
+        "8",
+        "-2.7E-7"
+      ],
+      [
+        "1758384000002",
+        "8",
+        "-0.00001006"
+      ],
+      [
+        "1758412800000",
+        "8",
+        "-0.00005322"
+      ],
+      [
+        "1758441600000",
+        "8",
+        "0.00002563"
+      ],
+      [
+        "1758470400000",
+        "8",
+        "0.00003742"
+      ],
+      [
+        "1758499200005",
+        "8",
+        "0.00006665"
+      ],
+      [
+        "1758528000003",
+        "8",
+        "0.00001743"
+      ],
+      [
+        "1758556800000",
+        "8",
+        "0.00004838"
+      ],
+      [
+        "1758585600000",
+        "8",
+        "0.00007062"
+      ],
+      [
+        "1758614400001",
+        "8",
+        "0.00007083"
+      ],
+      [
+        "1758643200000",
+        "8",
+        "0.00007478"
+      ],
+      [
+        "1758672000003",
+        "8",
+        "0.00005794"
+      ],
+      [
+        "1758700800001",
+        "8",
+        "0.00006267"
+      ],
+      [
+        "1758729600002",
+        "8",
+        "0.00004886"
+      ],
+      [
+        "1758758400000",
+        "8",
+        "-0.00000220"
+      ],
+      [
+        "1758787200001",
+        "8",
+        "0.00001730"
+      ],
+      [
+        "1758816000000",
+        "8",
+        "0.00009560"
+      ],
+      [
+        "1758844800000",
+        "8",
+        "0.00003143"
+      ],
+      [
+        "1758873600000",
+        "8",
+        "0.00004360"
+      ],
+      [
+        "1758902400008",
+        "8",
+        "0.00007716"
+      ],
+      [
+        "1758931200000",
+        "8",
+        "-1.0E-7"
+      ],
+      [
+        "1758960000010",
+        "8",
+        "0.00003425"
+      ],
+      [
+        "1758988800003",
+        "8",
+        "0.00007821"
+      ],
+      [
+        "1759017600000",
+        "8",
+        "0.00003314"
+      ],
+      [
+        "1759046400000",
+        "8",
+        "0.00004976"
+      ],
+      [
+        "1759075200000",
+        "8",
+        "0.00005261"
+      ],
+      [
+        "1759104000000",
+        "8",
+        "0.00002312"
+      ],
+      [
+        "1759132800002",
+        "8",
+        "0.00001304"
+      ],
+      [
+        "1759161600001",
+        "8",
+        "3.2E-7"
+      ],
+      [
+        "1759190400002",
+        "8",
+        "0.00002353"
+      ],
+      [
+        "1759219200005",
+        "8",
+        "0.00005893"
+      ],
+      [
+        "1759248000000",
+        "8",
+        "0.00002584"
+      ]
+    ],
+    "warning": "资金费为永续市场同期现金流，不等于期限基差策略收益。"
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "meta": {
+    "agent": "A11",
+    "hypothesis": "H9-11",
+    "owner": "s9_a11",
+    "generated_at_utc": "2026-12-01T00:43:00Z",
+    "scope": "Binance USDⓈ-M 永续 vs OKX USDT 永续；公开市场数据与规则审计",
+    "report": "research/sprint9/agents/A11_cross_exchange.md",
+    "probe_script": "research/sprint9/agents/A11_cross_exchange_probe.py",
+    "probe_result": "research/sprint9/_out/A11_cross_exchange_probe.json",
+    "real_account_apis_used": false,
+    "api_keys_used": false,
+    "orders_or_withdrawals_sent": false
+  },
+  "verdict": {
+    "status": "FAIL",
+    "gate": "G3",
+    "reason": "短窗口资金费差存在，但普通吃单往返成本高于样本毛收益；全挂单正收益不足以覆盖单边成交与滑点。可成交基差盘口/成交流证据缺失。",
+    "further_research_status": "BLOCKED",
+    "further_research_blockers": [
+      "缺少数月跨所已结算资金费与同合约历史覆盖",
+      "缺少同一时刻两所L2或成交流，无法验证可执行基差",
+      "缺少双边库存、单边成交与队列位置模型",
+      "缺少用户实际费率与两所同链提现费快照"
+    ],
+    "g4_to_g8": "SKIPPED",
+    "candidate_strategy": false,
+    "interpretation_limit": "FAIL仅针对当前可执行假设与经济闸门，不证明任何历史时刻都不存在跨所机会。"
+  },
+  "data_availability": {
+    "binance_funding_history": {
+      "status": "PASS_SHORT_WINDOW",
+      "endpoint": "https://fapi.binance.com/fapi/v1/fundingRate",
+      "auth": "none",
+      "page_limit": 1000,
+      "rate_field": "fundingRate",
+      "filter": "rateType=Regular only"
+    },
+    "okx_funding_history": {
+      "status": "PASS_SHORT_WINDOW",
+      "endpoint": "https://www.okx.com/api/v5/public/funding-rate-history",
+      "auth": "none",
+      "practical_page_limit": 100,
+      "rate_field": "realizedRate",
+      "official_history_start": "2022-03"
+    },
+    "binance_klines": {
+      "status": "PASS",
+      "source": "data.binance.vision monthly/daily archives",
+      "cache_reused": true,
+      "rest_probe_issue": "BTC minute REST repeatedly returned HTTP 418; cached official daily ZIP used instead"
+    },
+    "okx_klines": {
+      "status": "PARTIAL",
+      "rest_endpoint": "/api/v5/market/history-candles",
+      "page_limit": 300,
+      "documented_1m_page_cap": 200,
+      "official_download_start": "2023-07",
+      "download_lag": "T+2",
+      "validated_scope": "single 298-300 bar window only"
+    },
+    "executable_order_books_or_trades": {
+      "status": "BLOCKED",
+      "reason": "本次未采集两所同一时刻L2或成交流；最新价K线不能替代可成交报价"
+    }
+  },
+  "probe_windows_utc": {
+    "funding": [
+      "2026-11-01T00:00:00+00:00",
+      "2026-11-30T23:59:59.999+00:00"
+    ],
+    "klines": [
+      "2026-11-29T19:01:00+00:00",
+      "2026-11-29T23:59:59.999+00:00"
+    ]
+  },
+  "alignment": {
+    "funding_common_settlements": 87,
+    "funding_first_utc": "2026-11-01T08:00:00+00:00",
+    "funding_last_utc": "2026-11-30T00:00:00+00:00",
+    "sample_interval_hours": 8,
+    "normalization": "Binance fundingTime has ±5ms jitter; rounded to whole-second settlement grid before inner join. OKX realizedRate used. No forward fill.",
+    "klines_common_minutes_per_symbol": 298,
+    "klines_missing_within_common": 0,
+    "okx_left_boundary_missing_bars": 1,
+    "interpolation_used": false
+  },
+  "symbols": {
+    "BTC": {
+      "binance_instrument": "BTCUSDT",
+      "okx_instrument": "BTC-USDT-SWAP",
+      "binance_funding_rows": 88,
+      "okx_funding_rows": 87,
+      "binance_mean_rate_bps_per_settlement": 0.5554738636363636,
+      "okx_mean_rate_bps_per_settlement": 0.4057731432903219,
+      "mean_okx_minus_binance_bps_per_settlement": -0.1445912245257701,
+      "share_binance_rate_higher": 0.6551724137931034,
+      "fixed_long_binance_short_okx_gross_month_bp": 12.579436533742,
+      "post_hoc_absolute_difference_sum_bp": 21.358962615024,
+      "post_hoc_absolute_difference_is_tradeable": false,
+      "klines": {
+        "binance_rows": 299,
+        "okx_rows": 298,
+        "common_minutes": 298,
+        "mean_okx_minus_binance_close_bps": -0.5367101414779527,
+        "mean_absolute_close_gap_bps": 0.6687037309120596,
+        "max_absolute_close_gap_bps": 2.586208334932616
+      }
+    },
+    "ETH": {
+      "binance_instrument": "ETHUSDT",
+      "okx_instrument": "ETH-USDT-SWAP",
+      "binance_funding_rows": 88,
+      "okx_funding_rows": 87,
+      "binance_mean_rate_bps_per_settlement": 0.3004772727272727,
+      "okx_mean_rate_bps_per_settlement": 0.1233402701775862,
+      "mean_okx_minus_binance_bps_per_settlement": -0.1841263964890805,
+      "share_binance_rate_higher": 0.6896551724137931,
+      "fixed_long_binance_short_okx_gross_month_bp": 16.01899649455,
+      "post_hoc_absolute_difference_sum_bp": 27.082169791972003,
+      "post_hoc_absolute_difference_is_tradeable": false,
+      "klines": {
+        "binance_rows": 299,
+        "okx_rows": 298,
+        "common_minutes": 298,
+        "mean_okx_minus_binance_close_bps": -0.012643610811307675,
+        "mean_absolute_close_gap_bps": 0.6438657431736303,
+        "max_absolute_close_gap_bps": 2.244355748582949
+      }
+    }
+  },
+  "economics": {
+    "notional_per_venue_usdt": 100,
+    "legs_per_roundtrip": 4,
+    "direction_selection": "事后固定方向诊断，不是前瞻信号",
+    "fee_assumptions_not_verified_for_user_account": {
+      "taker_bps_per_leg": 5,
+      "maker_bps_per_leg": 2,
+      "slippage_bps_per_leg_sensitivity": 2
+    },
+    "net_bp_per_100_notional": {
+      "taker_no_slippage_roundtrip_20bp": {
+        "BTC": -7.420563466258,
+        "ETH": -3.98100350545
+      },
+      "taker_plus_slippage_roundtrip_28bp": {
+        "BTC": -15.420563466258,
+        "ETH": -11.98100350545
+      },
+      "maker_no_slippage_roundtrip_8bp": {
+        "BTC": 4.579436533742,
+        "ETH": 8.01899649455
+      },
+      "maker_plus_slippage_roundtrip_16bp": {
+        "BTC": -3.420563466258,
+        "ETH": 0.01899649455
+      }
+    },
+    "breakeven_holding_months_taker_no_slippage": {
+      "BTC": 1.590330687,
+      "ETH": 1.248510339
+    },
+    "account_100_usdt_no_leverage": {
+      "notional_per_venue_usdt": 50,
+      "taker_no_slippage_net_usdt": {
+        "BTC": -0.0371028173313,
+        "ETH": -0.0199050175273
+      },
+      "maker_plus_slippage_net_usdt": {
+        "BTC": -0.0171028173313,
+        "ETH": 0.0000949824723
+      },
+      "note": "未计资金闲置、转账提现、强平与平台风险；不构成策略收益。"
+    },
+    "transfer_sensitivity": {
+      "additional_bp_per_1_usdt_transferred_each_way_per_100_notional": 20,
+      "reason": "两次转账合计2 USDT / 100 USDT名义本金",
+      "actual_fee_status": "动态费用，未获得用户账户同链实时快照"
+    }
+  },
+  "rule_differences": {
+    "funding_frequency": {
+      "default_both": "8h for major contracts; some contracts 1/2/4h",
+      "binance_trigger": "触限后8h/4h直接调整为1h",
+      "okx_trigger": "触限后逐级8h→4h→2h→1h，并有恢复条件",
+      "implication": "历史资金费现金流必须按每所实际fundingTime逐期计算，不能假设同步8h"
+    },
+    "liquidation": {
+      "both_trigger_basis": "mark price, not last price",
+      "binance": "风险引擎接管；按绝对敞口分档；全仓对冲同币种多空共用强平价",
+      "okx": "撤单→阶梯减仓→全平；强平手续费与强平清算费分开",
+      "implication": "价格中性不保证保证金中性；一侧资金费扣减可先触发强平"
+    },
+    "withdrawals": "两家均按币种和网络动态固定收费，有最低提现量，无可靠静态官方费用表",
+    "predeployment": "两所保证金独立；预部署避免转账但占用双份抵押并扩大托管暴露",
+    "one_legged_fill": "一腿成交形成方向delta；全maker双腿成交不能由K线验证",
+    "platform_risk": "托管、冻结、提现暂停、API/撮所故障、稳定币脱锚与合约下线均独立"
+  },
+  "evidence": {
+    "probe_script_sha256": "02d3f9d713659cc86db67b78ac47ce05eeaf0a4106e91bf1aa25c2489c00793f",
+    "probe_result_sha256": "05cdefda4116a530ef8df6c78d075108faf14b9f2e5bdd5dffa7f0a2e9f5ceac",
+    "binance_btc_cache_sha256": "8db46196fd70665002c8b7ef8f341f38b8b749bbb58e292d85bd793fa1dcdc24",
+    "source_urls": [
+      "https://developers.binance.com/legacy-docs/derivatives/usds-margined-futures/market-data/rest-api/Get-Funding-Rate-History",
+      "https://github.com/binance/binance-public-data",
+      "https://www.binance.bh/zh-CN/support/faq/detail/360033525031",
+      "https://www.binance.info/zh-CN/support/announcement/detail/3243c81a35bd4f0c86a37315c3dc96cc",
+      "https://www.binance.com/zh-TC/support/announcement/360033525271",
+      "https://www.okx.com/zh-hant/historical-data",
+      "https://eea.okx.com/zh-hans-eu/help/iv-introduction-to-perpetual-swap-funding-fee",
+      "https://eea.okx.com/zh-hans-sg/help/v-tiered-maintenance-margin-ratio-rules",
+      "https://www.okx.ac/zh-hans-eu/help/important-notice-consolidation-token-pairs"
+    ],
+    "source_checked_at": "2026-12-01",
+    "fee_evidence_limit": "精确交易费率与提现费未由官网页面稳定直接抓取；仅作为显式情景假设，执行前需人工复核。"
+  },
+  "next_steps_if_reopened": [
+    "预注册仅使用结算前可见信息的方向规则，禁止用事后费率选方向",
+    "采集至少数月两所资金费并保留每次结算间隔与Regular/realized字段",
+    "采集同一时刻L2或成交流，建立双腿部分成交与单边delta模型",
+    "获取用户账户实际费率及两所共同支持链路的提现费快照",
+    "将双所保证金、资金闲置、转账暂停、强平梯度和平台退出风险纳入净收益"
+  ]
+}

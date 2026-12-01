@@ -1,0 +1,166 @@
+{
+  "hypothesis_id": "H9-08",
+  "owner": "A12",
+  "generated": "2026-12-01",
+  "verdict": "BLOCKED",
+  "claim": "流动性冲击后存在补偿性收益，被动成交可获得溢价",
+  "mechanism": "急于成交者支付溢价，提供流动性者收取",
+  "falsify_if": "无队列模型时无法验证（则标 BLOCKED 而非 PASS）",
+  "verdict_reason": "1m OHLCV 与 taker 主动成交量可以描述价格冲击后的方向性路径，但不包含最优买卖价、盘口深度、队列位置、订单生命周期、逐笔成交或 maker/taker 标记，无法识别被动订单是否成交及其溢价。严格触发预注册 BLOCKED 条件。",
+  "identification": {
+    "directional_price_path_observable": true,
+    "aggregate_taker_pressure_observable": true,
+    "passive_fill_identifiable": false,
+    "queue_position_identifiable": false,
+    "executable_bid_ask_spread_identifiable": false,
+    "passive_market_making_pnl_identifiable": false,
+    "liquidity_premium_identifiable": false,
+    "reason": "观测到的分钟聚合价格与总量不能区分零成交、部分成交、全部成交或纯 taker 反向交易；缺少队列与撮合状态导致被动成交收益不可识别。"
+  },
+  "data_audit": {
+    "market": "Binance USD-M perpetual",
+    "symbols": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "sample_start": "2026-09-25",
+    "sample_end": "2026-11-29",
+    "days": 66,
+    "bars_per_symbol": 95040,
+    "gaps_per_symbol": 0,
+    "shared_fields": [
+      "t",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume",
+      "taker_buy_volume"
+    ],
+    "raw_1m_zip_fields": [
+      "open_time",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume",
+      "close_time",
+      "quote_volume",
+      "count",
+      "taker_buy_volume",
+      "taker_buy_quote_volume",
+      "ignore"
+    ],
+    "missing_required_inputs": [
+      "best bid/ask and depth by price level",
+      "L2 order book event stream or replay",
+      "queue position and price-time priority",
+      "order additions, cancellations and amendments",
+      "trade-by-trade price, size and aggressor side",
+      "maker/taker flag",
+      "order identifiers and lifecycle linkage",
+      "order submission latency and matching details"
+    ]
+  },
+  "directional_evidence": {
+    "status": "DESCRIPTIVE_ONLY_NOT_PASSIVE_PNL",
+    "source": "research/sprint9/_out/minute_signals.json",
+    "event_definition": "abs(r_t) > 3 * std(r_{t-60..t-1})",
+    "execution_rule": "signal at t close -> position -sign(r_t) at t+1 open -> exit at t+1+h open",
+    "interpretation": "价格波动冲击后的方向性 taker 收益；不是盘口冲击，也不是被动成交溢价。",
+    "gross_bp": {
+      "BTCUSDT": {
+        "1": 0.2661507871979584,
+        "5": -0.654,
+        "10": -0.205,
+        "15": 0.186,
+        "30": -0.344
+      },
+      "ETHUSDT": {
+        "1": 0.510,
+        "5": -0.502,
+        "10": 0.570,
+        "15": 0.428,
+        "30": -0.747
+      },
+      "SOLUSDT": {
+        "1": 0.182,
+        "5": -0.451,
+        "10": -0.959,
+        "15": 0.348,
+        "30": -0.864
+      }
+    },
+    "max_positive_gross_bp": 0.570,
+    "max_positive_case": "ETHUSDT h=10",
+    "max_positive_nw_t": 0.78,
+    "all_reported_cases_negative_after_4bp_roundtrip": true,
+    "example_eth_h10_net_bp_at_4bp_cost": -3.430,
+    "conclusion": "存在短期价格回补的研究现象，但符号不稳定、幅度小且使用主动成交口径，不能证明被动流动性溢价。"
+  },
+  "orderflow_evidence": {
+    "status": "AGGREGATE_PRESSURE_ONLY",
+    "source": "research/sprint9/_out/ofim_volume.json",
+    "proxy": "taker_buy_volume / volume - 0.5",
+    "high_volume_quintile_max_gross_bp": 0.77,
+    "cost_bp": 8.0,
+    "interpretation": "主动买卖压力与短期价格反转有关；不是盘口不平衡、深度消耗或队列位置。"
+  },
+  "spread_proxy_assessment": [
+    {
+      "proxy": "(high-low)/close",
+      "computable": true,
+      "valid_as_executable_spread": false,
+      "reason": "振幅混合信息、波动与微观噪声，不是买卖价差。"
+    },
+    {
+      "proxy": "Amihud abs(return)/quote_volume",
+      "computable_from_raw_zip": true,
+      "valid_as_executable_spread": false,
+      "reason": "衡量单位成交额对应的价格变动，不是点差或被动收益。"
+    },
+    {
+      "proxy": "Roll / Corwin-Schultz spread estimator",
+      "computable": true,
+      "valid_as_executable_spread": false,
+      "reason": "依赖强扩散与报价假设；1m 跳跃、信息冲击和异步报价会破坏识别。"
+    },
+    {
+      "proxy": "taker imbalance",
+      "computable": true,
+      "valid_as_executable_spread": false,
+      "reason": "只反映聚合主动买卖压力，不反映各价位深度或队列。"
+    }
+  ],
+  "forbidden_inferences": [
+    "不得用高低价振幅冒充买卖价差或流动性溢价。",
+    "不得用 taker 失衡冒充盘口不平衡。",
+    "不得合成完整订单簿并宣称真实。",
+    "不得把 t+1 开盘主动进出收益当作被动挂单成交收益。",
+    "不得在缺少成交率、排队时延与逆向选择模型时计算被动做市净收益。"
+  ],
+  "unblock_requirements": [
+    "L2 order book event stream or high-quality historical replay",
+    "trade-by-trade data with aggressor side and maker/taker flag",
+    "queue and matching model including partial fills and cancellations",
+    "passive quoting policy, inventory limits and latency assumptions",
+    "out-of-sample execution validation with fees, fill rate and adverse selection"
+  ],
+  "gate_decision": {
+    "G0_G1": "聚合数据口径可用；被动成交口径不具备",
+    "G2_G3": "SKIPPED",
+    "G4_G8": "SKIPPED",
+    "candidate_strategy_created": false,
+    "paper_trading_ready": false
+  },
+  "artifacts": {
+    "report": "research/sprint9/agents/A12_liquidity.md",
+    "result": "research/sprint9/_out/liquidity.json",
+    "reused_results": [
+      "research/sprint9/_out/minute_signals.json",
+      "research/sprint9/_out/ofim.json",
+      "research/sprint9/_out/ofim_volume.json"
+    ]
+  }
+}

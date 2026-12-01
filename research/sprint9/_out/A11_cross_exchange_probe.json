@@ -1,0 +1,424 @@
+{
+  "scope": "公开、免鉴权市场接口；无账户、下单、提现或私有钱包接口",
+  "windows_utc": {
+    "funding": [
+      "2026-11-01T00:00:00+00:00",
+      "2026-11-30T23:59:59.999+00:00"
+    ],
+    "klines": [
+      "2026-11-29T19:01:00+00:00",
+      "2026-11-29T23:59:59.999+00:00"
+    ]
+  },
+  "requests": [
+    {
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&startTime=1793491200000&endTime=1795996800000&limit=1000",
+      "http_status": 200,
+      "bytes": 11096,
+      "sha256": "0a95777743f8e0063238d74dd01ebbf1819e84b739fefb96b64b54ef399f4a5c",
+      "elapsed_ms": 3870.5,
+      "retrieved_at_utc": "2026-12-01T00:44:59.699347+00:00",
+      "attempts": 1,
+      "probe": "binance_funding_BTC",
+      "ok": true
+    },
+    {
+      "url": "https://www.okx.com/api/v5/public/funding-rate-history?instId=BTC-USDT-SWAP&after=1795996800001&before=1793491200001&limit=100",
+      "http_status": 200,
+      "bytes": 16885,
+      "sha256": "f8cb3d48aad9ae15d466f937dfb69a90efdaf193bbb68fa1bb988c1fe58a6502",
+      "elapsed_ms": 1737.5,
+      "retrieved_at_utc": "2026-12-01T00:45:01.437024+00:00",
+      "attempts": 1,
+      "probe": "okx_funding_BTC",
+      "ok": true
+    },
+    {
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ETHUSDT&startTime=1793491200000&endTime=1795996800000&limit=1000",
+      "http_status": 200,
+      "bytes": 11024,
+      "sha256": "00818a599667afff4dc1e9d95573f63952f5f6f51004234207807f11c4a16c0d",
+      "elapsed_ms": 5741.7,
+      "retrieved_at_utc": "2026-12-01T00:45:07.179033+00:00",
+      "attempts": 1,
+      "probe": "binance_funding_ETH",
+      "ok": true
+    },
+    {
+      "url": "https://www.okx.com/api/v5/public/funding-rate-history?instId=ETH-USDT-SWAP&after=1795996800001&before=1793491200001&limit=100",
+      "http_status": 200,
+      "bytes": 17097,
+      "sha256": "66115098ea550ec812b9f6b2d7804d91ed150008d0b25b39c8cdf1bfb06d1319",
+      "elapsed_ms": 3821.9,
+      "retrieved_at_utc": "2026-12-01T00:45:11.001154+00:00",
+      "attempts": 1,
+      "probe": "okx_funding_ETH",
+      "ok": true
+    },
+    {
+      "probe": "binance_klines_BTC",
+      "source": "existing_binance_vision_cache",
+      "path": "D:\\ZYY_Inovation\\money\\_openalpha\\PaperTrade-Agent-V2\\research\\sprint9\\_cache\\minute\\BTCUSDT\\BTCUSDT-1m-2026-11-29.zip",
+      "sha256": "8db46196fd70665002c8b7ef8f341f38b8b749bbb58e292d85bd793fa1dcdc24",
+      "bytes": 61268,
+      "rows_returned": 299,
+      "note": "复用已有官方归档缓存，不重新下载；REST BTC K线探针连续HTTP 418",
+      "ok": true
+    },
+    {
+      "url": "https://www.okx.com/api/v5/market/history-candles?instId=BTC-USDT-SWAP&bar=1m&after=1795996800000&before=1795978860001&limit=300",
+      "http_status": 200,
+      "bytes": 28824,
+      "sha256": "93b66e01914781f98ee42736ada991c3d697858118ed0f12284b7d0ecc9d72fd",
+      "elapsed_ms": 4372.8,
+      "retrieved_at_utc": "2026-12-01T00:45:15.417617+00:00",
+      "attempts": 1,
+      "probe": "okx_klines_BTC",
+      "ok": true
+    },
+    {
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1m&startTime=1795978860000&endTime=1795996799999&limit=1000",
+      "http_status": 200,
+      "bytes": 39233,
+      "sha256": "96629192ae0a92fd8da77b3e0d21335fecbb57f557f4a62faea20c9e4a9454bb",
+      "elapsed_ms": 3130.7,
+      "retrieved_at_utc": "2026-12-01T00:45:18.548631+00:00",
+      "attempts": 1,
+      "probe": "binance_klines_ETH",
+      "ok": true
+    },
+    {
+      "url": "https://www.okx.com/api/v5/market/history-candles?instId=ETH-USDT-SWAP&bar=1m&after=1795996800000&before=1795978860001&limit=300",
+      "http_status": 200,
+      "bytes": 28979,
+      "sha256": "83ff2c7b2dcc8bc506e022fc9411c9cd439699fe7a7e90a10f80aeeaf446afac",
+      "elapsed_ms": 2119.4,
+      "retrieved_at_utc": "2026-12-01T00:45:20.668292+00:00",
+      "attempts": 1,
+      "probe": "okx_klines_ETH",
+      "ok": true
+    }
+  ],
+  "symbols": {
+    "BTC": {
+      "binance": {
+        "funding": {
+          "rows": 88,
+          "first_funding_time": "2026-11-01T00:00:00+00:00",
+          "last_funding_time": "2026-11-30T00:00:00+00:00",
+          "raw_unique_intervals_ms": [
+            28799996,
+            28799997,
+            28799998,
+            28799999,
+            28800000,
+            28800001,
+            28800002,
+            28800003,
+            28800004,
+            28800005
+          ],
+          "unique_intervals_ms": [
+            28800000
+          ],
+          "min_rate": -6.069e-05,
+          "max_rate": 0.0001,
+          "mean_rate": 5.5547386363636365e-05,
+          "positive_share": 0.9204545454545454,
+          "negative_share": 0.07954545454545454,
+          "first_row": {
+            "symbol": "BTCUSDT",
+            "fundingTime": 1793491200000,
+            "fundingRate": "0.00010000",
+            "markPrice": "77528.51118333",
+            "rateType": "Regular"
+          },
+          "last_row": {
+            "symbol": "BTCUSDT",
+            "fundingTime": 1795996800000,
+            "fundingRate": "0.00006536",
+            "markPrice": "59985.82176812",
+            "rateType": "Regular"
+          }
+        },
+        "klines": {
+          "rows": 299,
+          "first_open_utc": "2026-11-29T19:01:00+00:00",
+          "last_open_utc": "2026-11-29T23:59:00+00:00",
+          "unique_step_ms": [
+            60000
+          ],
+          "missing_1m_steps": 0,
+          "first_row": [
+            1795978860000,
+            60599.9,
+            60630.1,
+            60599.9,
+            60626.9,
+            48.855,
+            39.574
+          ],
+          "last_row": [
+            1795996740000,
+            59984.1,
+            60030.0,
+            59983.7,
+            59983.7,
+            113.176,
+            69.883
+          ],
+          "close_field_index": 4
+        }
+      },
+      "okx": {
+        "funding": {
+          "rows": 87,
+          "first_funding_time": "2026-11-01T08:00:00+00:00",
+          "last_funding_time": "2026-11-30T00:00:00+00:00",
+          "raw_unique_intervals_ms": [
+            28800000
+          ],
+          "unique_intervals_ms": [
+            28800000
+          ],
+          "min_rate": -6.41996236096e-05,
+          "max_rate": 0.0001,
+          "mean_rate": 4.0577314329032185e-05,
+          "positive_share": 0.7816091954022989,
+          "negative_share": 0.21839080459770116,
+          "first_row": {
+            "formulaType": "withRate",
+            "fundingRate": "0.0000678976815887",
+            "fundingTime": "1793520000000",
+            "instId": "BTC-USDT-SWAP",
+            "instType": "SWAP",
+            "method": "current_period",
+            "realizedRate": "0.0000678976815887"
+          },
+          "last_row": {
+            "formulaType": "withRate",
+            "fundingRate": "0.0000510009049994",
+            "fundingTime": "1795996800000",
+            "instId": "BTC-USDT-SWAP",
+            "instType": "SWAP",
+            "method": "current_period",
+            "realizedRate": "0.0000510009049994"
+          }
+        },
+        "klines": {
+          "rows": 298,
+          "first_open_utc": "2026-11-29T19:02:00+00:00",
+          "last_open_utc": "2026-11-29T23:59:00+00:00",
+          "unique_step_ms": [
+            60000
+          ],
+          "missing_1m_steps": 0,
+          "first_row": [
+            "1795978920000",
+            "60623.9",
+            "60671.7",
+            "60597.6",
+            "60663.8",
+            "2606.71",
+            "26.0671",
+            "1580914.92549",
+            "1"
+          ],
+          "last_row": [
+            "1795996740000",
+            "59975",
+            "60010.3",
+            "59971.6",
+            "59973.2",
+            "3716.53",
+            "37.1653",
+            "2229437.62874",
+            "1"
+          ],
+          "close_field_index": 4
+        }
+      },
+      "funding_alignment": {
+        "common_settlements": 87,
+        "first_common_utc": "2026-11-01T08:00:00+00:00",
+        "last_common_utc": "2026-11-30T00:00:00+00:00",
+        "mean_okx_minus_binance_bps_per_settlement": -0.1445912245257701,
+        "sum_absolute_difference_bps_per_unit_notional": 21.358962615024,
+        "share_binance_rate_higher": 0.6551724137931034,
+        "interpretation": "正差值=做多Binance/做空OKX每单位名义本金的毛资金费现金流；未扣成本，不代表可执行利润"
+      },
+      "kline_alignment": {
+        "common_minutes": 298,
+        "mean_okx_minus_binance_bps": -0.5367101414779527,
+        "mean_absolute_close_gap_bps": 0.6687037309120596,
+        "max_absolute_close_gap_bps": 2.586208334932616,
+        "note": "两所最新价K线不是同一订单簿的可成交报价；该价差不能直接当作套利利润"
+      }
+    },
+    "ETH": {
+      "binance": {
+        "funding": {
+          "rows": 88,
+          "first_funding_time": "2026-11-01T00:00:00+00:00",
+          "last_funding_time": "2026-11-30T00:00:00+00:00",
+          "raw_unique_intervals_ms": [
+            28799996,
+            28799997,
+            28799998,
+            28799999,
+            28800000,
+            28800001,
+            28800002,
+            28800003,
+            28800004,
+            28800005
+          ],
+          "unique_intervals_ms": [
+            28800000
+          ],
+          "min_rate": -0.00018843,
+          "max_rate": 0.0001,
+          "mean_rate": 3.0047727272727276e-05,
+          "positive_share": 0.7386363636363636,
+          "negative_share": 0.26136363636363635,
+          "first_row": {
+            "symbol": "ETHUSDT",
+            "fundingTime": 1793491200000,
+            "fundingRate": "-0.00003076",
+            "markPrice": "2254.54000000",
+            "rateType": "Regular"
+          },
+          "last_row": {
+            "symbol": "ETHUSDT",
+            "fundingTime": 1795996800000,
+            "fundingRate": "0.00003506",
+            "markPrice": "1655.54000000",
+            "rateType": "Regular"
+          }
+        },
+        "klines": {
+          "rows": 299,
+          "first_open_utc": "2026-11-29T19:01:00+00:00",
+          "last_open_utc": "2026-11-29T23:59:00+00:00",
+          "unique_step_ms": [
+            60000
+          ],
+          "missing_1m_steps": 0,
+          "first_row": [
+            1795978860000,
+            "1671.44",
+            "1671.87",
+            "1671.30",
+            "1671.71",
+            "881.790",
+            1795978919999,
+            "1474035.57214",
+            1995,
+            "340.797",
+            "569674.18902",
+            "0"
+          ],
+          "last_row": [
+            1795996740000,
+            "1655.53",
+            "1656.17",
+            "1655.46",
+            "1655.54",
+            "1029.623",
+            1795996799999,
+            "1704771.31659",
+            1850,
+            "509.562",
+            "843692.16264",
+            "0"
+          ],
+          "close_field_index": 4
+        }
+      },
+      "okx": {
+        "funding": {
+          "rows": 87,
+          "first_funding_time": "2026-11-01T08:00:00+00:00",
+          "last_funding_time": "2026-11-30T00:00:00+00:00",
+          "raw_unique_intervals_ms": [
+            28800000
+          ],
+          "unique_intervals_ms": [
+            28800000
+          ],
+          "min_rate": -0.0001915097420963,
+          "max_rate": 0.0001,
+          "mean_rate": 1.233402701775862e-05,
+          "positive_share": 0.6206896551724138,
+          "negative_share": 0.3793103448275862,
+          "first_row": {
+            "formulaType": "withRate",
+            "fundingRate": "-0.0000000490910514",
+            "fundingTime": "1793520000000",
+            "instId": "ETH-USDT-SWAP",
+            "instType": "SWAP",
+            "method": "current_period",
+            "realizedRate": "-0.0000000490910514"
+          },
+          "last_row": {
+            "formulaType": "withRate",
+            "fundingRate": "0.0000132203860932",
+            "fundingTime": "1795996800000",
+            "instId": "ETH-USDT-SWAP",
+            "instType": "SWAP",
+            "method": "current_period",
+            "realizedRate": "0.0000132203860932"
+          }
+        },
+        "klines": {
+          "rows": 298,
+          "first_open_utc": "2026-11-29T19:02:00+00:00",
+          "last_open_utc": "2026-11-29T23:59:00+00:00",
+          "unique_step_ms": [
+            60000
+          ],
+          "missing_1m_steps": 0,
+          "first_row": [
+            "1795978920000",
+            "1671.81",
+            "1673.26",
+            "1671.12",
+            "1673.02",
+            "5429.26",
+            "542.926",
+            "907960.49365",
+            "1"
+          ],
+          "last_row": [
+            "1795996740000",
+            "1655.27",
+            "1656",
+            "1655.21",
+            "1655.42",
+            "8662.92",
+            "866.292",
+            "1434279.34624",
+            "1"
+          ],
+          "close_field_index": 4
+        }
+      },
+      "funding_alignment": {
+        "common_settlements": 87,
+        "first_common_utc": "2026-11-01T08:00:00+00:00",
+        "last_common_utc": "2026-11-30T00:00:00+00:00",
+        "mean_okx_minus_binance_bps_per_settlement": -0.1841263964890805,
+        "sum_absolute_difference_bps_per_unit_notional": 27.082169791972003,
+        "share_binance_rate_higher": 0.6896551724137931,
+        "interpretation": "正差值=做多Binance/做空OKX每单位名义本金的毛资金费现金流；未扣成本，不代表可执行利润"
+      },
+      "kline_alignment": {
+        "common_minutes": 298,
+        "mean_okx_minus_binance_bps": -0.012643610811307675,
+        "mean_absolute_close_gap_bps": 0.6438657431736303,
+        "max_absolute_close_gap_bps": 2.244355748582949,
+        "note": "两所最新价K线不是同一订单簿的可成交报价；该价差不能直接当作套利利润"
+      }
+    }
+  }
+}

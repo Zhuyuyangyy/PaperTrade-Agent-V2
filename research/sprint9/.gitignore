@@ -1,0 +1,5 @@
+_cache/
+_tmp/
+__pycache__/
+*.pyc
+agents/A10_term_basis_data/

@@ -1,0 +1,318 @@
+{
+  "generated_at": "2026-12-01T01:02:06+00:00",
+  "min_fills": 10,
+  "cases": {
+    "A_sprint8_best": {
+      "result": {
+        "label": "A_sprint8_best",
+        "verdict": "HOLD",
+        "blocked_at": "G3",
+        "blocked_status": "FAIL",
+        "blocked_reason": "扣费后 CI 下界 -0.0765%/笔 <= 0，正效应不显著",
+        "n_pass": 3,
+        "n_skipped": 5,
+        "gates": [
+          {
+            "gate": "G0",
+            "name": "数据可信与时间一致性",
+            "status": "PASS",
+            "reason": "数据可信，但未含退市标的（横截面结论不可用，时序可用）",
+            "evidence": {}
+          },
+          {
+            "gate": "G1",
+            "name": "存在明确经济学假设",
+            "status": "PASS",
+            "reason": "假说与机制已在跑数前登记",
+            "evidence": {}
+          },
+          {
+            "gate": "G2",
+            "name": "信号有可测量预测价值",
+            "status": "PASS",
+            "reason": "effect=+2.4815（CI [+0.6092, +4.4357]，t=2.54，n=85）",
+            "evidence": {}
+          },
+          {
+            "gate": "G3",
+            "name": "扣除现实成本后正向经济价值",
+            "status": "FAIL",
+            "reason": "扣费后 CI 下界 -0.0765%/笔 <= 0，正效应不显著",
+            "evidence": {}
+          },
+          {
+            "gate": "G4",
+            "name": "相对适当基准仍有超额",
+            "status": "SKIPPED",
+            "reason": "上游 G3 为 FAIL，本层不评估（不允许后层成绩掩盖前层失败）",
+            "evidence": {}
+          },
+          {
+            "gate": "G5",
+            "name": "多重检验及统计稳健性",
+            "status": "SKIPPED",
+            "reason": "上游 G3 为 FAIL，本层不评估（不允许后层成绩掩盖前层失败）",
+            "evidence": {}
+          },
+          {
+            "gate": "G6",
+            "name": "独立样本外/前瞻验证",
+            "status": "SKIPPED",
+            "reason": "上游 G3 为 FAIL，本层不评估（不允许后层成绩掩盖前层失败）",
+            "evidence": {}
+          },
+          {
+            "gate": "G7",
+            "name": "压力测试下风险可接受",
+            "status": "SKIPPED",
+            "reason": "上游 G3 为 FAIL，本层不评估（不允许后层成绩掩盖前层失败）",
+            "evidence": {}
+          },
+          {
+            "gate": "G8",
+            "name": "100U 账户实际执行可行",
+            "status": "SKIPPED",
+            "reason": "上游 G3 为 FAIL，本层不评估（不允许后层成绩掩盖前层失败）",
+            "evidence": {}
+          }
+        ]
+      },
+      "meta": {
+        "p_value": 0.0304,
+        "exposure_pct": 18.71,
+        "net_ci": [
+          0.60923,
+          4.435735
+        ],
+        "family_stats": {
+          "breakout": {
+            "excess_pos": 0,
+            "n": 96,
+            "net_pos": 11
+          },
+          "carry": {
+            "excess_pos": 2,
+            "n": 106,
+            "net_pos": 3
+          },
+          "meanrev": {
+            "excess_pos": 0,
+            "n": 110,
+            "net_pos": 0
+          },
+          "volrange": {
+            "excess_pos": 0,
+            "n": 108,
+            "net_pos": 6
+          },
+          "xsection": {
+            "excess_pos": 0,
+            "n": 128,
+            "net_pos": 14
+          }
+        }
+      }
+    },
+    "B_twoleg_carry": {
+      "result": {
+        "label": "B_twoleg_carry",
+        "verdict": "HOLD",
+        "blocked_at": "G4",
+        "blocked_status": "FAIL",
+        "blocked_reason": "对基准 3M T-bill（4.5%） 的超额 -1.6550% <= 0",
+        "n_pass": 4,
+        "n_skipped": 4,
+        "gates": [
+          {
+            "gate": "G0",
+            "name": "数据可信与时间一致性",
+            "status": "PASS",
+            "reason": "数据可信，但未含退市标的（横截面结论不可用，时序可用）",
+            "evidence": {}
+          },
+          {
+            "gate": "G1",
+            "name": "存在明确经济学假设",
+            "status": "PASS",
+            "reason": "假说与机制已在跑数前登记",
+            "evidence": {}
+          },
+          {
+            "gate": "G2",
+            "name": "信号有可测量预测价值",
+            "status": "PASS",
+            "reason": "effect=+2.8450（CI [+1.6776, +4.0124]，t=4.78，n=10）",
+            "evidence": {}
+          },
+          {
+            "gate": "G3",
+            "name": "扣除现实成本后正向经济价值",
+            "status": "PASS",
+            "reason": "扣费后效应 +2.8450%/年（CI 下界 +1.6776%/年），手续费 4.0bp，10 笔",
+            "evidence": {}
+          },
+          {
+            "gate": "G4",
+            "name": "相对适当基准仍有超额",
+            "status": "FAIL",
+            "reason": "对基准 3M T-bill（4.5%） 的超额 -1.6550% <= 0",
+            "evidence": {}
+          },
+          {
+            "gate": "G5",
+            "name": "多重检验及统计稳健性",
+            "status": "SKIPPED",
+            "reason": "上游 G4 为 FAIL，本层不评估（不允许后层成绩掩盖前层失败）",
+            "evidence": {}
+          },
+          {
+            "gate": "G6",
+            "name": "独立样本外/前瞻验证",
+            "status": "SKIPPED",
+            "reason": "上游 G4 为 FAIL，本层不评估（不允许后层成绩掩盖前层失败）",
+            "evidence": {}
+          },
+          {
+            "gate": "G7",
+            "name": "压力测试下风险可接受",
+            "status": "SKIPPED",
+            "reason": "上游 G4 为 FAIL，本层不评估（不允许后层成绩掩盖前层失败）",
+            "evidence": {}
+          },
+          {
+            "gate": "G8",
+            "name": "100U 账户实际执行可行",
+            "status": "SKIPPED",
+            "reason": "上游 G4 为 FAIL，本层不评估（不允许后层成绩掩盖前层失败）",
+            "evidence": {}
+          }
+        ]
+      },
+      "meta": {
+        "mean_ann_pct": 2.845,
+        "sd_across_symbols": 1.8835,
+        "per_symbol": [
+          [
+            "ADAUSDT",
+            3.56
+          ],
+          [
+            "BCHUSDT",
+            -0.79
+          ],
+          [
+            "BNBUSDT",
+            -0.45
+          ],
+          [
+            "BTCUSDT",
+            3.73
+          ],
+          [
+            "DOGEUSDT",
+            3.98
+          ],
+          [
+            "ETHUSDT",
+            3.74
+          ],
+          [
+            "LINKUSDT",
+            4.27
+          ],
+          [
+            "LTCUSDT",
+            4.23
+          ],
+          [
+            "SOLUSDT",
+            2.64
+          ],
+          [
+            "XRPUSDT",
+            3.54
+          ]
+        ],
+        "documented_latest_segment_pct": 0.87,
+        "total_round_trips": 10
+      }
+    },
+    "C_control_always_long": {
+      "result": {
+        "label": "C_control_always_long",
+        "verdict": "HOLD",
+        "blocked_at": "G1",
+        "blocked_status": "FAIL",
+        "blocked_reason": "假说未在跑数据之前登记，属于事后叙事，不可采信",
+        "n_pass": 1,
+        "n_skipped": 7,
+        "gates": [
+          {
+            "gate": "G0",
+            "name": "数据可信与时间一致性",
+            "status": "PASS",
+            "reason": "数据可信，但未含退市标的（横截面结论不可用，时序可用）",
+            "evidence": {}
+          },
+          {
+            "gate": "G1",
+            "name": "存在明确经济学假设",
+            "status": "FAIL",
+            "reason": "假说未在跑数据之前登记，属于事后叙事，不可采信",
+            "evidence": {}
+          },
+          {
+            "gate": "G2",
+            "name": "信号有可测量预测价值",
+            "status": "SKIPPED",
+            "reason": "上游 G1 为 FAIL，本层不评估（不允许后层成绩掩盖前层失败）",
+            "evidence": {}
+          },
+          {
+            "gate": "G3",
+            "name": "扣除现实成本后正向经济价值",
+            "status": "SKIPPED",
+            "reason": "上游 G1 为 FAIL，本层不评估（不允许后层成绩掩盖前层失败）",
+            "evidence": {}
+          },
+          {
+            "gate": "G4",
+            "name": "相对适当基准仍有超额",
+            "status": "SKIPPED",
+            "reason": "上游 G1 为 FAIL，本层不评估（不允许后层成绩掩盖前层失败）",
+            "evidence": {}
+          },
+          {
+            "gate": "G5",
+            "name": "多重检验及统计稳健性",
+            "status": "SKIPPED",
+            "reason": "上游 G1 为 FAIL，本层不评估（不允许后层成绩掩盖前层失败）",
+            "evidence": {}
+          },
+          {
+            "gate": "G6",
+            "name": "独立样本外/前瞻验证",
+            "status": "SKIPPED",
+            "reason": "上游 G1 为 FAIL，本层不评估（不允许后层成绩掩盖前层失败）",
+            "evidence": {}
+          },
+          {
+            "gate": "G7",
+            "name": "压力测试下风险可接受",
+            "status": "SKIPPED",
+            "reason": "上游 G1 为 FAIL，本层不评估（不允许后层成绩掩盖前层失败）",
+            "evidence": {}
+          },
+          {
+            "gate": "G8",
+            "name": "100U 账户实际执行可行",
+            "status": "SKIPPED",
+            "reason": "上游 G1 为 FAIL，本层不评估（不允许后层成绩掩盖前层失败）",
+            "evidence": {}
+          }
+        ]
+      },
+      "meta": null
+    }
+  }
+}

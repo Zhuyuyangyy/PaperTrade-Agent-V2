@@ -1,0 +1,521 @@
+{
+  "generated_at": "2026-12-01T01:02:06+00:00",
+  "framework": "research/sprint9/paper",
+  "data": {
+    "file": "research/tsmom/data/BTCUSDT.csv",
+    "symbol": "BTCUSDT",
+    "bars_total": 3389,
+    "bars_used": 181,
+    "start_ts": 1780099200000,
+    "end_ts": 1795651200000,
+    "start_date": "2026-05-30",
+    "end_date": "2026-11-26",
+    "n_anomalies": 0,
+    "anomaly_codes": []
+  },
+  "venue": {
+    "fee_rate_taker": 0.0004,
+    "min_qty": 0.0001,
+    "qty_step": 0.0001,
+    "min_notional": 5.0,
+    "tick_size": 0.01,
+    "min_ticket_usdt": 6.6761,
+    "reference_price": 66760.83
+  },
+  "position_granularity": {
+    "min_ticket_usdt": 6.6761,
+    "reference_price_median": 66760.83,
+    "smallest_expressible_weight_pct": 6.676,
+    "n_discrete_levels": 14,
+    "note": "100U 账户在 BTC 上只能表达有限档仓位；相邻两档之间的一切目标权重都会被取整到其中之一（或拒单）"
+  },
+  "controls": {
+    "always_flat": {
+      "strategy": "always_flat",
+      "symbol": "BTCUSDT",
+      "n_bars": 181,
+      "final_equity": 100.0,
+      "total_return_pct": 0.0,
+      "max_drawdown_pct": 0.0,
+      "mdd_peak_ts": 1780099200000,
+      "mdd_trough_ts": 1780099200000,
+      "avg_exposure": 0.0,
+      "max_exposure": 0.0,
+      "time_in_market_pct": 0.0,
+      "n_fills": 0,
+      "n_rejects": 0,
+      "reject_by_code": {},
+      "fees": 0,
+      "funding": 0.0,
+      "gross_pnl": 0.0,
+      "turnover_x": 0.0,
+      "sharpe": null,
+      "ann_return_pct": 0.0,
+      "attribution_check": {
+        "gross_minus_fees": 0.0,
+        "actual_delta": 0.0,
+        "identity_ok": true
+      },
+      "fills": [],
+      "rejects": [],
+      "anomalies": []
+    },
+    "always_long": {
+      "strategy": "always_long",
+      "symbol": "BTCUSDT",
+      "n_bars": 181,
+      "final_equity": 82.63071999,
+      "total_return_pct": -17.36928,
+      "max_drawdown_pct": -30.86997,
+      "mdd_peak_ts": 1789948800000,
+      "mdd_trough_ts": 1795132800000,
+      "avg_exposure": 0.953752,
+      "max_exposure": 0.966427,
+      "time_in_market_pct": 99.4475,
+      "n_fills": 2,
+      "n_rejects": 0,
+      "reject_by_code": {},
+      "fees": 0.06992001,
+      "funding": 0.0,
+      "gross_pnl": -17.29936,
+      "turnover_x": 1.748,
+      "sharpe": -0.8002,
+      "ann_return_pct": -31.9372,
+      "attribution_check": {
+        "gross_minus_fees": -17.36928001,
+        "actual_delta": -17.36928001,
+        "identity_ok": true
+      },
+      "fills": [
+        {
+          "ts": 1780099200000,
+          "symbol": "BTCUSDT",
+          "side": "BUY",
+          "qty": 0.0013,
+          "price": 73884.38,
+          "notional": 96.049694,
+          "fee": 0.03841988,
+          "tag": "entry"
+        },
+        {
+          "ts": 1795651200000,
+          "symbol": "BTCUSDT",
+          "side": "SELL",
+          "qty": 0.0013,
+          "price": 60577.18,
+          "notional": 78.750334,
+          "fee": 0.03150013,
+          "tag": "force_close"
+        }
+      ],
+      "rejects": [],
+      "anomalies": []
+    },
+    "random_entry": {
+      "strategy": "random_entry",
+      "symbol": "BTCUSDT",
+      "n_bars": 181,
+      "final_equity": 93.07494304,
+      "total_return_pct": -6.925057,
+      "max_drawdown_pct": -23.749724,
+      "mdd_peak_ts": 1788393600000,
+      "mdd_trough_ts": 1795132800000,
+      "avg_exposure": 0.416608,
+      "max_exposure": 0.996859,
+      "time_in_market_pct": 43.0939,
+      "n_fills": 24,
+      "n_rejects": 0,
+      "reject_by_code": {},
+      "fees": 0.94003596,
+      "funding": 0.0,
+      "gross_pnl": -5.985021,
+      "turnover_x": 23.5009,
+      "sharpe": -0.3858,
+      "ann_return_pct": -13.4735,
+      "attribution_check": {
+        "gross_minus_fees": -6.92505696,
+        "actual_delta": -6.92505696,
+        "identity_ok": true
+      },
+      "fills": [
+        {
+          "ts": 1780358400000,
+          "symbol": "BTCUSDT",
+          "side": "BUY",
+          "qty": 0.0014,
+          "price": 66760.83,
+          "notional": 93.465162,
+          "fee": 0.03738606,
+          "tag": "entry"
+        },
+        {
+          "ts": 1780617600000,
+          "symbol": "BTCUSDT",
+          "side": "SELL",
+          "qty": 0.0014,
+          "price": 61056.47,
+          "notional": 85.479058,
+          "fee": 0.03419162,
+          "tag": "exit"
+        },
+        {
+          "ts": 1782259200000,
+          "symbol": "BTCUSDT",
+          "side": "BUY",
+          "qty": 0.0015,
+          "price": 61077.99,
+          "notional": 91.616985,
+          "fee": 0.03664679,
+          "tag": "entry"
+        },
+        {
+          "ts": 1782518400000,
+          "symbol": "BTCUSDT",
+          "side": "SELL",
+          "qty": 0.0015,
+          "price": 60029.0,
+          "notional": 90.0435,
+          "fee": 0.0360174,
+          "tag": "exit"
+        },
+        {
+          "ts": 1783555200000,
+          "symbol": "BTCUSDT",
+          "side": "BUY",
+          "qty": 0.0014,
+          "price": 63230.0,
+          "notional": 88.522,
+          "fee": 0.0354088,
+          "tag": "entry"
+        },
+        {
+          "ts": 1784592000000,
+          "symbol": "BTCUSDT",
+          "side": "SELL",
+          "qty": 0.0014,
+          "price": 66556.16,
+          "notional": 93.178624,
+          "fee": 0.03727145,
+          "tag": "exit"
+        },
+        {
+          "ts": 1785024000000,
+          "symbol": "BTCUSDT",
+          "side": "BUY",
+          "qty": 0.0014,
+          "price": 65399.99,
+          "notional": 91.559986,
+          "fee": 0.03662399,
+          "tag": "entry"
+        },
+        {
+          "ts": 1785283200000,
+          "symbol": "BTCUSDT",
+          "side": "SELL",
+          "qty": 0.0014,
+          "price": 63984.28,
+          "notional": 89.577992,
+          "fee": 0.0358312,
+          "tag": "exit"
+        },
+        {
+          "ts": 1786320000000,
+          "symbol": "BTCUSDT",
+          "side": "BUY",
+          "qty": 0.0014,
+          "price": 63970.01,
+          "notional": 89.558014,
+          "fee": 0.03582321,
+          "tag": "entry"
+        },
+        {
+          "ts": 1786492800000,
+          "symbol": "BTCUSDT",
+          "side": "SELL",
+          "qty": 0.0014,
+          "price": 63479.99,
+          "notional": 88.871986,
+          "fee": 0.03554879,
+          "tag": "exit"
+        },
+        {
+          "ts": 1786665600000,
+          "symbol": "BTCUSDT",
+          "side": "BUY",
+          "qty": 0.0014,
+          "price": 63043.56,
+          "notional": 88.260984,
+          "fee": 0.03530439,
+          "tag": "entry"
+        },
+        {
+          "ts": 1789257600000,
+          "symbol": "BTCUSDT",
+          "side": "SELL",
+          "qty": 0.0014,
+          "price": 76842.01,
+          "notional": 107.578814,
+          "fee": 0.04303153,
+          "tag": "exit"
+        }
+      ],
+      "rejects": [],
+      "anomalies": []
+    }
+  },
+  "hand_check_always_long": {
+    "p0": 73884.38,
+    "p_end": 60577.18,
+    "qty_ideal": 0.0013529249,
+    "qty_actual": 0.0013,
+    "exposure_error_pct": 3.9119,
+    "hand_final": 82.63071999,
+    "unconstrained_final": 81.92359147,
+    "quantization_drift_usdt": 0.707129,
+    "drift_formula_check": 0.707129,
+    "price_return_pct": -18.0108,
+    "fee_drag_pct": -0.079984
+  },
+  "hand_check_synthetic_up": {
+    "price_return_pct": 100.0,
+    "exposure_error_pct": 3.9616,
+    "framework_final": 195.8848,
+    "hand_final": 195.8848,
+    "quantization_drift_usdt": -3.955264,
+    "matches": true,
+    "note": "同样的 4% 暴露误差，在上涨 100% 的行情里变成约 -2U 的损失；符号与真实行情方向绑定，不是可预测的收益来源"
+  },
+  "assertions": [
+    {
+      "name": "always_flat_exactly_100",
+      "ok": true,
+      "detail": "终值 100.0（要求与 100.00 的差 < 1e-9）"
+    },
+    {
+      "name": "always_flat_zero_fills",
+      "ok": true,
+      "detail": "成交 0 笔"
+    },
+    {
+      "name": "always_long_matches_hand_calc",
+      "ok": true,
+      "detail": "框架 82.63071999 vs 手算 82.63071999"
+    },
+    {
+      "name": "synthetic_uptrend_matches_hand_calc",
+      "ok": true,
+      "detail": "合成 +100% 行情：框架 195.884800 vs 手算 195.884800"
+    },
+    {
+      "name": "attribution_identity_all",
+      "ok": true,
+      "detail": "终值-100 = 价格损益 - 手续费 - 资金费，三个策略全部对上"
+    },
+    {
+      "name": "random_entry_not_freely_profitable",
+      "ok": true,
+      "detail": "随机进出收益 -6.925%，换手 23.50x"
+    },
+    {
+      "name": "no_lookahead",
+      "ok": true,
+      "detail": "偷看成功 0 次"
+    },
+    {
+      "name": "account_immutable",
+      "ok": true,
+      "detail": "reset/deposit/改初始金 三条全部被拒"
+    }
+  ],
+  "all_assertions_pass": true,
+  "reject_matrix": [
+    {
+      "weight_pct": 1.0,
+      "target_usdt": 1.0,
+      "n_fills": 0,
+      "n_rejects": 1,
+      "reject_codes": {
+        "BELOW_MIN_QTY": 1
+      },
+      "filled_notional_usdt": 0,
+      "final_equity": 100.0
+    },
+    {
+      "weight_pct": 2.0,
+      "target_usdt": 2.0,
+      "n_fills": 0,
+      "n_rejects": 1,
+      "reject_codes": {
+        "BELOW_MIN_QTY": 1
+      },
+      "filled_notional_usdt": 0,
+      "final_equity": 100.0
+    },
+    {
+      "weight_pct": 3.0,
+      "target_usdt": 3.0,
+      "n_fills": 0,
+      "n_rejects": 1,
+      "reject_codes": {
+        "BELOW_MIN_QTY": 1
+      },
+      "filled_notional_usdt": 0,
+      "final_equity": 100.0
+    },
+    {
+      "weight_pct": 5.0,
+      "target_usdt": 5.0,
+      "n_fills": 0,
+      "n_rejects": 1,
+      "reject_codes": {
+        "BELOW_MIN_QTY": 1
+      },
+      "filled_notional_usdt": 0,
+      "final_equity": 100.0
+    },
+    {
+      "weight_pct": 7.3999999999999995,
+      "target_usdt": 7.4,
+      "n_fills": 2,
+      "n_rejects": 0,
+      "reject_codes": {},
+      "filled_notional_usdt": 13.4462,
+      "final_equity": 98.663902
+    },
+    {
+      "weight_pct": 7.5,
+      "target_usdt": 7.5,
+      "n_fills": 2,
+      "n_rejects": 0,
+      "reject_codes": {},
+      "filled_notional_usdt": 13.4462,
+      "final_equity": 98.663902
+    },
+    {
+      "weight_pct": 8.0,
+      "target_usdt": 8.0,
+      "n_fills": 2,
+      "n_rejects": 0,
+      "reject_codes": {},
+      "filled_notional_usdt": 13.4462,
+      "final_equity": 98.663902
+    },
+    {
+      "weight_pct": 10.0,
+      "target_usdt": 10.0,
+      "n_fills": 2,
+      "n_rejects": 0,
+      "reject_codes": {},
+      "filled_notional_usdt": 13.4462,
+      "final_equity": 98.663902
+    },
+    {
+      "weight_pct": 25.0,
+      "target_usdt": 25.0,
+      "n_fills": 2,
+      "n_rejects": 0,
+      "reject_codes": {},
+      "filled_notional_usdt": 40.3385,
+      "final_equity": 95.991705
+    },
+    {
+      "weight_pct": 50.0,
+      "target_usdt": 50.0,
+      "n_fills": 2,
+      "n_rejects": 0,
+      "reject_codes": {},
+      "filled_notional_usdt": 80.6769,
+      "final_equity": 91.983409
+    },
+    {
+      "weight_pct": 100.0,
+      "target_usdt": 100.0,
+      "n_fills": 2,
+      "n_rejects": 0,
+      "reject_codes": {},
+      "filled_notional_usdt": 174.8,
+      "final_equity": 82.63072
+    }
+  ],
+  "slippage_sensitivity": [
+    {
+      "slippage_bps": 0.0,
+      "always_long_final": 82.63072,
+      "random_entry_final": 93.074943,
+      "random_entry_fees": 0.940036
+    },
+    {
+      "slippage_bps": 2.0,
+      "always_long_final": 82.595749,
+      "random_entry_final": 92.604918,
+      "random_entry_fees": 0.940036
+    },
+    {
+      "slippage_bps": 5.0,
+      "always_long_final": 82.543318,
+      "random_entry_final": 91.899891,
+      "random_entry_fees": 0.940037
+    },
+    {
+      "slippage_bps": 10.0,
+      "always_long_final": 82.455915,
+      "random_entry_final": 90.719119,
+      "random_entry_fees": 0.921513
+    },
+    {
+      "slippage_bps": 20.0,
+      "always_long_final": 82.28111,
+      "random_entry_final": 88.588568,
+      "random_entry_fees": 0.909919
+    }
+  ],
+  "anomaly_injection": {
+    "bad_price": {
+      "n_anomalies": 1,
+      "codes": [
+        "BAD_PRICE"
+      ],
+      "kept_position": true,
+      "equity_not_nan": true,
+      "note": "价格非法的 bar 上不下单；持仓不动，估值沿用上一个有效价"
+    },
+    "gap": {
+      "n_flagged": 1,
+      "codes": [
+        "GAP"
+      ],
+      "traded_normally": true,
+      "note": "缺 bar 只标记、不修补；策略在缺口后的 bar 上照常决策"
+    }
+  },
+  "no_lookahead": {
+    "len_always_i_plus_1": true,
+    "peek_blocked": 60,
+    "peek_succeeded": 0,
+    "max_window_len": 60,
+    "n_bars": 60,
+    "ok": true
+  },
+  "account_invariants": [
+    {
+      "name": "reset_blocked",
+      "ok": true,
+      "detail": "账户不允许重置。亏损就是亏损；要跑新实验请新建 Account 实例，并在报告里说明这是第几个账户。"
+    },
+    {
+      "name": "deposit_blocked",
+      "ok": true,
+      "detail": "账户不允许追加资金。100U 就是 100U——能靠追加本金跑通的策略，在真实小账户上跑不通。"
+    },
+    {
+      "name": "initial_cash_locked",
+      "ok": true,
+      "detail": "初始本金必须为 100.0U，收到 1000.0。 改本金等于换实验，不允许。"
+    },
+    {
+      "name": "reset_attempt_recorded",
+      "ok": true,
+      "detail": "reset_attempts=1"
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+ "C1_caveat": {
+  "evidence": [
+   "research/strategy_lab/core.py:224  bh = bh_per_bar(candles)  # 永远是多头漂移，不看方向",
+   "research/strategy_lab/core.py:225-240 用该 exposure 算超额，未检查 buy_and_hold.mixed_sides",
+   "research/tsmom/run.py:72-74 明确：混合多空时基线失效，必须标 bh_valid；core.py 未使用该标记",
+   "skill/strategy-falsifier/engine/control.py:184 引擎本身按 side 分支（long/short），lab 头条超额未调用"
+  ],
+  "impact": "xsection/meanrev/breakout 的『超额』对这部分配置方向不匹配：把已被对冲掉的市场 drift 当成本扣掉。方向应改为『净暴露匹配基准』（净暴露≈0 的账本用 rf 作基准，与文档自定的规则一致）。",
+  "measured": {
+   "mixed_pct": 81.5,
+   "mixed_sides": 459,
+   "n_configs_scanned": 563,
+   "side_distribution": {
+    "long": 294,
+    "short": 269
+   }
+  },
+  "severity": "S1",
+  "status": "结构性证据已确认；精确重算需每笔方向/权重（lab_summary 未存），标 UNVERIFIED",
+  "title": "87% 配置是短/多空混合，但 lab 超额一律用「多头 B&H」基准，且忽略了引擎的 mixed_sides 失效标记"
+ },
+ "C2_addendum": {
+  "evidence": [
+   "A09 实测：funding 水平 vs BTC 季收益 r=0.748，n=13，块自举 95% 区间 [0.43, 0.93]（很宽）",
+   "该区间足以否掉『与行情无关』，但不足以为『套利/杠杆需求』任一因果提供证据"
+  ],
+  "note": "C2 改写时，若引用 0.748 必须同时给出 n=13 与区间[0.43,0.93]，否则会被当成强证据。另：Sprint 8『8-9/10 币同步=市场趋势』的写法是错的（rho≈0.61 下同步接近必然）；A09 已改为在『组合等权单序列』上做趋势判断，不依赖跨币独立性——这是正确修法。",
+  "severity": "S3",
+  "title": "C2 归因的可用证据边界：资金费水平 vs 行情有相关，但不足以支持任何因果"
+ },
+ "C3_sharpe": {
+  "evidence": [
+   "research/strategy_lab/twoleg_carry.py:183  sharpe = mean / sd * sqrt(365)  # 未减 rf",
+   "research/strategy_lab/twoleg_carry.py:164  gain=(basis+tail)/CAPITAL_MULT  # 只记净基差，毛腿保证金压力不进权益曲线",
+   "TWOLEG_CARRY.md:90『Sharpe 4–13 是假象』"
+  ],
+  "interpretation": "正确表述：观测 Sharpe 很高，但 (a) 是毛 Sharpe，减同期 T-bill 后为负；(b) 风险模型不完整（无交易所违约/强平/提现冻结/基差跳空；权益曲线只记净基差，抹掉两腿毛头寸的保证金压力）。不能断言『是假象』。 【A09 反驳已采纳】净 Sharpe 的具体数值(-0.37~-8.89)与毛 Sharpe 一样不可引用：分母 sigma 同样漏了交易所违约/强平/资金费机制变更，真实 sigma 更大、净 Sharpe 更接近 0。可稳健引用的只有分子(R-Rf)<0：carry 年化 2.6-4.3% < rf 4.5%，故任何合规 Sharpe 都不可能为正。不要引用任何一个 Sharpe 数值。",
+  "measured": [
+   {
+    "ann_capital_pct": 3.56,
+    "excess_sharpe_vs_rf": -1.63,
+    "gross_sharpe": 6.176,
+    "symbol": "ADAUSDT"
+   },
+   {
+    "ann_capital_pct": -0.79,
+    "excess_sharpe_vs_rf": -8.89,
+    "gross_sharpe": -1.327,
+    "symbol": "BCHUSDT"
+   },
+   {
+    "ann_capital_pct": -0.45,
+    "excess_sharpe_vs_rf": -6.91,
+    "gross_sharpe": -0.628,
+    "symbol": "BNBUSDT"
+   },
+   {
+    "ann_capital_pct": 3.73,
+    "excess_sharpe_vs_rf": -2.56,
+    "gross_sharpe": 12.416,
+    "symbol": "BTCUSDT"
+   },
+   {
+    "ann_capital_pct": 3.98,
+    "excess_sharpe_vs_rf": -1.2,
+    "gross_sharpe": 9.212,
+    "symbol": "DOGEUSDT"
+   },
+   {
+    "ann_capital_pct": 3.74,
+    "excess_sharpe_vs_rf": -2.37,
+    "gross_sharpe": 11.66,
+    "symbol": "ETHUSDT"
+   },
+   {
+    "ann_capital_pct": 4.27,
+    "excess_sharpe_vs_rf": -0.37,
+    "gross_sharpe": 6.937,
+    "symbol": "LINKUSDT"
+   },
+   {
+    "ann_capital_pct": 4.23,
+    "excess_sharpe_vs_rf": -0.66,
+    "gross_sharpe": 10.277,
+    "symbol": "LTCUSDT"
+   },
+   {
+    "ann_capital_pct": 2.64,
+    "excess_sharpe_vs_rf": -3.23,
+    "gross_sharpe": 4.58,
+    "symbol": "SOLUSDT"
+   },
+   {
+    "ann_capital_pct": 3.54,
+    "excess_sharpe_vs_rf": -2.08,
+    "gross_sharpe": 7.683,
+    "symbol": "XRPUSDT"
+   }
+  ],
+  "robust_statement": "观测毛 Sharpe 很高；未减 rf 且分母漏尾部风险。唯一可确定：超额收益(R-Rf)为负。",
+  "severity": "S1",
+  "title": "Sharpe 4–13 是未减无风险利率的毛 Sharpe；按标准（超额/波动）定义全部为负"
+ },
+ "C4_pit": {
+  "correct_logic": [
+   "用比官方受理更晚的真实媒体发布时间交易=更保守，不是前视",
+   "真前视=把 2026 年才存在的记录回填到 2020 年事件时刻（无 first_seen 就无法排除）",
+   "filingDate(美东日期)当事件时间会早最多一天=小前视；只能用 acceptanceDateTime"
+  ],
+  "evidence": [
+   "research/strategy_lab/pit_audit.py:246-251 媒体滞后记为 ok=None(INFO)，但文字称『属于前视』",
+   "PROJECT_CONCLUSION.md:101『拿媒体时间当事件时间就是前视』",
+   "pit_audit.py 全篇没有 first_seen/收录时间 字段的检查（对比 research/intel/news.py 用 first_seen_ms）"
+  ],
+  "severity": "S2",
+  "title": "媒体滞后=前视 的判定方向反了；真正的回填型前视未被检验"
+ },
+ "C5_iid_vs_block_bootstrap": {
+  "evidence": [
+   "research/strategy_lab/core.py:220,237 evaluate_net_pnl(...) -> evidence.bootstrap_ci（IID 百分位）",
+   "research/strategy_lab/core.py:239, cards/beta_audit.py:126 bootstrap_p_value(...)（IID 重采样）",
+   "research/external/evidence.py:565-651 block_bootstrap_ci / compare_bootstrap_methods 已实现，但 lab 路径从未调用",
+   "evidence.py:580-582 自述：『报告中同时给出两者；若只在普通 bootstrap 下成立、block 下不成立，说明是时序聚集造成的假象』——lab 违反了这条自定规则",
+   "对照：research/tsmom/portfolio_eval.py:87 组合层用了 multi_asset_block_ci（只有配置层漏用）",
+   "A03 独立复现：日线重叠样本 t 虚高约 √h（SOL rev_15 h=10：t_cluster=-5.48 vs t_NW=-2.55）"
+  ],
+  "impact": [
+   "净收益层『CI下界>0』被 IID 系统性夸大：31 -> 6（约5倍）。PROJECT_CONCLUSION.md:69『xsection 14 个配置净 CI 下界>0』很可能同幅度虚高",
+   "超额层：IID 下本就 0 存活，block 下仍不成系统性存活 -> C1『归零』更稳健（更宽的区间只会更难过）",
+   "任何以 IID CI 判『显著/看起来赚钱』的中间结论都要用 block 或 Newey-West(lag=h) 复核"
+  ],
+  "measured_501_configs": {
+   "ci_width_ratio_block_over_iid": 1.78,
+   "excess_layer_block_pos": 2,
+   "excess_layer_gained": 2,
+   "excess_layer_iid_pos": 0,
+   "method": "对齐 501 个 n>=10 配置的逐笔 nets，IID vs block(block_size=10)",
+   "net_layer_block_pos": 6,
+   "net_layer_iid_pos": 31,
+   "net_layer_lost": 31,
+   "note": "block 下有 2 个超额配置冒正，但来自『block 反而更窄』的小样本噪声(42/511)，非系统性复活；需逐个核查，不改变族层结论"
+  },
+  "severity": "S1",
+  "status": "已实测(block=10 固定)；block 长度敏感性未扫，精确翻转数标 UNVERIFIED(block 长度相关)",
+  "title": "Sprint 8 配置层 CI/p 用 IID bootstrap（非 block），仓库自带 block_bootstrap_ci 却未在该路径调用；区间系统性窄约1.78x"
+ },
+ "capital_denominator": {
+  "evidence": [
+   "research/strategy_lab/twoleg_carry.py:83 CAPITAL_MULT=2.0",
+   "twoleg_carry.py:190-192 同时报 on_capital / on_notional",
+   "PROJECT_CONCLUSION.md:24 breakout +7.05%(每笔净均值,名义,未年化) 与 :37-40 carry +2.88%(年化对资本) 并列"
+  ],
+  "impact": "两列分母、聚合方式、时间尺度均不同，不能横向比较；carry 的 rf 对照在资本口径上成立，但与方向族不可比。",
+  "severity": "S3",
+  "title": "carry 用 2x 资本、其余族用 1x 名义且未年化，PROJECT_CONCLUSION 表直接并列"
+ },
+ "cost": {
+  "evidence": [
+   "skill/strategy-falsifier/engine/pathsim.py:77 fee_rate=0.0004 per side",
+   "pathsim.py:319 net = gross - fee_rate*2 (+funding)  # 无滑点项",
+   "report.py:187 自述未建模滑点与部分成交"
+  ],
+  "impact": "日线 BTC/ETH 影响小；15m 卡与低流动性 alt 影响大。工程上有 fee_multiples[1,2,5] 敏感性，但那是费率倍数，不能替代按名义计的滑点。",
+  "severity": "S3",
+  "title": "成本只含手续费(4bp/边=8bp往返)，无滑点"
+ },
+ "headline_vs_judged_population": {
+  "evidence": [
+   "PROJECT_CONCLUSION.md:26 carry 单腿 -4.30%（全部108个配置均值）",
+   "core.py:288 MIN_N_BH=10：只有 n>=10 的 61 个进入判定，其均值 +0.19%",
+   "n<10 的 45 个配置均值 -10.38%，主导了 -4.30% 这个头条数"
+  ],
+  "impact": "全样本均值与 n>=10 判定结果并列，读者会误以为判定的是同一批；建议两口径分别标注。",
+  "measured": {
+   "carry_all_n": 108,
+   "carry_all_net_mean": -4.3,
+   "carry_ge10_n": 61,
+   "carry_ge10_net_mean": 0.19,
+   "carry_lt10_n": 45,
+   "carry_lt10_net_mean": -10.38
+  },
+  "severity": "S3",
+  "title": "头条净均值与 BH 判定池不是同一批配置（carry 实例）"
+ },
+ "independence": {
+  "bh_resolution": {
+   "bootstrap_iters": 5000,
+   "note": "非零最小 p(2e-4) > rank1 阈值(9.98e-5)，除 p=0 外无法在 rank1 拒绝；功效受限",
+   "p_step": 0.0002,
+   "rank1_threshold_m501": 9.98e-05
+  },
+  "impact": "BH 在强正相关下偏保守；501 个检验的有效独立假设数约 5–10。『0 存活』不能单独当作『无 alpha』的强证据，需与点估计(均值≈0)一起读。",
+  "measured": {
+   "effective_n_100": 1.62,
+   "effective_n_15": 1.57,
+   "mean_pairwise_corr": 0.612,
+   "pairs": 105
+  },
+  "severity": "S3",
+  "title": "BH 池高度相关 + p 分辨率粗 → 『501 检验存活0』既有真无效应也有低功效"
+ },
+ "last_trade_drop": {
+  "evidence": [
+   "skill/strategy-falsifier/engine/pathsim.py:292-297  strict_exit: xi=k+1；若 xi>=len 则 return None（整笔丢弃）",
+   "research/tsmom/signals.py:132-134 注释称『末尾补退出信号让它按最后收盘结账』——实际做不到"
+  ],
+  "impact": "丢的是『最近一段』的持仓，样本末端被悄悄截断；对低 n 配置（8 个配置丢≥10%笔数）与 min_fills 门槛有实质影响。",
+  "measured": {
+   "configs_losing_ge_10pct": 8,
+   "configs_scanned": 563,
+   "configs_with_open_signal": 326,
+   "dropped_pct": 0.81,
+   "dropped_trades": 326,
+   "pct": 57.9,
+   "total_fills": 40491
+  },
+  "severity": "S2",
+  "title": "strict_exit 下最后一笔仍持仓被丢弃（open_signal），与 signals.py 注释意图矛盾"
+ },
+ "ledger": {
+  "claimed_breakdown": {
+   "cards": 366,
+   "family_counts": {
+    "breakout": 96,
+    "carry": 108,
+    "meanrev": 110,
+    "volrange": 108,
+    "xsection": 128
+   },
+   "strategy_lab": 550,
+   "tsmom300": 300,
+   "twoleg_carry": 40
+  },
+  "claimed_configs": 1256,
+  "consequences": [
+   "DSR 的 n_trials 取自 ledger（strict_compare.py:102 len(statuses)），分母被低估约5倍",
+   "实测 SR0 从 400 次的 3.006 升到 1500 次的 3.412，DSR 高估约0.05–0.08（方向偏乐观，量级不致命但方向错）",
+   "所有 PASS 行 ci 字段为 null → 无法从 ledger 复现 BH/区间"
+  ],
+  "measured": {
+   "budget_rows": 1,
+   "by_family": {
+    "directional_tsmom": 612
+   },
+   "by_status": {
+    "PASS": 306,
+    "RUNNING": 306
+   },
+   "ci_non_null": 0,
+   "declared_max_trials": [
+    400
+   ],
+   "total_lines": 613,
+   "trial_rows": 612,
+   "unique_candidates": 300,
+   "unique_configs": 300
+  },
+  "severity": "S2",
+  "title": "trial ledger 只登记了 TSMOM 一族 ~300 个配置，其余 6 族+30卡+双腿carry 全未登记",
+  "unlogged": 956,
+  "unlogged_pct": 76.1
+ },
+ "lookahead_positions": {
+  "evidence": [
+   "fam_breakout.py:121-124 closes[i-entry_n:i] 右端开区间，含当根仅 i",
+   "fam_meanrev.py:144,242 closes[i-window+1:i+1]；:149 z=(closes[i]-mu)/sd",
+   "fam_xsection.py:233-241 只用 col[j], col[j-lookback]",
+   "signals.py:58-68 positions_tsmom 只用 closes[i]/closes[i-n]"
+  ],
+  "severity": "PASS",
+  "title": "抽查 breakout/meanrev/xsection 三族 positions 均只用 closes[:i+1]",
+  "verdict": "未发现前视；引擎 entries[i] 于 i+1 开盘成交（pathsim.py:178,194）一致"
+ },
+ "metrics_threshold_conflict": {
+  "evidence": [
+   "research/external/evidence.py:91 MIN_TRADES=100（verdict 判 INSUFFICIENT）",
+   "research/strategy_lab/core.py:288 MIN_N_BH=10（BH 池准入门槛）"
+  ],
+  "impact": "BH 池接纳 n>=10，但这些配置的逐条 verdict 会是 INSUFFICIENT；两者并存未在文档说明。",
+  "severity": "S3",
+  "title": "同一批数据上存在两个最小样本门槛：evidence.MIN_TRADES=100 vs core.MIN_N_BH=10"
+ },
+ "schema": "A13 sprint9 independent audit findings",
+ "severity_scale": "S1=改变结论解读 / S2=治理或正确性缺陷 / S3=方法论或口径局限",
+ "survivorship": {
+  "measured": {
+   "ew10_positive": "5/10",
+   "ew10perp_return_pct": 42.4,
+   "ew15_negative": "6/15",
+   "ew15_positive": "9/15",
+   "ew15_return_pct": 450.1,
+   "local_pool": 15,
+   "pool_ratio": 1.37,
+   "universe_um_symbols": 1094
+  },
+  "note": "存活 15 币里 6 个 6 年负收益；说明『幸存者』内部已高度分化，删掉的退市币只会更差。精确退市率=H9-02(A05)负责；本项给结构证据。",
+  "sensitivity_delisted_loss": "若退市币按 -90% 计，等权收益被高估 d*(450-(-90))=d*540pp：d=10%→54pp, 20%→108pp, 30%→162pp",
+  "severity": "S3",
+  "title": "15 币池是『今天还活着』的，且来源是 1094 个上市过的 UM 合约中的 1.4%"
+ }
+}
