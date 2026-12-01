@@ -97,6 +97,29 @@ def summary() -> None:
     print("=" * 78)
 
 
+def monthly_summary() -> None:
+    """月度滚动分布：把样本外结果放进 73 个月的历史分布里定位。"""
+    p = OUT / "A17_monthly_walkforward.json"
+    if not p.is_file():
+        print("\n月度滚动: 缺文件（未运行 monthly_walkforward.py）")
+        return
+    d = json.loads(p.read_text(encoding="utf-8"))
+    print(f"\n月度滚动（{d['panel']['first']} → {d['panel']['last']}）")
+    print(f"  {'策略':<10}{'月均值':>9}{'标准差':>8}{'月夏普':>8}"
+          f"{'胜率':>7}{'年度翻转':>9}{'OOS百分位':>11}")
+    for k in ("rev1", "rev5", "mom20", "liq_tilt"):
+        if k not in d or "monthly_mean_bp" not in d[k]:
+            continue
+        r = d[k]
+        st = r.get("yearly_sign_stability", {})
+        print(f"  {k:<10}{r['all_mean_bp']:>9.2f}{r['std_bp']:>8.2f}"
+              f"{r['all_mean_bp']/r['std_bp']:>8.3f}"
+              f"{r['pct_pos']:>6.0f}%{st.get('sign_flips', '—'):>9}"
+              f"{r['oos_percentile']:>10.1f}%")
+    if "key_finding" in d:
+        print(f"\n  {d['key_finding']}")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--all", action="store_true")
@@ -104,9 +127,11 @@ def main() -> None:
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--eval", action="store_true")
     ap.add_argument("--robust", action="store_true")
+    ap.add_argument("--monthly", action="store_true",
+                    help="6.8 年月度滚动，给样本外结果定位")
     a = ap.parse_args()
     if not any(vars(a).values()):
-        a.check = a.eval = a.robust = True
+        a.check = a.eval = a.robust = a.monthly = True
 
     ok = True
     if a.all or a.pull:
@@ -118,7 +143,10 @@ def main() -> None:
         ok &= run("缺陷归因", "defect_attribution.py")
     if a.all or a.robust:
         ok &= run("稳健性复核", "robust_check.py")
+    if a.all or a.monthly:
+        ok &= run("月度滚动", "monthly_walkforward.py")
     summary()
+    monthly_summary()
     if not ok:
         print("\n!! 有步骤失败，上表结论不完整")
         sys.exit(1)
