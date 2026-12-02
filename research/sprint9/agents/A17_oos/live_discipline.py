@@ -181,8 +181,14 @@ def net_series(syms: list[str], close: np.ndarray, qv: np.ndarray,
     px = np.full(n_d, np.nan)
     prev = np.zeros(n_s)
     for t in range(max(22, lb + 1), n_d - 1):
+        # 逐列算均额：整列无价的标的给 NaN；不用 np.nanmean 是为了避免
+        # "Mean of empty slice" 在 1018 列上刷屏（每列都可能全 NaN）
+        win = logq[max(0, t - 20):t]
+        fin = np.isfinite(win)
+        cnt = fin.sum(axis=0)
+        adv = np.where(cnt > 0, np.where(fin, win, 0.0).sum(axis=0)
+                       / np.maximum(cnt, 1), np.nan)
         with np.errstate(invalid="ignore", divide="ignore"):
-            adv = np.nanmean(logq[max(0, t - 20):t], axis=0)
             sig = close[t] / close[t - lb] - 1.0
         w = build_weights(sig, adv, qv[t], ret[t + 1], +1, False)
         if w is None:
