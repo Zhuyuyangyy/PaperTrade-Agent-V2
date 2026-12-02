@@ -1,0 +1,134 @@
+{
+ "D3": {
+  "name": "LIQ-TILT",
+  "shuffle": {
+   "status": "OK",
+   "real_gross_ann": 0.485344,
+   "real_turn": 0.0862,
+   "placebo_median": -0.021485,
+   "placebo_p95": 0.119557,
+   "placebo_max": 0.206025,
+   "percentile": 1.0,
+   "placebo_turn": 1.0427,
+   "n_iter": 300
+  },
+  "timing": {
+   "status": "OK",
+   "real_gross_ann": 0.485344,
+   "shifted_median": 0.391155,
+   "shifted_max": 0.487721,
+   "percentile": 0.95,
+   "n_shift": 20
+  }
+ },
+ "A1": {
+  "name": "TSMOM-30",
+  "shuffle": {
+   "status": "OK",
+   "real_gross_ann": 0.363937,
+   "real_turn": 0.0961,
+   "placebo_median": 0.271331,
+   "placebo_p95": 0.30915,
+   "placebo_max": 0.348083,
+   "percentile": 1.0,
+   "placebo_turn": 0.2929,
+   "n_iter": 300
+  },
+  "timing": {
+   "status": "OK",
+   "real_gross_ann": 0.363937,
+   "shifted_median": 0.037532,
+   "shifted_max": 0.624898,
+   "percentile": 0.8,
+   "n_shift": 20
+  }
+ },
+ "A3": {
+  "name": "TSMOM-VOL",
+  "shuffle": {
+   "status": "OK",
+   "real_gross_ann": 0.355394,
+   "real_turn": 0.1313,
+   "placebo_median": 0.258858,
+   "placebo_p95": 0.293143,
+   "placebo_max": 0.331599,
+   "percentile": 1.0,
+   "placebo_turn": 0.3067,
+   "n_iter": 300
+  },
+  "timing": {
+   "status": "OK",
+   "real_gross_ann": 0.355394,
+   "shifted_median": 0.087719,
+   "shifted_max": 0.551987,
+   "percentile": 0.75,
+   "n_shift": 20
+  }
+ },
+ "A5": {
+  "name": "MA-CROSS",
+  "shuffle": {
+   "status": "OK",
+   "real_gross_ann": 0.274187,
+   "real_turn": 0.0858,
+   "placebo_median": 0.16445,
+   "placebo_p95": 0.207876,
+   "placebo_max": 0.241218,
+   "percentile": 1.0,
+   "placebo_turn": 0.2886,
+   "n_iter": 300
+  },
+  "timing": {
+   "status": "OK",
+   "real_gross_ann": 0.274187,
+   "shifted_median": 0.15638,
+   "shifted_max": 0.393863,
+   "percentile": 0.95,
+   "n_shift": 20
+  }
+ },
+ "C1": {
+  "name": "CARRY-FUND",
+  "shuffle": {
+   "status": "OK",
+   "real_gross_ann": 0.524212,
+   "real_turn": 0.7529,
+   "placebo_median": -0.053449,
+   "placebo_p95": 0.241943,
+   "placebo_max": 0.509151,
+   "percentile": 1.0,
+   "placebo_turn": 1.3062,
+   "n_iter": 300
+  },
+  "timing": {
+   "status": "OK",
+   "real_gross_ann": 0.524212,
+   "shifted_median": -0.053962,
+   "shifted_max": 0.23449,
+   "percentile": 1.0,
+   "n_shift": 20
+  }
+ },
+ "A2": {
+  "name": "TSMOM-90",
+  "shuffle": {
+   "status": "OK",
+   "real_gross_ann": 0.11908,
+   "real_turn": 0.06,
+   "placebo_median": 0.084263,
+   "placebo_p95": 0.119063,
+   "placebo_max": 0.150059,
+   "percentile": 0.95,
+   "placebo_turn": 0.2686,
+   "n_iter": 300
+  },
+  "timing": {
+   "status": "OK",
+   "real_gross_ann": 0.11908,
+   "shifted_median": 0.123089,
+   "shifted_max": 0.265828,
+   "percentile": 0.45,
+   "n_shift": 20
+  }
+ }
+}

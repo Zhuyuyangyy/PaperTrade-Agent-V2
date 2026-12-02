@@ -1,0 +1,115 @@
+{
+ "panel": {
+  "days": 2496,
+  "symbols": 1080,
+  "first": "2020-01-01",
+  "last": "2026-10-31"
+ },
+ "cost_one_way": 0.0005,
+ "results": {
+  "rev1": {
+   "engine": {
+    "label": "engine",
+    "n": 2223,
+    "total": -0.735318,
+    "ann": -0.196075,
+    "mdd": -0.804611,
+    "calmar": -0.2437,
+    "sharpe": -0.4613,
+    "avg_turn": -0.000435,
+    "avg_turnover": 1.4057,
+    "first": "2020-09-29"
+   },
+   "strict": {
+    "label": "strict",
+    "n": 2223,
+    "total": -0.729981,
+    "ann": -0.193435,
+    "mdd": -0.800672,
+    "calmar": -0.2416,
+    "sharpe": -0.4518,
+    "avg_turn": -0.000426,
+    "avg_turnover": 1.4056,
+    "first": "2020-09-29"
+   }
+  },
+  "rev5": {
+   "engine": {
+    "label": "engine",
+    "n": 2223,
+    "total": -0.618004,
+    "ann": -0.146159,
+    "mdd": -0.724768,
+    "calmar": -0.2017,
+    "sharpe": -0.2202,
+    "avg_turn": -0.000231,
+    "avg_turnover": 0.6481,
+    "first": "2020-09-29"
+   },
+   "strict": {
+    "label": "strict",
+    "n": 2223,
+    "total": -0.612974,
+    "ann": -0.144323,
+    "mdd": -0.720939,
+    "calmar": -0.2002,
+    "sharpe": -0.2147,
+    "avg_turn": -0.000225,
+    "avg_turnover": 0.6481,
+    "first": "2020-09-29"
+   }
+  },
+  "mom20": {
+   "engine": {
+    "label": "engine",
+    "n": 2216,
+    "total": -0.432351,
+    "ann": -0.089051,
+    "mdd": -0.756861,
+    "calmar": -0.1177,
+    "sharpe": -0.0537,
+    "avg_turn": -5.6e-05,
+    "avg_turnover": 0.3601,
+    "first": "2020-10-06"
+   },
+   "strict": {
+    "label": "strict",
+    "n": 2216,
+    "total": -0.435639,
+    "ann": -0.089922,
+    "mdd": -0.757156,
+    "calmar": -0.1188,
+    "sharpe": -0.0561,
+    "avg_turn": -5.9e-05,
+    "avg_turnover": 0.3603,
+    "first": "2020-10-06"
+   }
+  },
+  "liq_tilt": {
+   "engine": {
+    "label": "engine",
+    "n": 2223,
+    "total": 8.187407,
+    "ann": 0.439293,
+    "mdd": -0.343499,
+    "calmar": 1.2789,
+    "sharpe": 1.4469,
+    "avg_turn": 0.001104,
+    "avg_turnover": 0.0867,
+    "first": "2020-09-29"
+   },
+   "strict": {
+    "label": "strict",
+    "n": 2223,
+    "total": 8.222999,
+    "ann": 0.440207,
+    "mdd": -0.343499,
+    "calmar": 1.2815,
+    "sharpe": 1.4506,
+    "avg_turn": 0.001106,
+    "avg_turnover": 0.0867,
+    "first": "2020-09-29"
+   }
+  }
+ }
+}
