@@ -1,0 +1,448 @@
+{
+ "panel": {
+  "days": 2496,
+  "symbols": 1080
+ },
+ "anchors": [
+  {
+   "tag": "maker_rebate",
+   "one_way_bp": 0.0,
+   "desc": "做市返佣 -1bp + 滑点 1bp"
+  },
+  {
+   "tag": "maker_plain",
+   "one_way_bp": 2.9999999999999996,
+   "desc": "maker 2bp + 滑点 1bp"
+  },
+  {
+   "tag": "taker_major",
+   "one_way_bp": 5.0,
+   "desc": "taker 4bp + 滑点 1bp（主流币）"
+  },
+  {
+   "tag": "taker_tail",
+   "one_way_bp": 11.999999999999998,
+   "desc": "taker 4bp + 滑点 8bp（长尾币，上轮假设）"
+  },
+  {
+   "tag": "taker_extreme",
+   "one_way_bp": 25.0,
+   "desc": "taker 4bp + 滑点 21bp"
+  }
+ ],
+ "rows": [
+  {
+   "id": "D3",
+   "name": "LIQ-TILT",
+   "family": "D 流动性",
+   "gross_ann": 0.485344,
+   "turn": 0.0862,
+   "cost_drag_12bp": 0.037739,
+   "breakeven_bp": 125.755,
+   "be_status": "ok",
+   "ann_by_cost": {
+    "maker_rebate": 0.485344,
+    "maker_plain": 0.471411,
+    "taker_major": 0.462194,
+    "taker_tail": 0.430385,
+    "taker_extreme": 0.373121
+   }
+  },
+  {
+   "id": "A1",
+   "name": "TSMOM-30",
+   "family": "A 时序动量",
+   "gross_ann": 0.363937,
+   "turn": 0.0961,
+   "cost_drag_12bp": 0.042076,
+   "breakeven_bp": 88.491,
+   "be_status": "ok",
+   "ann_by_cost": {
+    "maker_rebate": 0.363937,
+    "maker_plain": 0.349671,
+    "taker_major": 0.340242,
+    "taker_tail": 0.307757,
+    "taker_extreme": 0.249492
+   }
+  },
+  {
+   "id": "A5",
+   "name": "MA-CROSS",
+   "family": "A 时序动量",
+   "gross_ann": 0.274187,
+   "turn": 0.0858,
+   "cost_drag_12bp": 0.037591,
+   "breakeven_bp": 77.367,
+   "be_status": "ok",
+   "ann_by_cost": {
+    "maker_rebate": 0.274187,
+    "maker_plain": 0.262277,
+    "taker_major": 0.254399,
+    "taker_tail": 0.22721,
+    "taker_extreme": 0.178262
+   }
+  },
+  {
+   "id": "A3",
+   "name": "TSMOM-VOL",
+   "family": "A 时序动量",
+   "gross_ann": 0.355394,
+   "turn": 0.1313,
+   "cost_drag_12bp": 0.0575,
+   "breakeven_bp": 63.4,
+   "be_status": "ok",
+   "ann_by_cost": {
+    "maker_rebate": 0.355394,
+    "maker_plain": 0.336047,
+    "taker_major": 0.323302,
+    "taker_tail": 0.279638,
+    "taker_extreme": 0.202313
+   }
+  },
+  {
+   "id": "A2",
+   "name": "TSMOM-90",
+   "family": "A 时序动量",
+   "gross_ann": 0.11908,
+   "turn": 0.06,
+   "cost_drag_12bp": 0.026273,
+   "breakeven_bp": 51.368,
+   "be_status": "ok",
+   "ann_by_cost": {
+    "maker_rebate": 0.11908,
+    "maker_plain": 0.111753,
+    "taker_major": 0.106895,
+    "taker_tail": 0.090057,
+    "taker_extreme": 0.059461
+   }
+  },
+  {
+   "id": "C1",
+   "name": "CARRY-FUND",
+   "family": "C 资金费",
+   "gross_ann": 0.524212,
+   "turn": 0.7529,
+   "cost_drag_12bp": 0.329762,
+   "breakeven_bp": 15.344,
+   "be_status": "ok",
+   "ann_by_cost": {
+    "maker_rebate": 0.524212,
+    "maker_plain": 0.4037,
+    "taker_major": 0.328686,
+    "taker_tail": 0.096249,
+    "taker_extreme": -0.233194
+   }
+  },
+  {
+   "id": "D2",
+   "name": "HIGH-VOL",
+   "family": "D 波动率",
+   "gross_ann": 0.076902,
+   "turn": 0.1674,
+   "cost_drag_12bp": 0.073306,
+   "breakeven_bp": 12.119,
+   "be_status": "ok",
+   "ann_by_cost": {
+    "maker_rebate": 0.076902,
+    "maker_plain": 0.057333,
+    "taker_major": 0.044485,
+    "taker_tail": 0.000728,
+    "taker_extreme": -0.075747
+   }
+  },
+  {
+   "id": "A4",
+   "name": "DUAL-MOM",
+   "family": "A 时序动量",
+   "gross_ann": 0.099457,
+   "turn": 0.2186,
+   "cost_drag_12bp": 0.095727,
+   "breakeven_bp": 11.884,
+   "be_status": "ok",
+   "ann_by_cost": {
+    "maker_rebate": 0.099457,
+    "maker_plain": 0.073457,
+    "taker_major": 0.056465,
+    "taker_tail": -0.000924,
+    "taker_extreme": -0.099384
+   }
+  },
+  {
+   "id": "C2",
+   "name": "CARRY-FUND-Z",
+   "family": "C 资金费",
+   "gross_ann": 0.480375,
+   "turn": 0.9461,
+   "cost_drag_12bp": 0.414392,
+   "breakeven_bp": 11.366,
+   "be_status": "ok",
+   "ann_by_cost": {
+    "maker_rebate": 0.480375,
+    "maker_plain": 0.334822,
+    "taker_major": 0.245805,
+    "taker_tail": -0.021647,
+    "taker_extreme": -0.375718
+   }
+  },
+  {
+   "id": "C3",
+   "name": "CARRY-FUND-MOM",
+   "family": "C 资金费",
+   "gross_ann": 0.174174,
+   "turn": 1.091,
+   "cost_drag_12bp": 0.477871,
+   "breakeven_bp": 4.032,
+   "be_status": "ok",
+   "ann_by_cost": {
+    "maker_rebate": 0.174174,
+    "maker_plain": 0.041959,
+    "taker_major": -0.037827,
+    "taker_tail": -0.272056,
+    "taker_extreme": -0.566654
+   }
+  },
+  {
+   "id": "D4",
+   "name": "VOL-SHOCK",
+   "family": "D 量能",
+   "gross_ann": 0.117713,
+   "turn": 0.7682,
+   "cost_drag_12bp": 0.336465,
+   "breakeven_bp": 3.969,
+   "be_status": "ok",
+   "ann_by_cost": {
+    "maker_rebate": 0.117713,
+    "maker_plain": 0.027546,
+    "taker_major": -0.028499,
+    "taker_tail": -0.201709,
+    "taker_extreme": -0.445816
+   }
+  },
+  {
+   "id": "B4",
+   "name": "XS-REV-1",
+   "family": "B 横截面",
+   "gross_ann": 0.027263,
+   "turn": 1.4078,
+   "cost_drag_12bp": 0.616628,
+   "breakeven_bp": 0.523,
+   "be_status": "ok",
+   "ann_by_cost": {
+    "maker_rebate": 0.027263,
+    "maker_plain": -0.119542,
+    "taker_major": -0.205591,
+    "taker_tail": -0.445863,
+    "taker_extreme": -0.716407
+   }
+  },
+  {
+   "id": "B1",
+   "name": "XS-MOM-7",
+   "family": "B 横截面",
+   "gross_ann": -0.053589,
+   "turn": 0.5597,
+   "cost_drag_12bp": 0.245147,
+   "breakeven_bp": 0.0,
+   "be_status": "never_positive",
+   "ann_by_cost": {
+    "maker_rebate": -0.053589,
+    "maker_plain": -0.10987,
+    "taker_major": -0.145524,
+    "taker_tail": -0.259464,
+    "taker_extreme": -0.432391
+   }
+  },
+  {
+   "id": "B2",
+   "name": "XS-MOM-30",
+   "family": "B 横截面",
+   "gross_ann": -0.06453,
+   "turn": 0.3144,
+   "cost_drag_12bp": 0.137718,
+   "breakeven_bp": 0.0,
+   "be_status": "never_positive",
+   "ann_by_cost": {
+    "maker_rebate": -0.06453,
+    "maker_plain": -0.096211,
+    "taker_major": -0.116734,
+    "taker_tail": -0.184976,
+    "taker_extreme": -0.298069
+   }
+  },
+  {
+   "id": "B3",
+   "name": "XS-MOM-90",
+   "family": "B 横截面",
+   "gross_ann": -0.096604,
+   "turn": 0.2233,
+   "cost_drag_12bp": 0.097785,
+   "breakeven_bp": 0.0,
+   "be_status": "never_positive",
+   "ann_by_cost": {
+    "maker_rebate": -0.096604,
+    "maker_plain": -0.118425,
+    "taker_major": -0.132681,
+    "taker_tail": -0.180789,
+    "taker_extreme": -0.263186
+   }
+  },
+  {
+   "id": "B5",
+   "name": "XS-REV-5",
+   "family": "B 横截面",
+   "gross_ann": -0.036819,
+   "turn": 0.6507,
+   "cost_drag_12bp": 0.285026,
+   "breakeven_bp": 0.0,
+   "be_status": "never_positive",
+   "ann_by_cost": {
+    "maker_rebate": -0.036819,
+    "maker_plain": -0.103091,
+    "taker_major": -0.144727,
+    "taker_tail": -0.275845,
+    "taker_extreme": -0.468483
+   }
+  },
+  {
+   "id": "B6",
+   "name": "XS-REV-20",
+   "family": "B 横截面",
+   "gross_ann": -0.140598,
+   "turn": 0.3641,
+   "cost_drag_12bp": 0.159485,
+   "breakeven_bp": 0.0,
+   "be_status": "never_positive",
+   "ann_by_cost": {
+    "maker_rebate": -0.140598,
+    "maker_plain": -0.174211,
+    "taker_major": -0.195888,
+    "taker_tail": -0.267386,
+    "taker_extreme": -0.383775
+   }
+  },
+  {
+   "id": "B7",
+   "name": "HIGH-180D",
+   "family": "B 横截面",
+   "gross_ann": -0.092767,
+   "turn": 0.1832,
+   "cost_drag_12bp": 0.080235,
+   "breakeven_bp": 0.0,
+   "be_status": "never_positive",
+   "ann_by_cost": {
+    "maker_rebate": -0.092767,
+    "maker_plain": -0.110779,
+    "taker_major": -0.122589,
+    "taker_tail": -0.162705,
+    "taker_extreme": -0.232423
+   }
+  },
+  {
+   "id": "D1",
+   "name": "LOW-VOL",
+   "family": "D 波动率",
+   "gross_ann": -0.222648,
+   "turn": 0.1674,
+   "cost_drag_12bp": 0.073306,
+   "breakeven_bp": 0.0,
+   "be_status": "never_positive",
+   "ann_by_cost": {
+    "maker_rebate": -0.222648,
+    "maker_plain": -0.23677,
+    "taker_major": -0.246043,
+    "taker_tail": -0.277621,
+    "taker_extreme": -0.332812
+   }
+  },
+  {
+   "id": "D5",
+   "name": "RANGE-LOW",
+   "family": "D 量能",
+   "gross_ann": -0.191399,
+   "turn": 0.2081,
+   "cost_drag_12bp": 0.091162,
+   "breakeven_bp": 0.0,
+   "be_status": "never_positive",
+   "ann_by_cost": {
+    "maker_rebate": -0.191399,
+    "maker_plain": -0.209627,
+    "taker_major": -0.22155,
+    "taker_tail": -0.261889,
+    "taker_extreme": -0.331356
+   }
+  },
+  {
+   "id": "D6",
+   "name": "IDIO-VOL",
+   "family": "D 波动率",
+   "gross_ann": -0.219351,
+   "turn": 0.1168,
+   "cost_drag_12bp": 0.051141,
+   "breakeven_bp": 0.0,
+   "be_status": "never_positive",
+   "ann_by_cost": {
+    "maker_rebate": -0.219351,
+    "maker_plain": -0.229276,
+    "taker_major": -0.235824,
+    "taker_tail": -0.258307,
+    "taker_extreme": -0.298331
+   }
+  }
+ ],
+ "alive_by_anchor": {
+  "maker_rebate": [
+   "D3",
+   "A1",
+   "A5",
+   "A3",
+   "A2",
+   "C1",
+   "D2",
+   "A4",
+   "C2",
+   "C3",
+   "D4",
+   "B4"
+  ],
+  "maker_plain": [
+   "D3",
+   "A1",
+   "A5",
+   "A3",
+   "A2",
+   "C1",
+   "D2",
+   "A4",
+   "C2",
+   "C3",
+   "D4"
+  ],
+  "taker_major": [
+   "D3",
+   "A1",
+   "A5",
+   "A3",
+   "A2",
+   "C1",
+   "D2",
+   "A4",
+   "C2"
+  ],
+  "taker_tail": [
+   "D3",
+   "A1",
+   "A5",
+   "A3",
+   "A2",
+   "C1",
+   "D2"
+  ],
+  "taker_extreme": [
+   "D3",
+   "A1",
+   "A5",
+   "A3",
+   "A2"
+  ]
+ }
+}
