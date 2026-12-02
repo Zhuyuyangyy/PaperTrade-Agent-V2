@@ -118,12 +118,13 @@ def contracts() -> list[str]:
                   if x["name"].endswith("_USDT") and not x.get("in_delisting"))
 
 
-def fetch_one(sym_gate: str) -> tuple[str, list[dict]] | None:
+def fetch_one(sym_gate: str, limit: int | None = None) -> tuple[str, list[dict]] | None:
     """sym_gate 形如 BTC_USDT；返回 (BTCUSDT, rows)。"""
+    n = DAYS if limit is None else limit
     try:
         rows = json.loads(get(
             f"/api/v4/futures/usdt/candlesticks?contract={sym_gate}"
-            f"&interval=1d&limit={DAYS}"))
+            f"&interval=1d&limit={n}"))
         if not isinstance(rows, list) or len(rows) < WARM_DAYS + 2:
             return None
         return sym_gate.replace("_USDT", "USDT"), rows

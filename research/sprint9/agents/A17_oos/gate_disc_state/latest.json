@@ -1,0 +1,48 @@
+{
+ "utc": "2026-12-02T04:19:29.423192+00:00",
+ "bar": "2026-12-02",
+ "scale": 0.0,
+ "diag": {
+  "events": {
+   "dd_halts": 0,
+   "loss_shrinks": 0,
+   "filtered_days": 21,
+   "filter": "on"
+  },
+  "n": 67,
+  "last_net_bp": 12.8,
+  "realized_vol": 0.7133
+ },
+ "w_diag": {
+  "status": "OK",
+  "n": 1018,
+  "legs": 76,
+  "gross": 2.0
+ },
+ "accounts": {
+  "mom20_raw": {
+   "strategy": "mom20_raw",
+   "equity": 997.04,
+   "ret_pct": -0.2961,
+   "orders": 0,
+   "fees": 1.0,
+   "n_fillable": 76,
+   "n_unfillable": 0,
+   "gross": 2.0,
+   "leverage_shrink": 1.0,
+   "note": "same bar, mark-only"
+  },
+  "mom20_disc": {
+   "strategy": "mom20_disc",
+   "equity": 997.04,
+   "ret_pct": -0.2961,
+   "orders": 0,
+   "fees": 1.0,
+   "n_fillable": 76,
+   "n_unfillable": 0,
+   "gross": 0.0,
+   "leverage_shrink": 1.0,
+   "note": "same bar, mark-only"
+  }
+ }
+}

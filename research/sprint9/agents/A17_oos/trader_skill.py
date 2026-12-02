@@ -103,7 +103,7 @@ def _rolling_mean(x: np.ndarray, n: int) -> np.ndarray:
 
 def _gate_scale(out_so_far: np.ndarray, t: int, i: int,
                 ma: np.ndarray | None, price: np.ndarray | None,
-                cfg: DisciplineConfig) -> float:
+                cfg: DisciplineConfig) -> float:  # noqa: D401
     """计算 t 日的账户层缩放系数。i = t - shift，是唯一允许使用的信息边界。"""
     if i < 0:
         return 1.0
@@ -128,7 +128,8 @@ def _gate_scale(out_so_far: np.ndarray, t: int, i: int,
 
 def apply(net_raw: np.ndarray,
           price: np.ndarray | None = None,
-          cfg: DisciplineConfig | None = None) -> DisciplineReport:
+          cfg: DisciplineConfig | None = None,
+          ma: np.ndarray | None = None) -> DisciplineReport:
     """对逐日净收益序列施加账户层风控。
 
     参数
@@ -136,6 +137,10 @@ def apply(net_raw: np.ndarray,
     net_raw : (T,) 原始日净收益（已扣成本），唯一必需输入
     price   : (T,) 同长价格序列，用于 market_filter；None 则跳过
     cfg     : 配置；默认即推荐配置
+    ma      : (T,) 预先算好的均线。**当价格历史比收益历史长时必须传**——
+              例如实时盘只有 90 天收益，但均线需要 200 天收盘，
+              让模块自己从 90 天里算 200 日均线是算不出的（会得到全 NaN，
+              然后静默跳过过滤）。传 None 时由 price 自行计算。
 
     返回
     ----
@@ -154,8 +159,14 @@ def apply(net_raw: np.ndarray,
     scale = np.ones(T)
     events = {"dd_halts": 0, "loss_shrinks": 0, "filtered_days": 0,
               "filter": "skipped" if (price is None or not cfg.market_filter) else "on"}
-    ma = (_rolling_mean(np.asarray(price, float), cfg.ma_window)
-          if (price is not None and cfg.market_filter) else None)
+    if ma is not None:
+        ma = np.asarray(ma, float)
+        if ma.size != T:
+            raise ValueError(f"ma 长度 {ma.size} != net 长度 {T}")
+    elif price is not None and cfg.market_filter:
+        ma = _rolling_mean(np.asarray(price, float), cfg.ma_window)
+    else:
+        ma = None
     eq = peak = 1.0
     cooled = 0
 
@@ -190,7 +201,8 @@ def apply_to_weights(W: np.ndarray,
                      ret_next: np.ndarray,
                      price: np.ndarray | None = None,
                      cfg: DisciplineConfig | None = None,
-                     cost_one_way: float = 5e-4) -> DisciplineReport:
+                     cost_one_way: float = 5e-4,
+                     ma: np.ndarray | None = None) -> DisciplineReport:
     """在**权重层**缩放（实盘口径）。
 
     W        : (T, N) 每日目标权重
@@ -207,8 +219,14 @@ def apply_to_weights(W: np.ndarray,
     scale = np.ones(T)
     events = {"dd_halts": 0, "loss_shrinks": 0, "filtered_days": 0,
               "filter": "skipped" if (price is None or not cfg.market_filter) else "on"}
-    ma = (_rolling_mean(np.asarray(price, float), cfg.ma_window)
-          if (price is not None and cfg.market_filter) else None)
+    if ma is not None:
+        ma = np.asarray(ma, float)
+        if ma.size != T:
+            raise ValueError(f"ma 长度 {ma.size} != W 行数 {T}")
+    elif price is not None and cfg.market_filter:
+        ma = _rolling_mean(np.asarray(price, float), cfg.ma_window)
+    else:
+        ma = None
     prev = np.zeros(N)
     eq = peak = 1.0
     cooled = 0
