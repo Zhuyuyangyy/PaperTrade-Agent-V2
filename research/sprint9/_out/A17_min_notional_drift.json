@@ -1,0 +1,77 @@
+{
+  "strategies": [
+    {
+      "strategy": "rev1",
+      "equity": 999.2,
+      "n_legs": 232,
+      "gross_notional": 1982.91,
+      "avg_leg_usdt": 8.55,
+      "median_leg_usdt": 8.55,
+      "min_leg_usdt": 8.55,
+      "max_leg_usdt": 8.55,
+      "n_below_5u": 0,
+      "n_below_10u": 232,
+      "pct_below_5u": 0.0,
+      "n_rejects_total": 186,
+      "reject_codes": {
+        "MIN_NOTIONAL": 186
+      },
+      "n_fills": 234
+    },
+    {
+      "strategy": "rev5",
+      "equity": 999.2,
+      "n_legs": 233,
+      "gross_notional": 1991.45,
+      "avg_leg_usdt": 8.55,
+      "median_leg_usdt": 8.55,
+      "min_leg_usdt": 8.55,
+      "max_leg_usdt": 8.55,
+      "n_below_5u": 0,
+      "n_below_10u": 233,
+      "pct_below_5u": 0.0,
+      "n_rejects_total": 194,
+      "reject_codes": {
+        "MIN_NOTIONAL": 194
+      },
+      "n_fills": 233
+    },
+    {
+      "strategy": "mom20",
+      "equity": 999.21,
+      "n_legs": 232,
+      "gross_notional": 1982.9,
+      "avg_leg_usdt": 8.55,
+      "median_leg_usdt": 8.55,
+      "min_leg_usdt": 8.55,
+      "max_leg_usdt": 8.55,
+      "n_below_5u": 0,
+      "n_below_10u": 232,
+      "pct_below_5u": 0.0,
+      "n_rejects_total": 199,
+      "reject_codes": {
+        "MIN_NOTIONAL": 199
+      },
+      "n_fills": 232
+    },
+    {
+      "strategy": "liq_tilt",
+      "equity": 999.21,
+      "n_legs": 257,
+      "gross_notional": 1939.86,
+      "avg_leg_usdt": 7.55,
+      "median_leg_usdt": 7.58,
+      "min_leg_usdt": 7.52,
+      "max_leg_usdt": 7.58,
+      "n_below_5u": 0,
+      "n_below_10u": 257,
+      "pct_below_5u": 0.0,
+      "n_rejects_total": 193,
+      "reject_codes": {
+        "MIN_NOTIONAL": 193
+      },
+      "n_fills": 261
+    }
+  ],
+  "min_equity_needed_usdt": 580.0
+}

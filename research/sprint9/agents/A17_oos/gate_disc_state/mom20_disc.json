@@ -305,11 +305,15 @@
   "funding_paid": 0.0,
   "n_fills": 74,
   "n_rejects": 0,
-  "last_bar": "2026-12-02",
+  "last_bar": "2026-12-05",
   "equity_curve": [
     {
       "bar": "2026-12-02",
       "equity": 999.0
+    },
+    {
+      "bar": "2026-12-05",
+      "equity": 1000.9615
     }
   ]
 }
